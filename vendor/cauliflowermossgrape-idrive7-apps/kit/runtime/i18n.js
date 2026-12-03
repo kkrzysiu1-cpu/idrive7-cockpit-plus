@@ -22,8 +22,12 @@ const PLURAL_RULES = {
         if (mod10 === 1) return 0;
         return mod10 >= 2 && mod10 <= 4 ? 1 : 2;
     },
+<<<<<<< Updated upstream
     'zh-CN': () => 0,
     'zh-TW': () => 0,
+=======
+    'en-EN': () => 0,
+>>>>>>> Stashed changes
 };
 function plural(n, one, other, lang) {
     const key = one + '|' + other, lng = lang || language;
@@ -89,8 +93,13 @@ function t(value) {
         out = s.slice(0, s.indexOf(key)) + folded[key.toLowerCase()] + s.slice(s.indexOf(key) + key.length);
     } else {
         // Short words need context: "min 70" is a minimum, "12 min" is minutes.
+<<<<<<< Updated upstream
         out = (language === 'zh-CN' || language === 'zh-TW') ? s.replace(/\bmin(?=\s+-?\d)/g, '最小').replace(/\bmax(?=\s+-?\d)/g, '最大')
             .replace(/\bAVG(?=\s+[+-]?\d)/g, '平均').replace(/\bACC\b/g, '加速') :
+=======
+        out = language === 'en-EN' ? s.replace(/\bmin(?=\s+-?\d)/g, 'minimum').replace(/\bmax(?=\s+-?\d)/g, 'maximum')
+            .replace(/\bAVG(?=\s+[+-]?\d)/g, 'average').replace(/\bACC\b/g, 'acceleration') :
+>>>>>>> Stashed changes
             language === 'ru' ? s.replace(/\bmin(?=\s+-?\d)/g, 'мин.').replace(/\bmax(?=\s+-?\d)/g, 'макс.')
                 .replace(/\bAVG(?=\s+[+-]?\d)/g, 'СРЕД.').replace(/\bACC\b/g, 'РАЗГОН') : s;
         out = out.replace(pattern, (_, before, word) => before + (dict[word] || folded[word.toLowerCase()]));

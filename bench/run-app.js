@@ -195,13 +195,13 @@ function pushManualSignals() {
                 intersection: {
                     direction: 'RIGHT',
                     formattedDistance: { rawDistance: 220, distance: '220', unit: 'METER' },
-                    description: { elements: [{ text: '天府大道中段' }] },
+                    description: { elements: [{ text: 'Tianfu Avenue Middle Section' }] },
                 },
             },
         });
         hu.feed('de.bmw.infotainment.navigation.guiding.Guidance', 'nextIntersection', {
             distance: { rawDistance: 220, distance: '220', unit: 'METER' },
-            intersection: { elements: [{ text: '天府大道中段' }] },
+            intersection: { elements: [{ text: 'Tianfu Avenue Middle Section' }] },
         });
         hu.feed('de.bmw.infotainment.navigation.guiding.Guidance', 'finalDestinationInfo', {
             estimatedArrivalTime: { time: { hour: 20, minute: 45, invalid: false } },

@@ -27,7 +27,7 @@ function parseArgs(argv) {
   const opts = {
     repo: process.env.GITHUB_REPOSITORY || 'Hyperionism/idrive7-cockpit-plus',
     tag: '',
-    language: 'zh-CN',
+    language: 'en-EN',
     extraCatalogs: [],
     dryRun: false
   };
@@ -304,6 +304,7 @@ function main() {
       title: toolManifest.title,
       description: toolManifest.description,
       texts: {
+<<<<<<< Updated upstream
         'zh-CN': {
           title: 'Cockpit+ 全屏地图伴侣工具',
           description: '为 Cockpit+ 自动配置全屏 1632x720 仪表地图托管环境，自动修复旧版 cluster-render.local.conf 冲突并可逆关闭重叠的 C++ 浮窗'
@@ -311,6 +312,11 @@ function main() {
         'zh-TW': {
           title: 'Cockpit+ 全螢幕地圖伴侶工具',
           description: '為 Cockpit+ 自動設定全螢幕 1632x720 儀錶地圖託管環境，自動修復舊版 cluster-render.local.conf 衝突並可逆關閉重疊的 C++ 浮窗'
+=======
+        'en-EN': {
+          title: 'Cockpit+ Full-Screen Map Companion Tool',
+          description: 'Automatically configures the 1632x720 full-screen cluster map host for Cockpit+, repairs legacy cluster-render.local.conf conflicts, and reversibly disables overlapping C++ windows'
+>>>>>>> Stashed changes
         }
       },
       author: toolManifest.author,
@@ -330,6 +336,7 @@ function main() {
       title: appManifest.title,
       description: appManifest.description,
       texts: {
+<<<<<<< Updated upstream
         'zh-CN': {
           title: 'Cockpit+ 驾驶舱增强',
           description: 'BMW iDrive 7 全开源仪表全屏导航与驾驶舱套件：原生托管 1632x720 CarPlay/高德/百度全屏地图，内置 5AU 顶部车道引导、居中转向卡、底部 ETA 胶囊、运动数字车速、右侧媒体/行程/胎压卡片与 HUD 导航（简/繁体中文与英文界面）'
@@ -337,6 +344,11 @@ function main() {
         'zh-TW': {
           title: 'Cockpit+ 駕駛艙增強',
           description: 'BMW iDrive 7 全開源儀錶全螢幕導航與駕駛艙套件：原生託管 1632x720 CarPlay/高德/百度全螢幕地圖，內建 5AU 頂部車道引導、居中轉向卡、底部 ETA 膠囊、運動數字車速、右側媒體/行程/胎壓卡片與 HUD 導航（簡/繁體中文與英文介面）'
+=======
+        'en-EN': {
+          title: 'Cockpit+ Cockpit Enhancements',
+          description: 'Fully open-source full-screen navigation and cockpit suite for BMW iDrive 7: hosts 1632x720 CarPlay / AMAP / Baidu maps with 5AU lane guidance, a centered turn card, bottom ETA pill, frameless digital speed, right-side media / trip / tire-pressure cards, and HUD navigation (Simplified Chinese interface)'
+>>>>>>> Stashed changes
         }
       },
       author: appManifest.author,

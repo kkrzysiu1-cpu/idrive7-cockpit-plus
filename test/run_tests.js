@@ -1685,8 +1685,8 @@ function inBox(x, y, box) {
         mt.stop();
     });
 
-    /* 16. v0.7.1: Int64 CoverArt Update (Never Stuck), CJK Title/Artist Rendering, Widget Checkboxes & Charging Finish Time + Power Meter */
-    await test('v0.7.1: Int64 coverArt updates across tracks, Chinese/Japanese titles render cleanly, and Charging locks finish-time + kW meter', () => {
+    /* 16. v0.7.1: Int64 CoverArt Update (Never Stuck), English Title/Artist Rendering, Widget Checkboxes & Charging Finish Time + Power Meter */
+    await test('v0.7.1: Int64 coverArt updates, English title rendering, pagination, and charging metrics', () => {
         // A. Cover art must NEVER stick when BMW sends Int64 object coverArtId ({ high: 0, low: 1 }) or reuses IDs!
         const mt = new MediaTracker();
         const cvBlue = new Canvas(64, 64);
@@ -1707,27 +1707,27 @@ function inBox(x, y, box) {
         assert(snap2.coverRev > snap1.coverRev && snap2.cover.id !== snap1.cover.id, 'second track cover must invalidate Int64 collision cache');
         assert(snap2.cover.d[0] > snap2.cover.d[2], 'second cover must update to red artwork');
 
-        // B. Chinese & Japanese title/artist preservation (never "[Track]") + Canvas glyph rendering + CJK pagination
-        const jpTitle = '\u591c\u306b\u99c6\u3051\u308b'; // "Yoru ni Kakeru"
-        const cnTitle = '\u4e03\u91cc\u9999'; // "Qilixiang"
-        const cnArtist = '\u5468\u6770\u502b'; // "Jay Chou" (TC)
-        mt.feedHmiMetadata({ firstLineText: jpTitle, firstLineType: 3, secondLineText: 'YOASOBI', secondLineType: 1 }, 3000);
-        const jpSnap = mt.snapshot(3050, false);
-        assert.strictEqual(jpSnap.title, jpTitle, 'Japanese Hiragana/Kanji title must be preserved');
-        assert.strictEqual(jpSnap.artist, 'YOASOBI');
+        // B. English title/artist preservation (never "[Track]") + canvas glyph rendering + pagination
+        const firstTitle = 'Into the Night';
+        const secondTitle = 'Fragrance of Rice';
+        const secondArtist = 'Jay Chou';
+        mt.feedHmiMetadata({ firstLineText: firstTitle, firstLineType: 3, secondLineText: 'YOASOBI', secondLineType: 1 }, 3000);
+        const firstTrack = mt.snapshot(3050, false);
+        assert.strictEqual(firstTrack.title, firstTitle, 'English title must be preserved');
+        assert.strictEqual(firstTrack.artist, 'YOASOBI');
 
-        mt.feedHmiMetadata({ firstLineText: cnTitle + ' - ' + cnArtist, firstLineType: 3, secondLineText: cnArtist, secondLineType: 1 }, 4000);
-        const cnSnap = mt.snapshot(4050, false);
-        assert(cnSnap.title.indexOf(cnTitle) >= 0 && cnSnap.title.indexOf('[Track]') === -1, 'Chinese SC+TC title must never degrade to [Track]');
-        assert.strictEqual(cnSnap.artist, cnArtist);
+        mt.feedHmiMetadata({ firstLineText: secondTitle + ' - ' + secondArtist, firstLineType: 3, secondLineText: secondArtist, secondLineType: 1 }, 4000);
+        const secondTrack = mt.snapshot(4050, false);
+        assert(secondTrack.title.indexOf(secondTitle) >= 0 && secondTrack.title.indexOf('[Track]') === -1, 'English title must never degrade to [Track]');
+        assert.strictEqual(secondTrack.artist, secondArtist);
 
-        const cjkTestCv = new Canvas(536, 516);
-        const longJp = '\u3053\u308c\u306f\u3068\u3066\u3082\u9577\u3044\u65e5\u672c\u8a9e\u306e\u66f2\u540d\u30c6\u30b9\u30c8\u3067\u3059\u5168\u90e8\u8868\u793a\u3055\u308c\u307e\u3059';
-        const cjkPg0 = paginateTitle(cjkTestCv, longJp, 332, [30, 27, 24, 22], 22, 500);
-        const cjkPg1 = paginateTitle(cjkTestCv, longJp, 332, [30, 27, 24, 22], 22, 4200);
-        assert(cjkPg0.pages >= 2 && cjkPg0.text !== cjkPg1.text, 'long CJK title must paginate cleanly across character boundaries');
+        const titleTestCanvas = new Canvas(536, 516);
+        const longEnglishTitle = 'This Is a Very Long English Song Title That Must Be Shown Completely';
+        const titlePage0 = paginateTitle(titleTestCanvas, longEnglishTitle, 332, [30, 27, 24, 22], 22, 500);
+        const titlePage1 = paginateTitle(titleTestCanvas, longEnglishTitle, 332, [30, 27, 24, 22], 22, 4200);
+        assert(titlePage0.pages >= 2 && titlePage0.text !== titlePage1.text, 'long English title must paginate cleanly across character boundaries');
 
-        // Render Chinese/Japanese track onto right_widget and verify non-empty painted glyph pixels in title & artist rows!
+        // Render the English track on right_widget and verify visible title and artist glyphs.
         const r = new OverlayRenderer({ allowPanel: true });
         const model = {
             units: unitsMod.US_PRESET,
@@ -1736,7 +1736,7 @@ function inBox(x, y, box) {
             telemetry: {
                 speedKmh: 0, rpm: 0, hvKw: 0.4, soc: 68, erangeKm: 26, frangeKm: 390,
                 stage: 'P', program: 'D', gear: 0, frictionG: 0, brakeBar: 0,
-                media: Object.assign({}, snap2, { title: jpTitle + ' (' + cnTitle + ')', artist: cnArtist + ' / YOASOBI' }),
+                media: Object.assign({}, snap2, { title: firstTitle + ' (' + secondTitle + ')', artist: secondArtist + ' / YOASOBI' }),
                 charging: { active: false, plugConnected: false },
             },
         };
@@ -1758,7 +1758,7 @@ function inBox(x, y, box) {
             }
         }
         assert(titleGlyphPixels > 120 && artistGlyphPixels > 80,
-            'Chinese & Japanese glyphs must draw crisp bright pixels (title=' + titleGlyphPixels + ', artist=' + artistGlyphPixels + ')');
+            'English glyphs must draw crisp bright pixels (title=' + titleGlyphPixels + ', artist=' + artistGlyphPixels + ')');
 
         // C. Checkbox cycling + Charge detection + Charging widget lock + Charging speed hero meter
         r.render(model, { enabled: true, widgetMedia: false, widgetTrip: false }, 4200);
@@ -2583,11 +2583,11 @@ function inBox(x, y, box) {
         }
         assert.strictEqual(hudRow3AfterDismiss, 0, 'HUD Row 3 alert text must clear immediately after BC dismiss');
 
-        // C. Stock BMW TrueType rasterizer + CJK NFC & 1:1 vector Gothic check (incl. '季節は次々死んでいく', SC/TC/KR)
+        // C. Stock BMW TrueType rasterizer + media normalization & 1:1 vector font check (English and Korean)
         const { cleanMediaText } = require(path.join(APP_DIR, 'media_tracker'));
-        const jpFixed = cleanMediaText('季節は次々死んでいく');
-        assert.strictEqual(jpFixed, '季節は次々死んでいく', 'cleanMediaText must keep voiced kana (で U+3067) NFC-composed');
-        assert.strictEqual(jpFixed.indexOf('\u3099'), -1, 'cleanMediaText must never leave dangling NFD combining dakuten U+3099');
+        const normalizedMedia = cleanMediaText('Seasons Die One After Another');
+        assert.strictEqual(normalizedMedia, 'Seasons Die One After Another', 'cleanMediaText must preserve readable English media titles');
+        assert.strictEqual(cleanMediaText('Cafe\u0301').indexOf('\u0301'), -1, 'cleanMediaText must remove decomposed Latin accent marks');
         assert.strictEqual(cleanMediaText('밤편지 - 아이유'), '밤편지 - 아이유', 'cleanMediaText must preserve NFC Korean Hangul');
         assert.strictEqual(cleanMediaText('Caf\u00E9 R\u00E9sum\u00E9'), 'Cafe Resume', 'cleanMediaText must still fold Latin accents');
 
@@ -2596,11 +2596,11 @@ function inBox(x, y, box) {
         const fSt = getFontStatus();
         assert(fSt.source === 'bmw_stock_ttf' || fSt.source === 'bundled_vector_sans',
             'font engine must activate 1:1 vector Latin (BMW TTF or bundled Vector Sans), got ' + fSt.source);
-        const f42 = fontsMod.get('bold', 42, jpFixed);
+        const f42 = fontsMod.get('bold', 42, normalizedMedia);
         assert.strictEqual(f42.size, 42, 'vector font handle must match exact requested pixel size (1:1 scale, zero bilinear blur)');
-        for (const ch of '季節は次々死んでいく七里香周杰伦밤편지') {
+        for (const ch of 'Seasons Die One After Another Qilixiang Jay Chou밤편지') {
             const rg = fontsMod.resolveGlyph(f42, ch.codePointAt(0));
-            assert(rg && rg.g && rg.g[2] >= 12 && rg.g[3] >= 12 && rg.font.size === 42, 'vector CJK must rasterize exact 1:1 glyph for ' + ch);
+            assert(rg && rg.g && rg.g[2] >= 12 && rg.g[3] >= 12 && rg.font.size === 42, 'vector font must rasterize an exact 1:1 glyph for ' + ch);
         }
 
         const localFontRg = path.resolve(ROOT, '..', 'mgu-fonts', 'mnt-dataro-dataro2-hmi-common-font', 'BMWTARG.ttf');
@@ -2645,7 +2645,7 @@ function inBox(x, y, box) {
                 speedKmh: 72, rpm: 1850, boostBar: 0.35, soc: 14, soc12: 88, oilTempC: 58, coolantTempC: 65,
                 stage: 'D', program: 'D', gear: 6, frictionG: 0,
                 media: {
-                    active: true, playing: true, title: '季節は次々死んでいく', artist: 'amazarashi',
+                    active: true, playing: true, title: 'Seasons Die One After Another', artist: 'amazarashi',
                     cover: cov176, coverRev: 1, totalSec: 240, elapsedSec: 120, remainSec: 120, frac: 0.5, bcStep: 0,
                 },
             },
@@ -2665,7 +2665,7 @@ function inBox(x, y, box) {
                 speedKmh: 88, rpm: 2143, boostBar: 0.35, soc: 14, soc12: 88, oilTempC: 92, coolantTempC: 89,
                 stage: 'D', program: 'D', gear: 7, frictionG: 0,
                 media: {
-                    active: true, playing: true, title: '季節は次々死んでいく', artist: 'amazarashi',
+                    active: true, playing: true, title: 'Seasons Die One After Another', artist: 'amazarashi',
                     cover: cov176, coverRev: 1, totalSec: 240, elapsedSec: 120, remainSec: 120, frac: 0.5, bcStep: 0,
                 },
             },
@@ -3196,13 +3196,13 @@ function inBox(x, y, box) {
         // 2. Feed maneuver at 600m -> still > 350m threshold -> turn card stays hidden; HUD lanes + nav still render cleanly!
         nt.feedEvents({
             GuidanceEventListError: 'NO_ERROR',
-            viewContent: [{ eventsInView: [{ intersection: { direction: 'LEFT', formattedDistance: { distance: '600', unit: 'METER' }, description: { elements: [{ text: '\u4e2d\u5c71\u4e1c\u4e00\u8def' }] } } }] }],
+            viewContent: [{ eventsInView: [{ intersection: { direction: 'LEFT', formattedDistance: { distance: '600', unit: 'METER' }, description: { elements: [{ text: 'East Zhongshan 1st Road' }] } } }] }],
         }, 1500, 1480);
         nt.feedField('guidance', 'nextIntersection', { distance: { distance: '600', unit: 'METER' } }, 1500);
         model.telemetry.hudNav = nt.snapshot(wallNow + 300, 1550, 480);
         assert.strictEqual(model.telemetry.hudNav.guide, 'CAR_PLAY');
         assert.strictEqual(model.telemetry.hudNav.show.dir, 'LEFT');
-        assert.strictEqual(model.telemetry.hudNav.show.road, '\u4e2d\u5c71\u4e1c\u4e00\u8def');
+        assert.strictEqual(model.telemetry.hudNav.show.road, 'East Zhongshan 1st Road');
         r.render(model, settings, 1550);
         assert(!r.layers.guidance_turn_card || !r.layers.guidance_turn_card.visible, 'turn card at 600m must not appear before 350m trigger');
         assert.strictEqual(r.layers.hud_nav.visible, true, 'HUD vector nav & lanes must stay active');

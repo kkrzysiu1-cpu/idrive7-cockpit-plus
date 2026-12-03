@@ -180,10 +180,15 @@ function testAppRequiresAndSchema2Catalog() {
   const appEntry = catalog.components.find((c) => c.id === 'id7_cockpit_plus');
   assert.ok(toolEntry && toolEntry.kind === 'tool' && toolEntry.artifact && toolEntry.artifact.sha256);
   assert.ok(appEntry && appEntry.kind === 'app' && appEntry.artifact && appEntry.artifact.sha256);
+<<<<<<< Updated upstream
   assert.ok(toolEntry.texts && toolEntry.texts['zh-CN'] && toolEntry.texts['zh-CN'].title, 'tool catalog entry must include zh-CN texts');
   assert.ok(appEntry.texts && appEntry.texts['zh-CN'] && appEntry.texts['zh-CN'].title, 'app catalog entry must include zh-CN texts');
   assert.ok(toolEntry.texts && toolEntry.texts['zh-TW'] && toolEntry.texts['zh-TW'].title, 'tool catalog entry must include zh-TW texts');
   assert.ok(appEntry.texts && appEntry.texts['zh-TW'] && appEntry.texts['zh-TW'].title, 'app catalog entry must include zh-TW texts');
+=======
+  assert.ok(toolEntry.texts && toolEntry.texts['en-EN'] && toolEntry.texts['en-EN'].title, 'tool catalog entry must include en-EN texts');
+  assert.ok(appEntry.texts && appEntry.texts['en-EN'] && appEntry.texts['en-EN'].title, 'app catalog entry must include en-EN texts');
+>>>>>>> Stashed changes
   assert.strictEqual(appEntry.requires['cockpit-fullview'], toolEntry.version);
 
   const toolTgz = path.join(ROOT, 'dist', toolEntry.artifact.name);
@@ -609,28 +614,29 @@ function testClusterWidgetPlateToggles() {
 }
 
 function testSimplifiedChineseLocaleAndPackage() {
-  // After testAppRequiresAndSchema2Catalog ran build_catalog.js (default --language zh-CN),
-  // inspect the built package tarball & staged files for genuine zh-CN localization.
+  // After testAppRequiresAndSchema2Catalog ran build_catalog.js (default --language en-EN),
+  // inspect the built package tarball & staged files for genuine en-EN localization.
   const appSpec = JSON.parse(fs.readFileSync(path.join(ROOT, 'apps', 'id7_cockpit_plus', 'app.json'), 'utf8'));
   const builtLocalePath = path.join(ROOT, 'dist', 'id7_cockpit_plus', 'source', 'javascript', 'kit', 'locale.json');
-  assert.ok(fs.existsSync(builtLocalePath), 'zh-CN release build must emit kit/locale.json');
+  assert.ok(fs.existsSync(builtLocalePath), 'en-EN release build must emit kit/locale.json');
   const builtLocale = JSON.parse(fs.readFileSync(builtLocalePath, 'utf8'));
-  assert.strictEqual(builtLocale.language, 'zh-CN');
-  assert.strictEqual(builtLocale.strings['Full-screen CarPlay map host'], '仪表地图显示模式');
-  assert.strictEqual(builtLocale.strings['TIRE PRESSURE & TEMP'], '胎压与胎温');
+  assert.strictEqual(builtLocale.language, 'en-EN');
+  assert.strictEqual(builtLocale.strings['Full-screen CarPlay map host'], 'Full-screen CarPlay map host');
+  assert.strictEqual(builtLocale.strings['TIRE PRESSURE & TEMP'], 'TIRE PRESSURE & TEMP');
 
   const appTgz = path.join(ROOT, 'dist', `id7_cockpit_plus@${appSpec.version}.tgz`);
   const entries = readTarEntries(appTgz);
   const pkgJson = JSON.parse(entries.get('package/package.json').toString('utf8'));
-  assert.strictEqual(pkgJson.version, appSpec.version, 'zh-CN package must preserve clean SemVer');
+  assert.strictEqual(pkgJson.version, appSpec.version, 'en-EN package must preserve clean SemVer');
 
   const zhBundleEntry = entries.get('package/rhmiData/variantGroups/Common/texts/zh_CN.json');
-  assert.ok(zhBundleEntry, 'zh-CN package must include rhmiData/variantGroups/Common/texts/zh_CN.json');
+  assert.ok(zhBundleEntry, 'en-EN package must include rhmiData/variantGroups/Common/texts/zh_CN.json');
   const bundleStrings = JSON.parse(zhBundleEntry.toString('utf8'));
   const vals = Object.values(bundleStrings);
-  assert.ok(vals.includes('通用设置') && vals.includes('地图模式与导航卡片设置'), 'RHMI StringBundle must contain Simplified Chinese titles');
+  assert.ok(vals.includes('General') && vals.includes('Cluster Nav & Speed Layout'), 'RHMI StringBundle must contain Simplified Chinese titles');
   assert.ok(Object.prototype.hasOwnProperty.call(bundleStrings, 'SID_CN_DYNAMIC_0000'), 'SID_CN_DYNAMIC pool must be pre-allocated');
 
+<<<<<<< Updated upstream
   const twBundleEntry = entries.get('package/rhmiData/variantGroups/Common/texts/zh_TW.json');
   assert.ok(twBundleEntry, 'release package must also include rhmiData/variantGroups/Common/texts/zh_TW.json');
   const twBundleStrings = JSON.parse(twBundleEntry.toString('utf8'));
@@ -640,6 +646,10 @@ function testSimplifiedChineseLocaleAndPackage() {
   // Verify 100% of app.json UI strings have zh-CN AND zh-TW translations
   const zhDict = JSON.parse(fs.readFileSync(path.join(ROOT, 'vendor', 'cauliflowermossgrape-idrive7-apps', 'kit', 'runtime', 'locales', 'zh-CN.json'), 'utf8'));
   const twDict = JSON.parse(fs.readFileSync(path.join(ROOT, 'vendor', 'cauliflowermossgrape-idrive7-apps', 'kit', 'runtime', 'locales', 'zh-TW.json'), 'utf8'));
+=======
+  // Verify 100% of app.json UI strings have en-EN translations
+  const zhDict = JSON.parse(fs.readFileSync(path.join(ROOT, 'vendor', 'cauliflowermossgrape-idrive7-apps', 'kit', 'runtime', 'locales', 'en-EN.json'), 'utf8'));
+>>>>>>> Stashed changes
   const missingAppKeys = [];
   const checkKey = (s) => { if (s && /[A-Za-z]/.test(s) && (!zhDict[s] || !twDict[s])) missingAppKeys.push(s); };
   checkKey(appSpec.title);
@@ -652,9 +662,15 @@ function testSimplifiedChineseLocaleAndPackage() {
     checkKey(st.label);
     for (const opt of st.options || []) checkKey(opt[1]);
   }
+<<<<<<< Updated upstream
   assert.strictEqual(missingAppKeys.length, 0, 'Missing zh-CN/zh-TW translations for app.json keys: ' + missingAppKeys.join(', '));
 
   // Verify every Chinese translation character in zh-CN.json and zh-TW.json is covered by baked cjk_gothic.pack
+=======
+  assert.strictEqual(missingAppKeys.length, 0, 'Missing en-EN translations for app.json keys: ' + missingAppKeys.join(', '));
+
+  // Verify every Chinese translation character in en-EN.json is covered by baked cjk_gothic.pack
+>>>>>>> Stashed changes
   const { Canvas } = require(path.join(ROOT, 'vendor', 'cauliflowermossgrape-idrive7-apps', 'kit', 'runtime', 'canvas'));
   const fontsMod = require(path.join(ROOT, 'vendor', 'cauliflowermossgrape-idrive7-apps', 'kit', 'runtime', 'fonts'));
   const { installStockBmwFonts } = require(path.join(ROOT, 'apps', 'id7_cockpit_plus', 'bmw_font'));
@@ -672,6 +688,7 @@ function testSimplifiedChineseLocaleAndPackage() {
   }
   assert.strictEqual(missing.length, 0, 'Missing CJK glyphs in cjk_gothic.pack: ' + missing.join(','));
 
+<<<<<<< Updated upstream
   // Verify runtime setLanguage('zh-TW') switches translated terms dynamically
   const builtI18nPath = path.join(ROOT, 'dist', 'id7_cockpit_plus', 'source', 'javascript', 'kit', 'i18n.js');
   delete require.cache[require.resolve(builtLocalePath)];
@@ -685,14 +702,17 @@ function testSimplifiedChineseLocaleAndPackage() {
   assert.strictEqual(builtI18n.getLanguage(), 'zh-CN');
 
   // Verify HUD road banner preserves Chinese road names instead of stripping via foldAscii
+=======
+  // Verify HUD road banner preserves English road names instead of stripping via foldAscii
+>>>>>>> Stashed changes
   const builtJsDir = path.join(ROOT, 'dist', 'id7_cockpit_plus', 'source', 'javascript');
   const { drawHudRoadBanner, cleanDisplayText, ROAD_W, ROAD_H } = require(path.join(builtJsDir, 'hud_nav_renderer.js'));
-  assert.strictEqual(cleanDisplayText('进入 非机动车道'), '进入 非机动车道');
+  assert.strictEqual(cleanDisplayText('Enter the bike lane'), 'Enter the bike lane');
   const roadCv = new Canvas(ROAD_W, ROAD_H);
-  assert.strictEqual(drawHudRoadBanner(roadCv, { road: '中环高架路' }), true, 'HUD road banner must render Chinese road names');
+  assert.strictEqual(drawHudRoadBanner(roadCv, { road: 'Central Ring Viaduct' }), true, 'HUD road banner must render English road names');
   let litPx = 0;
   for (let i = 3; i < roadCv.d.length; i += 4) if (roadCv.d[i] > 100) litPx++;
-  assert.ok(litPx > 200, 'HUD Chinese road name must produce visible glyphs (got ' + litPx + ' px)');
+  assert.ok(litPx > 200, 'HUD road name must produce visible glyphs (got ' + litPx + ' px)');
 }
 
 function main() {

@@ -25,7 +25,7 @@
       "icon": "apps/id7_cockpit_plus/icon.png",
       "build": {
         "python": "vendor/cauliflowermossgrape-idrive7-apps/kit/tools/build.py",
-        "args": ["--app-root", ".", "--language", "zh-CN", "--omit-sdk", "id7_cockpit_plus"],
+        "args": ["--app-root", ".", "--language", "en-EN", "--omit-sdk", "id7_cockpit_plus"],
         "output": "dist/id7_cockpit_plus"
       }
     }

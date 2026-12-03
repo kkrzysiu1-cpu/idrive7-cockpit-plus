@@ -2717,9 +2717,7 @@ class OverlayRenderer {
         }
 
         const finStr = c.finishTimeText || '--:--';
-        const remLabel = c.remainText
-            ? (getLanguage() === 'zh-CN' ? ('\u5269\u4f59 ' + c.remainText) : (c.remainText + ' ' + tr('remaining')))
-            : tr('Plugged in');
+        const remLabel = c.remainText ? (c.remainText + ' ' + tr('remaining')) : tr('Plugged in');
 
         if (!cards.length) {
             drawTextBoldShadow(cv, tr('EST. FINISH'), midX, 178, 20, COL.tagGray, { font: 'bold', align: 'center' });
@@ -3320,6 +3318,7 @@ class OverlayRenderer {
         const drawTxt = plateOn ? drawTextClean : drawTextOutline;
         const sc = clamp(Number(scaleOpt) || 1.0, 0.75, 1.45);
 
+<<<<<<< Updated upstream
         const lang = getLanguage();
         const isTw = lang === 'zh-TW';
         const isZh = lang === 'zh-CN' || isTw;
@@ -3327,15 +3326,24 @@ class OverlayRenderer {
         const hourWord = isTw ? '\u5c0f\u6642' : '\u5c0f\u65f6';
         const minLongWord = isTw ? '\u5206\u9418' : '\u5206\u949f';
         const etaPrefix = eta.text ? (isZh ? (eta.text + ' ' + arriveWord) : ('ETA ' + eta.text)) : '';
+=======
+        const etaPrefix = eta.text ? ('ETA ' + eta.text) : '';
+>>>>>>> Stashed changes
         const parts = [];
         if (typeof eta.remainSec === 'number' && isFinite(eta.remainSec) && eta.remainSec > 0) {
             const mins = Math.max(1, Math.round(eta.remainSec / 60));
             if (mins >= 60) {
                 const h = Math.floor(mins / 60);
                 const m = mins % 60;
+<<<<<<< Updated upstream
                 parts.push(isZh ? (h + hourWord + (m > 0 ? (m + '\u5206') : '')) : (h + 'h' + (m > 0 ? (' ' + m + 'm') : '')));
             } else {
                 parts.push(isZh ? (mins + minLongWord) : (mins + ' min'));
+=======
+                parts.push(h + 'h' + (m > 0 ? (' ' + m + 'm') : ''));
+            } else {
+                parts.push(mins + ' min');
+>>>>>>> Stashed changes
             }
         }
         if (typeof eta.remainMeters === 'number' && isFinite(eta.remainMeters) && eta.remainMeters > 0) {

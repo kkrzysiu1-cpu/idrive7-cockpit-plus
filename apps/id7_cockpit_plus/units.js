@@ -148,8 +148,12 @@ function resolveUnits(settingsObj, detectedCarUnits) {
     else if (sys === 'uk') base = Object.assign({}, UK_PRESET);
     else {
         const car = detectedCarUnits && typeof detectedCarUnits === 'object' ? detectedCarUnits : {};
+<<<<<<< Updated upstream
         const lang = getLanguage();
         const fallbackPreset = (lang === 'zh-CN' || lang === 'zh-TW') ? METRIC_PRESET : US_PRESET;
+=======
+        const fallbackPreset = getLanguage() === 'en-EN' ? METRIC_PRESET : US_PRESET;
+>>>>>>> Stashed changes
         base = Object.assign({}, fallbackPreset, car);
         base.system = 'auto';
         if (base.distUnit === 'mi') {

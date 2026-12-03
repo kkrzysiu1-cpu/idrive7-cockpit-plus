@@ -67,24 +67,24 @@
 </style>
 </head>
 <body>
-  <h1>Cockpit+ · BMW G20 330i (KOMBI4 + HUD) 本地实时预览台</h1>
-  <div class="sub">1920&times;720 G20 330i B48 纯燃油（公制 km/h · L/100km · °C · bar）全屏导航 + 800&times;480 HUD 合成模拟器</div>
+  <h1>Cockpit+ · BMW G20 330i (KOMBI4 + HUD) Local Live Preview</h1>
+  <div class="sub">1920&times;720 G20 330i B48 Gasoline (metric km/h · L/100km · °C · bar) full-screen navigation + 800&times;480 HUD simulator</div>
 
   <div class="toolbar">
-    <label><input type="checkbox" id="carView" checked> 显示实车表圈框架</label>
-    <label>仪表底图:
+    <label><input type="checkbox" id="carView" checked> Show production cluster bezel</label>
+    <label>Cluster background:
       <select id="clusterStyle">
-        <option value="alpina" selected>G20 330i 阿尔宾娜 KOMBI4 (FullView 1632×720)</option>
-        <option value="media">对比：530e 混动实拍 + 媒体封面</option>
-        <option value="edrive">对比：530e 混动实拍 + eDrive</option>
-        <option value="autohold">对比：530e 公制实拍 + AUTO H</option>
-        <option value="telltales">对比：530e 警示灯实拍</option>
+        <option value="alpina" selected>G20 330i Alpina KOMBI4 (FullView 1632×720)</option>
+        <option value="media">Compare: 530e PHEV photo + media cover</option>
+        <option value="edrive">Compare: 530e PHEV photo + eDrive</option>
+        <option value="autohold">Compare: 530e metric photo + AUTO H</option>
+        <option value="telltales">Compare: 530e warning lights photo</option>
       </select>
     </label>
     <label>Map Source:
       <select id="mapSource">
-        <option value="carplay" selected>CarPlay / 全屏地图 (waze-on-cluster)</option>
-        <option value="bmw">BMW 原车地图背景</option>
+        <option value="carplay" selected>CarPlay / full-screen map (waze-on-cluster)</option>
+        <option value="bmw">BMW stock map background</option>
       </select>
     </label>
     <label title="Preview overlap if BMW's optional secondary km/h box is left enabled"><input type="checkbox" id="bmwSecondSpeed"> BMW Second Speed (km/h)</label>
@@ -178,26 +178,26 @@ let manualState = {
 };
 
 const PRESETS = [
-  { id: 'demo', label: 'G20 330i 演示循环 (Demo)', mode: 'demo' },
-  { id: 'city_nav', label: '城市导航巡航 (62 km/h · D5)', mode: 'manual', v: { speed: 62, rpm: 1850, gear: 5, stage: 'D', program: 'D', oil: 92, coolant: 90, boost: 0.24, gLong: 0.02, pedalPct: 20, driverBraking: false, absActive: false, tyreFlBar: 2.4, navActive: true } },
-  { id: 'hwy_cruise', label: '高速巡航 (120 km/h · D8)', mode: 'manual', v: { speed: 120, rpm: 2050, gear: 8, stage: 'D', program: 'D', oil: 98, coolant: 92, boost: 0.36, gLong: 0.01, pedalPct: 24, driverBraking: false, absActive: false, tyreFlBar: 2.4, navActive: true } },
-  { id: 'cold_warm', label: '冷车暖机 (机油 52°C · D4)', mode: 'manual', v: { speed: 48, rpm: 2100, gear: 4, stage: 'D', program: 'D', oil: 52, coolant: 76, boost: 0.16, gLong: 0.03, pedalPct: 24, driverBraking: false, absActive: false, tyreFlBar: 2.4, navActive: true } },
-  { id: 'sport_boost', label: 'Sport 急加速 (0.95 bar · S4)', mode: 'manual', v: { speed: 108, rpm: 4250, gear: 4, stage: 'D', program: 'S', oil: 102, coolant: 94, boost: 0.95, gLong: 0.28, pedalPct: 72, driverBraking: false, absActive: false, tyreFlBar: 2.4, navActive: true } },
-  { id: 'hard_brake', label: '重刹 + ABS (0.58g)', mode: 'manual', v: { speed: 78, rpm: 1650, gear: 5, stage: 'D', program: 'D', oil: 94, coolant: 91, boost: 0, gLong: -0.58, pedalPct: 0, driverBraking: true, absActive: true, tyreFlBar: 2.4, navActive: true } },
-  { id: 'low_tpms', label: '左前胎压偏低 (1.9 bar)', mode: 'manual', v: { speed: 68, rpm: 1900, gear: 5, stage: 'D', program: 'D', oil: 92, coolant: 90, boost: 0.22, gLong: 0.02, pedalPct: 20, driverBraking: false, absActive: false, tyreFlBar: 1.9, navActive: true } },
-  { id: 'park_idle', label: '停车怠速 (P 档)', mode: 'manual', v: { speed: 0, rpm: 740, gear: 0, stage: 'P', program: 'D', oil: 88, coolant: 90, boost: 0, gLong: 0, pedalPct: 0, driverBraking: true, absActive: false, tyreFlBar: 2.4, navActive: false } },
+  { id: 'demo', label: 'G20 330i Demo cycle (Demo)', mode: 'demo' },
+  { id: 'city_nav', label: 'City navigation cruise (62 km/h · D5)', mode: 'manual', v: { speed: 62, rpm: 1850, gear: 5, stage: 'D', program: 'D', oil: 92, coolant: 90, boost: 0.24, gLong: 0.02, pedalPct: 20, driverBraking: false, absActive: false, tyreFlBar: 2.4, navActive: true } },
+  { id: 'hwy_cruise', label: 'Highway cruise (120 km/h · D8)', mode: 'manual', v: { speed: 120, rpm: 2050, gear: 8, stage: 'D', program: 'D', oil: 98, coolant: 92, boost: 0.36, gLong: 0.01, pedalPct: 24, driverBraking: false, absActive: false, tyreFlBar: 2.4, navActive: true } },
+  { id: 'cold_warm', label: 'Cold start warm-up (oil 52°C · D4)', mode: 'manual', v: { speed: 48, rpm: 2100, gear: 4, stage: 'D', program: 'D', oil: 52, coolant: 76, boost: 0.16, gLong: 0.03, pedalPct: 24, driverBraking: false, absActive: false, tyreFlBar: 2.4, navActive: true } },
+  { id: 'sport_boost', label: 'Sport Hard acceleration (0.95 bar · S4)', mode: 'manual', v: { speed: 108, rpm: 4250, gear: 4, stage: 'D', program: 'S', oil: 102, coolant: 94, boost: 0.95, gLong: 0.28, pedalPct: 72, driverBraking: false, absActive: false, tyreFlBar: 2.4, navActive: true } },
+  { id: 'hard_brake', label: 'Hard braking + ABS (0.58g)', mode: 'manual', v: { speed: 78, rpm: 1650, gear: 5, stage: 'D', program: 'D', oil: 94, coolant: 91, boost: 0, gLong: -0.58, pedalPct: 0, driverBraking: true, absActive: true, tyreFlBar: 2.4, navActive: true } },
+  { id: 'low_tpms', label: 'Front-left tire pressure low (1.9 bar)', mode: 'manual', v: { speed: 68, rpm: 1900, gear: 5, stage: 'D', program: 'D', oil: 92, coolant: 90, boost: 0.22, gLong: 0.02, pedalPct: 20, driverBraking: false, absActive: false, tyreFlBar: 1.9, navActive: true } },
+  { id: 'park_idle', label: 'Parked idle (P gear)', mode: 'manual', v: { speed: 0, rpm: 740, gear: 0, stage: 'P', program: 'D', oil: 88, coolant: 90, boost: 0, gLong: 0, pedalPct: 0, driverBraking: true, absActive: false, tyreFlBar: 2.4, navActive: false } },
 ];
 
 const SLIDERS = [
-  { key: 'speed', label: '车速 (km/h)', min: 0, max: 260, step: 1 },
-  { key: 'rpm', label: '转速 (RPM)', min: 0, max: 7000, step: 50 },
-  { key: 'gear', label: '档位 (1-8)', min: 1, max: 8, step: 1 },
-  { key: 'boost', label: '涡轮增压 (bar)', min: 0, max: 1.5, step: 0.02 },
-  { key: 'oil', label: '机油温度 (°C)', min: 20, max: 135, step: 1 },
-  { key: 'coolant', label: '水温 (°C)', min: 30, max: 120, step: 1 },
-  { key: 'gLong', label: '纵向 G 值 (-刹车/+加速)', min: -0.75, max: 0.5, step: 0.01 },
-  { key: 'pedalPct', label: '油门踏板 (%)', min: 0, max: 100, step: 1 },
-  { key: 'tyreFlBar', label: '左前胎压 (bar)', min: 1.4, max: 3.0, step: 0.05 },
+  { key: 'speed', label: 'Speed (km/h)', min: 0, max: 260, step: 1 },
+  { key: 'rpm', label: 'RPM (RPM)', min: 0, max: 7000, step: 50 },
+  { key: 'gear', label: 'Gear (1-8)', min: 1, max: 8, step: 1 },
+  { key: 'boost', label: 'Turbo boost (bar)', min: 0, max: 1.5, step: 0.02 },
+  { key: 'oil', label: 'Oil temperature (°C)', min: 20, max: 135, step: 1 },
+  { key: 'coolant', label: 'Coolant temperature (°C)', min: 30, max: 120, step: 1 },
+  { key: 'gLong', label: 'Longitudinal G (-braking/+acceleration)', min: -0.75, max: 0.5, step: 0.01 },
+  { key: 'pedalPct', label: 'Accelerator pedal (%)', min: 0, max: 100, step: 1 },
+  { key: 'tyreFlBar', label: 'Front-left tire pressure (bar)', min: 1.4, max: 3.0, step: 0.05 },
 ];
 
 function buildUiControls() {
@@ -231,7 +231,7 @@ function buildUiControls() {
 
   const progDiv = document.createElement('div');
   progDiv.className = 'ctrl';
-  progDiv.innerHTML = '<span>挡位 / 驾驶模式</span><div class="ctrl-row"><select id="sel_stage"><option value="D">D</option><option value="P">P</option><option value="R">R</option><option value="N">N</option></select><select id="sel_program"><option value="D">D (Comfort)</option><option value="S">S (Sport)</option><option value="M">M (手动)</option></select></div>';
+  progDiv.innerHTML = '<span>Gear / Drive mode</span><div class="ctrl-row"><select id="sel_stage"><option value="D">D</option><option value="P">P</option><option value="R">R</option><option value="N">N</option></select><select id="sel_program"><option value="D">D (Comfort)</option><option value="S">S (Sport)</option><option value="M">M (Manual)</option></select></div>';
   progDiv.querySelector('#sel_stage').onchange = (ev) => {
     manualState.stage = ev.target.value;
     pushManual();
@@ -244,9 +244,9 @@ function buildUiControls() {
 
   const brDiv = document.createElement('div');
   brDiv.className = 'ctrl';
-  brDiv.innerHTML = '<label><input type="checkbox" id="chk_driverBraking"> 刹车踏板</label>' +
-    '<label><input type="checkbox" id="chk_absActive"> ABS 介入</label>' +
-    '<label><input type="checkbox" id="chk_navActive" checked> 导航路线 (5AU/转向卡/ETA)</label>';
+  brDiv.innerHTML = '<label><input type="checkbox" id="chk_driverBraking"> Brake pedal</label>' +
+    '<label><input type="checkbox" id="chk_absActive"> ABS active</label>' +
+    '<label><input type="checkbox" id="chk_navActive" checked> Navigation route (5AU/turn card/ETA)</label>';
   brDiv.querySelector('#chk_driverBraking').onchange = (ev) => { manualState.driverBraking = ev.target.checked; pushManual(); };
   brDiv.querySelector('#chk_absActive').onchange = (ev) => { manualState.absActive = ev.target.checked; pushManual(); };
   brDiv.querySelector('#chk_navActive').onchange = (ev) => { manualState.navActive = ev.target.checked; pushManual(); };
@@ -722,14 +722,14 @@ function drawHostedFullviewMap(ctx, rect, applyBezelMask, featherPx) {
   ctx.fillStyle = 'rgba(205, 224, 245, 0.78)';
   ctx.textAlign = 'left';
   if (rw >= 1400) {
-    ctx.fillText('天府大道中段', cx - 565, ry + 265);
-    ctx.fillText('世纪城路', cx - 510, ry + 485);
-    ctx.fillText('绕城高速 G4202', cx + 380, ry + 245);
-    ctx.fillText('科华南路', cx + 335, ry + 455);
+    ctx.fillText('Tianfu Avenue Middle Section', cx - 565, ry + 265);
+    ctx.fillText('Century City Road', cx - 510, ry + 485);
+    ctx.fillText('Ring Expressway G4202', cx + 380, ry + 245);
+    ctx.fillText('South Kehua Road', cx + 335, ry + 455);
   }
   ctx.textAlign = 'center';
   ctx.fillStyle = 'rgba(232, 242, 255, 0.88)';
-  ctx.fillText('当前位置 · 绿地468公馆', cx, routeY0 + 36);
+  ctx.fillText('Current location · Greenland 468 Residence', cx, routeY0 + 36);
 
   // Car puck
   const puckY = routeY1 + (routeY0 - routeY1) * 0.42;

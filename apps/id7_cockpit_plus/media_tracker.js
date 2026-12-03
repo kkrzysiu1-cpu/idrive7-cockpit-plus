@@ -81,8 +81,8 @@ function cleanMediaText(raw, maxLen) {
         .replace(/\uFF1A/g, ':')
         .replace(/\uFF5E/g, '~');
     if (typeof mapped.normalize === 'function') {
-        // Strip Latin combining diacritics (U+0300..U+036F) then re-compose NFC so Japanese
-        // dakuten/handakuten (e.g. 'で', 'が', 'ぱ') and Korean Hangul stay intact!
+        // Strip Latin combining diacritics (U+0300..U+036F), then re-compose NFC so voiced
+        // and semi-voiced kana marks and Korean Hangul remain intact.
         mapped = mapped.normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC');
     }
     let kept = '';

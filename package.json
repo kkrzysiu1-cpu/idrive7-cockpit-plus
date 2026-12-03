@@ -8,6 +8,6 @@
     "test": "node test/run_tests.js && node test/fullview_companion_test.js",
     "bench": "node bench/server.js",
     "build:stub": "python3 vendor/cauliflowermossgrape-idrive7-apps/kit/tools/build.py --app-root . --stub-sdk id7_cockpit_plus",
-    "build:release": "python3 vendor/cauliflowermossgrape-idrive7-apps/kit/tools/build.py --app-root . --language zh-CN --omit-sdk id7_cockpit_plus"
+    "build:release": "python3 vendor/cauliflowermossgrape-idrive7-apps/kit/tools/build.py --app-root . --language en-EN --omit-sdk id7_cockpit_plus"
   }
 }

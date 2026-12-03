@@ -280,7 +280,7 @@ function findPython() {
 
 function launchWorker() {
     const pyBin = findPython();
-    const benchLang = process.env.BENCH_LANG || 'zh-CN';
+    const benchLang = process.env.BENCH_LANG || 'en-EN';
     const buildOut = execFileSync(pyBin, [BUILD_SCRIPT, '--app-root', ROOT_DIR, '--language', benchLang, '--stub-sdk', APP_ID], {
         cwd: ROOT_DIR,
         env: Object.assign({}, process.env, { OAP_STUB_SDK: '1' }),
