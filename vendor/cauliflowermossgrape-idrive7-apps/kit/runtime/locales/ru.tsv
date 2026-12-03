@@ -1,1863 +1,1702 @@
-# English<TAB>Русский. Только отображаемый текст; поля протокола и значения настроек не изменяются.
-M Vitals	M Vitals
-Redline	Обороты
-Virtual Dyno	Диностенд
-Brake Test	Тест тормозов
-Drag Timer	Драг-таймер
-G-Force	Перегрузка
-Warm-Up	Прогрев
-Fault Scanner	Сканер ошибок
+# English<TAB>Polski. Tłumaczone są wyłącznie teksty wyświetlane; pola protokołu i wartości ustawień pozostają bez zmian.
+M Vitals	Wskaźniki M
+Redline	Czerwona strefa obrotomierza
+Virtual Dyno	Wirtualna hamownia
+Brake Test	Test hamulców
+Drag Timer	Pomiar czasu przyspieszenia
+G-Force	Miernik przeciążeń G
+Warm-Up	Rozgrzewka silnika
+Fault Scanner	Skaner usterek
 eDrive	eDrive
-Service	Обслуживание
+Service	Serwis
 Doom	Doom
-Settings	Настройки
-Version	Версия
-Next page	Следующая страница
-Previous page	Предыдущая
-Next item	Следующий пункт
-Details	Сведения
-Read now	Считать
-Scan now	Сканировать
-Scan again	Сканировать снова
-Clear all	Очистить всё
-Reset max	Сбросить максимум
-Reset run	Сбросить заезд
-Cancel run	Отменить заезд
-Yes, clear	Да, очистить
-Clear log	Очистить журнал
-Delete all	Удалить всё
-Reset best	Сбросить рекорд
-Current	Текущие
-Incl. history	С историей
-Start page	Начальная страница
-Engine	Двигатель
-Engine torque	Момент двигателя
-Chassis	Шасси
-Thermals	Температуры
-Fuel & ignition	Топливо и зажигание
-Colour theme	Цветовая тема
-M Red	M Red
-M Tricolour	M Tricolour
-Ice White	Ice White
-Night Amber	Night Amber
-Demo data	Демоданные
-Auto	Авто
-Always	Всегда
-Never	Никогда
-On	Вкл.
-Off	Выкл.
-Yes	Да
-No	Нет
-Show	Показывать
-Hide	Скрыть
-Auto (first that works)	Авто (первый рабочий)
-Auto (learned)	Авто (обучение)
-Hide (RWD)	Скрыть (задний привод)
-No (12 V only)	Нет (только 12 В)
-Speed unit	Единица скорости
-Speed display rate	Частота показа скорости
-Speed	Скорость
-Power unit	Единица мощности
-Torque unit	Единица момента
-Temperature unit	Единица температуры
-Pressure unit	Единица давления
-Distance unit	Единица расстояния
-Temperature	Температура
-Celsius	Цельсий
-Fahrenheit	Фаренгейт
-Units	Блоки
-metres	метры
-feet	футы
-miles	мили
-1/4 mile	1/4 мили
-1/8 mile	1/8 мили
-Renderer	Рендерер
-GPU 60 fps (default)	GPU 60 fps (по умолчанию)
-Software	Программный
-Screen layout	Компоновка экрана
-Full screen	Полный экран
-Standard	Стандартный
-Peak hold	Удержание пика
-Peak hold (0 = until reset)	Удержание пика (0 — до сброса)
-Show peak markers	Показывать метки пиков
-Max power (100% on sport display)	Макс. мощность (100% на спортдисплее)
-Power from	Источник мощности
-Sport display	Спортдисплей
-Torque x rpm	Момент × обороты
-Oil temp warning	Предупреждение о температуре масла
-Boost	Наддув
-Boost from	Источник наддува
-Engine unit (OBD)	Блок двигателя (OBD)
-Gearbox oil temperature	Температура масла КПП
-Gearbox temperature (EGS)	Температура КПП (EGS)
-Tyre card	Карточка шин
-Tyre temperatures	Температура шин
-xDrive card	Карточка xDrive
-Intake air temperature	Температура впускного воздуха
-High pressure fuel	Топливо высокого давления
-Low pressure fuel	Топливо низкого давления
-Ignition timing	Опережение зажигания
-Misfire counter	Счётчик пропусков
-Cold rev limit	Лимит оборотов на холодную
-Rev scale up to	Шкала оборотов до
-Cold-engine rev guard	Защита оборотов на холодную
-Oil warm at	Масло прогрето при
-Shift point before redline	Переключение до красной зоны
-Blink and flash at shift point	Мигание при переключении
-Shift light style	Стиль индикатора переключения
-M (green-yellow-red)	M (зелёный-жёлтый-красный)
-Race (green-red-blue)	Race (зелёный-красный-синий)
-Theme colour	Цвет темы
-Weight with driver + fuel	Масса с водителем и топливом
-Body shape (air drag)	Тип кузова (аэродинамика)
-Coupe / sedan	Купе / седан
-Touring / hatch	Универсал / хэтчбек
-SUV	SUV
-Drivetrain loss	Потери в трансмиссии
-Graph up to	График до
-Overlay ECU torque	Наложить момент ЭБУ
-Baseline	Базовый график
-Tests	Тесты
-Distance split	Отрезок дистанции
-One-foot rollout	Вычет первого фута
-Circle size	Диапазон круга
-G-force display rate	Частота показа перегрузки
-Trail length	Длина следа
-Swap left / right	Поменять лево / право
-Counts as hard braking above	Резкое торможение выше
-Oil is warm at	Масло прогрето при
-Coolant is warm at	Охлаждающая жидкость прогрета при
-Rev limit when cold	Лимит оборотов на холодную
-Turbo cool-down after hard driving	Охлаждение турбины после нагрузки
-Hybrid system	Гибридная система
-Battery size when new (gross)	Ёмкость новой батареи (брутто)
-Electric range when full, 20 °C	Запас хода при полном заряде, 20 °C
-Engine starts at	Двигатель запускается при
-Electricity price	Цена электроэнергии
-Read charge every	Считывать заряд каждые
-Read battery health every	Считывать состояние батареи каждые
-Diagnostics page	Страница диагностики
-Diagnostics page (UDS replies)	Страница диагностики (ответы UDS)
-Scan when opened	Сканировать при открытии
-Faults to read	Какие ошибки считывать
-Also read info memory	Также читать информационную память
-Play	Играть
-Continue	Продолжить
-New game	Новая игра
-Back up	Назад
-Turn left	Повернуть влево
-Turn right	Повернуть вправо
-Walk left	Шаг влево
-Walk right	Шаг вправо
-Walk	Идти
-Stand	Стоять
-Weapon	Оружие
-Move speed	Скорость движения
-Slow walk (easiest to steer)	Медленный шаг (проще управлять)
-Run	Бег
-Aim speed (controller turn)	Скорость прицеливания (поворот контроллера)
-Slow	Медленно
-Normal	Нормально
-Fast	Быстро
-Aim direction	Направление прицеливания
-Reversed	Обратное
-Difficulty (new game)	Сложность (новая игра)
-I'm too young to die	Я слишком молод, чтобы умереть
-Too young to die	Слишком молод, чтобы умереть
-Hey, not too rough	Эй, не так грубо
-Not too rough	Не слишком грубо
-Hurt me plenty	Сделай мне больно
-Ultra-Violence	Ультранасилие
-Nightmare!	Кошмар!
-Episode (new game)	Эпизод (новая игра)
-1: Outpost Outbreak	1: Outpost Outbreak
-2: Military Labs	2: Military Labs
-3: Event Horizon	3: Event Horizon
-4: Double Impact	4: Double Impact
-Render resolution	Разрешение рендеринга
-Full: 1920 x 504, every screen pixel	Полное: 1920 × 504, каждый пиксель
-Medium: 1440 x 378	Среднее: 1440 × 378
-Low: 960 x 252	Низкое: 960 × 252
-DEMO	ДЕМО
-EST.	ОЦЕНКА
-OK	ОК
-READY	ГОТОВО
-Ready	Готово
-Oil	Масло
-OIL	МАСЛО
-Coolant	Охлаждающая жидкость
-COOLANT	ОХЛАЖДАЮЩАЯ ЖИДКОСТЬ
-WATER	ОЖ
-RPM	ОБ/МИН
-SPEED	СКОРОСТЬ
-POWER	МОЩНОСТЬ
-TORQUE	МОМЕНТ
-PEAK	ПИК
-PEAK POWER	ПИКОВАЯ МОЩНОСТЬ
-PEAK TORQUE	ПИКОВЫЙ МОМЕНТ
-PEAK DECEL	МАКС. ЗАМЕДЛ.
-DECEL g	ЗАМЕДЛЕНИЕ g
-FROM	ОТ
-WHEN	КОГДА
-DATE	ДАТА
-STATUS	СТАТУС
-VALUE	ЗНАЧ.
-READ	ЧТЕНИЕ
-REPLY	ОТВЕТ
-DECODED	РАСШИФР.
-TEMP	ТЕМП.
-ADDED	ДОБАВЛЕНО
-COST	СТОИМОСТЬ
-LEARNED	ИЗУЧЕНО
-FULL	ПОЛНЫЙ
-RANGE	ЗАПАС
-ENERGY	ЭНЕРГИЯ
-ALL TIME	ЗА ВСЁ ВРЕМЯ
-THIS MONTH	ЭТОТ МЕСЯЦ
-FROM - TO	ОТ — ДО
-WITH ENGINE	С ДВИГАТЕЛЕМ
-LAST CHARGE	ПОСЛЕДНЯЯ ЗАРЯДКА
-IN THE BATTERY NOW	СЕЙЧАС В БАТАРЕЕ
-HV BATTERY	ВЫСОКОВОЛЬТНАЯ БАТАРЕЯ
-OUTSIDE	СНАРУЖИ
-CHARGING	ЗАРЯДКА
-CLIMATE ON	КЛИМАТ ВКЛ.
-CLIMATE & ON-BOARD	КЛИМАТ И БОРТОВАЯ СЕТЬ
-CLIMATE OFF · ON-BOARD	КЛИМАТ ВЫКЛ. · БОРТОВАЯ СЕТЬ
-CLIMATE OFF  ·  ON-BOARD	КЛИМАТ ВЫКЛ. · БОРТОВАЯ СЕТЬ
-ENGINE ON  ·  battery	ДВИГАТЕЛЬ ВКЛ. · батарея
-CHARGING  (engine / DC-DC running)	ЗАРЯДКА (двигатель / DC-DC работает)
-KWH PER DAY, 14 DAYS	кВт·ч В ДЕНЬ, 14 ДНЕЙ
-Engine oil	Масло двигателя
-Engine speed	Обороты двигателя
-Gearbox oil	Масло КПП
-Gearbox (EGS)	КПП (EGS)
-Ambient	Окружающий воздух
-Intake air (IAT)	Впускной воздух (IAT)
-Intake air above outside	Впуск выше наружной
-Ignition timing (before TDC)	Опережение (до ВМТ)
-Misfires	Пропуски зажигания
-Tyres	Шины
-Power	Мощность
-Torque	Момент
-G-force	Перегрузка
-Front	Перед
-FRONT	ПЕРЕД
-Rear	Зад
-FL	ПЛ
-FR	ПП
-RL	ЗЛ
-RR	ЗП
-2WD	2WD
-4WD	4WD
-2WD mode	Режим 2WD
-4WD Sport	4WD Sport
-Sand	Песок
-DERATED / OFF	ОГРАНИЧЕНО / ВЫКЛ.
-Power (torque x rpm)	Мощность (момент × обороты)
-last 5 min	за 5 мин
-this drive	эта поездка
-engine temperatures	температуры двигателя
-heat soak	тепловой нагрев
-needs IAT + outside temperature	нужны IAT и наружная температура
-not available on this car	недоступно на этом автомобиле
-no data	нет данных
-no data from the car	нет данных от автомобиля
-no target	нет целевого значения
-no diagnostic link	нет диагностической связи
-no reading from the engine unit	нет показаний блока двигателя
-No data from the engine unit yet	Пока нет данных блока двигателя
-Values show up here once the car answers. Settings: set one to Show to keep it on screen.	Значения появятся после ответа автомобиля. В настройках выберите «Показывать», чтобы закрепить элемент.
-diagnostic link down	диагностическая связь потеряна
-reading...	чтение…
-engine unit: reading...	блок двигателя: чтение…
-not changing	не изменяется
-no boost from the sport display	нет наддува со спортдисплея
-all-wheel drive detected	обнаружен полный привод
-car sends no torque split	автомобиль не передаёт распределение момента
-transfer case	раздаточная коробка
-transfer case, estimated	раздаточная коробка, оценка
-transfer case: clutch open	раздаточная коробка: муфта разомкнута
-(transfer case)	(раздаточная коробка)
-target	цель
-max	макс.
-min	мин
-engine off	двигатель выключен
-Cyl	Цил.
-cylinders (counted)	цилиндров (подсчитано)
-cylinders (engine unit list)	цилиндров (список ЭБУ)
-car sends	автомобиль передаёт
-sport display sends	спортдисплей передаёт
-stuck at	застряло на
-from	из
-raw	исходное
-front	перед
-Tach	Тахометр
-Shift accuracy	Точность переключений
-Shift log	Переключения
-Recent upshifts	Последние переключения вверх
-LAST SHIFT	ПОСЛЕДНЕЕ ПЕРЕКЛЮЧЕНИЕ
-SHIFT AT	ПЕРЕКЛЮЧЕНИЕ ПРИ
-SHIFT	ПЕРЕКЛЮЧАЙ
-EARLY	РАНО
-LATE	ПОЗДНО
-SPOT ON	ТОЧНО
-LIMITER	ОТСЕЧКА
-COLD	ХОЛОДНО
-COLD REV	ХОЛОДНЫЕ
-COLD  ·  LIMIT	ХОЛОДНО · ЛИМИТ
-OIL COLD  ·  GO EASY	МАСЛО ХОЛОДНОЕ · БЕРЕГИТЕ ДВИГАТЕЛЬ
-AVG	СРЕД.
-No shifts yet - go and use the rev range.	Переключений пока нет — используйте диапазон оборотов.
-rpm vs shift point	об/мин от точки переключения
-Dyno sheet	График диностенда
-Saved runs	Заезды
-No pull yet	Заездов пока нет
-No runs yet.	Заездов пока нет.
-Next run	Следующий заезд
-Recording	Запись
-NEW RUN RECORDED	НОВЫЙ ЗАЕЗД ЗАПИСАН
-BASELINE	БАЗА
-ECU TORQUE	МОМЕНТ ЭБУ
-POWER NOW	ТЕКУЩАЯ МОЩНОСТЬ
-SETUP	ПАРАМЕТРЫ
-SPEED RANGE	ДИАПАЗОН СКОРОСТИ
-Peak	Пик
-estimate at the crank	оценка на коленвале
-waiting for a pull	ожидание заезда
-keep it pinned...	держите полный газ…
-pull too short	заезд слишком короткий
-Full throttle in 3rd gear from ~2000 rpm to the limiter, on a flat road	Полный газ на 3-й передаче примерно с 2000 об/мин до ограничителя на ровной дороге
-Brake test	Тест тормозов
-All stops	Все остановки
-Brake fade	Перегрев тормозов
-History	История
-Last stop	Последняя остановка
-Deceleration	Замедление
-Stopping	Торможение
-STOPPING	ТОРМОЖЕНИЕ
-STOPPED	ОСТАНОВЛЕНО
-BRAKE HARD	ТОРМОЗИТЕ РЕЗКО
-GET ABOVE	РАЗОГНАЙТЕСЬ ВЫШЕ
-BEST	ЛУЧШИЙ
-NEW BEST	НОВЫЙ РЕКОРД
-CONSISTENT	СТАБИЛЬНО
-FADING  +	ПЕРЕГРЕВ +
-WARM  +	НАГРЕВ +
-No stops yet.	Остановок пока нет.
-no stops yet	остановок пока нет
-need 3 stops	нужно 3 остановки
-Brake hard from above	Резко тормозите со скорости выше
-Brake released - stop not counted	Тормоз отпущен — остановка не засчитана
-stop	остановка
-vs best	относительно лучшего
-Drag timer	Драг-таймер
-Speed trace	График скорости
-Splits	Промежуточные результаты
-Best times	Рекорды
-Recent runs	Последние заезды
-Come to a stop to arm	Остановитесь для активации
-Launch when ready	Стартуйте, когда будете готовы
-STOP TO ARM	ОСТАНОВИТЕСЬ ДЛЯ АКТИВАЦИИ
-READY - LAUNCH	ГОТОВО — СТАРТ
-FINISHED	ЗАВЕРШЕНО
-TIMING	ЗАМЕР
-ROLLOUT 1 FT	ВЫЧЕТ 1 ФУТА
-No runs yet - stop, launch, and they show up here.	Заездов пока нет — остановитесь и стартуйте, результаты появятся здесь.
-no best yet	рекорда пока нет
-live speed	текущая скорость
-best	лучший
-error	ошибка
-All-time records	Рекорды за всё время
-Records	Рекорды
-Now	Сейчас
-Session peaks	Пики сессии
-Hardest launch	Самый резкий старт
-Hardest stop	Самое резкое торможение
-Left-hander	Левый поворот
-Right-hander	Правый поворот
-Top speed	Макс. скорость
-Combined	Суммарная
-COMBINED	СУММАРНАЯ
-LATERAL	БОКОВАЯ
-LONGITUDINAL	ПРОДОЛЬНАЯ
-LEFT	ЛЕВО
-RIGHT	ПРАВО
-ACCEL	РАЗГОН
-BRAKE	ТОРМОЖЕНИЕ
-ACC	РАЗГОН
-BRK	ТОРМОЗ
-TOP	МАКС.
-MIN	МИН
-Warm-up	Прогрев
-ENGINE OFF	ДВИГАТЕЛЬ ВЫКЛ.
-NOT WARMING	НЕ ПРОГРЕВАЕТСЯ
-electric driving	движение на электротяге
-drive to warm up	двигайтесь для прогрева
-NO OIL TEMP	НЕТ ТЕМПЕРАТУРЫ МАСЛА
-OIL HOT - EASE OFF	МАСЛО ГОРЯЧЕЕ — СНИЗЬТЕ НАГРУЗКУ
-COOLED - OK TO SWITCH OFF	ОСТЫЛО — МОЖНО ГЛУШИТЬ
-TURBO COOL-DOWN	ОХЛАЖДЕНИЕ ТУРБИНЫ
-WARMING UP	ПРОГРЕВ
-SAFE REV LIMIT	МАКС. ОБОРОТЫ
-COOL-DOWN LEFT	ОСТАЛОСЬ ОХЛАЖДЕНИЯ
-OIL READY IN	МАСЛО ПРОГРЕЕТСЯ ЧЕРЕЗ
-COOLANT READY IN	ОЖ ПРОГРЕЕТСЯ ЧЕРЕЗ
-Oil ready in ~	Масло прогреется примерно через
-Engine off - oil not warming	Двигатель выключен — масло не прогревается
-Oil not warming	Масло не прогревается
-Oil warm	Масло прогрето
-keep it gentle	избегайте нагрузок
-paused - stay under	пауза — не превышайте
-Real electric range	Реальный запас хода на электротяге
-Range	Запас хода
-Energy	Энергия
-Charge log	Зарядки
-Diagnostics	Диагностика
-Signals	Сигналы
-Car signals	Сигналы автомобиля
-Battery diagnostics	Диагностика батареи
-Battery health	Состояние батареи
-12 V battery	Батарея 12 В
-Driving	Движение
-Driving by speed	Расход по скоростям
-Climate (heating / A/C)	Климат
-On-board electrics	Бортовые потребители
-Seat heating	Подогрев сидений
-Steering wheel	Подогрев руля
-Outside	Снаружи
-HV energy	Энергия высоковольтной батареи
-HV voltage	Напряжение высоковольтной батареи
-Charge	Заряд
-Charges	Зарядки
-Totals	Итого
-Where the power goes now	Текущее распределение мощности
-Raw values as the car sends them - for checking the scalings (config.scaling in app.json).	Исходные значения автомобиля — для проверки коэффициентов config.scaling в app.json.
-A value n/a or wrong? Adjust config.battery in apps/edrive/app.json and rebuild.	Значение недоступно или неверно? Измените config.battery в apps/edrive/app.json и пересоберите.
-No hybrid system	Нет гибридной системы
-Hybrid car? Settings > Hybrid system > Yes	Гибрид? Настройки > Гибридная система > Да
-No high-voltage battery answered, so	Высоковольтная батарея не ответила, поэтому
-eDrive shows the 12 V battery only.	eDrive показывает только батарею 12 В.
-No charges logged yet.	Зарядки ещё не записаны.
-Every charge of	Каждая зарядка на
-% or more shows up here,	% и более отображается здесь,
-also overnight charges.	включая ночные зарядки.
-Holds	Вмещает
-Full:	Полный:
-no charge reading yet	пока нет показаний заряда
-no reading yet	пока нет показаний
-no reply	нет ответа
-not read yet	ещё не считано
-not read	не считано
-not started	не начато
-not yet	ещё нет
-none yet	пока нет
-now	сейчас
-today	сегодня
-days ago	дн. назад
-h ago	ч назад
-min ago	мин назад
-s ago	с назад
-learns as you drive electric	обучается при движении на электротяге
-learns as you drive	обучается во время движения
-estimate - learns as you drive electric	оценка — обучается при движении на электротяге
-typical	типичное
-measured	измерено
-(est.)	(оценка)
-(typical)	(типичное)
-your pace now	ваш текущий темп
-your pace	ваш темп
-typical pace	типичный темп
-engine starts at	двигатель запускается при
-last hour  ·  healthy at rest: 12.4-12.8 V	последний час · норма в покое: 12,4–12,8 В
-GOOD  (about 75 %)	ХОРОШО (около 75%)
-HALF  (about 50 %) - drive or charge soon	ПОЛОВИНА (около 50%) — скоро нужна поездка или зарядка
-LOW - charge the battery	НИЗКИЙ — зарядите батарею
-Main page: demo data until the link answers	Главная: демоданные до ответа связи
-CAR SHOWS  (no power distribution from the car yet)	АВТОМОБИЛЬ ПОКАЗЫВАЕТ (распределения мощности пока нет)
-CAR SHOWS  drive	АВТОМОБИЛЬ ПОКАЗЫВАЕТ · движение
-with engine: + = charging the battery, - = still using it	с двигателем: + — зарядка батареи, − — батарея всё ещё расходуется
-screens, units, pumps	экраны, блоки, насосы
-battery temp	температура батареи
-battery temperature	температура батареи
-climate control	климат-контроль
-seat heating	подогрев сидений
-steering wheel	руль
-rear L	заднее левое
-rear R	заднее правое
-pass.	пасс.
-driver	вод.
-link down	связь потеряна
-link up	связь установлена
-no hybrid battery unit: 12 V only	нет блока гибридной батареи: только 12 В
-available	доступно
-n/a	н/д
-Control units	Блоки
-Faults	Ошибки
-Check Control	Предупреждения
-CHECK CONTROL	ПРЕДУПРЕЖДЕНИЯ
-Check Control messages	Предупреждения автомобиля
-Control units that answered	Ответившие блоки управления
-Active now	Активно сейчас
-INFO MEMORY	ИНФОРМАЦИОННАЯ ПАМЯТЬ
-INFO:	ИНФО:
-No faults stored	Сохранённых ошибок нет
-No active Check Control messages	Нет активных предупреждений
-No control unit answered	Ни один блок управления не ответил
-No control unit answered - ignition on?	Ни один блок не ответил — включено ли зажигание?
-No answer	Нет ответа
-no answer	нет ответа
-answering...	ожидание ответа…
-No faults	Нет ошибок
-Nothing to clear	Нечего очищать
-Scan first	Сначала сканируйте
-Scan first, then clear	Сначала сканируйте, затем очищайте
-Press "Scan now" (ignition on)	Нажмите «Сканировать» (зажигание включено)
-Scanning...	Сканирование…
-Asking every control unit...	Опрос всех блоков управления…
-Identifying control units...	Идентификация блоков управления…
-Reading info memory...	Чтение информационной памяти…
-Info memory not read this time (unit busy) - scan again for it	Информационная память не прочитана (блок занят) — повторите сканирование
-Last scan	Последнее сканирование
-Scan failed:	Ошибка сканирования:
-Clears	Будет очищено
-Clearing	Очистка
-Cleared	Очищено
-control units,	блоков управления,
-faults	ошибок
-fault	ошибка
-info	инфо
-more	ещё
-possible texts (depends on unit type)	возможных описаний (зависит от типа блока)
-present right now	присутствует сейчас
-stored	сохранено
-scanning again	повторное сканирование
-Message	Сообщение
-Head unit	Головное устройство
-DME engine	Двигатель DME
+Settings	Ustawienia
+Next page	Następna strona
+Previous page	Poprzednia strona
+Next item	Następny element
+Details	Szczegóły
+Read now	Odczytaj teraz
+Scan now	Skanuj teraz
+Scan again	Skanuj ponownie
+Clear all	Wyczyść wszystko
+Reset max	Wyzeruj maksimum
+Reset run	Zresetuj przejazd
+Cancel run	Anuluj przejazd
+Yes, clear	Tak, wyczyść
+Clear log	Wyczyść dziennik
+Delete all	Usuń wszystko
+Reset best	Zresetuj rekord
+Current	Bieżące
+Incl. history	Z historią
+Start page	Strona startowa
+Engine	Silnik
+Chassis	Podwozie
+Thermals	Temperatury
+Fuel & ignition	Paliwo i zapłon
+Colour theme	Motyw kolorystyczny
+M Red	Czerwony M
+M Tricolour	Trójkolorowy M
+Ice White	Lodowa biel
+Night Amber	Nocny bursztyn
+Demo data	Dane demonstracyjne
+Auto	Automatycznie
+Always	Zawsze
+Never	Nigdy
+On	Włączone
+Off	Wył.
+Yes	Tak
+No	Nie
+Show	Pokaż
+Hide	Ukryj
+Auto (first that works)	Automatyczny (pierwsze dostępne źródło)
+Auto (learned)	automatyczne uczenie się
+Hide (RWD)	Ukryty (napęd na tylne koła)
+No (12 V only)	Nie (tylko akumulator 12 V)
+Speed unit	Jednostka prędkości
+Speed display rate	Częstotliwość odświeżania prędkości
+Speed	Prędkość
+Power unit	Jednostka mocy
+Torque unit	Jednostka momentu obrotowego
+Temperature unit	Jednostka temperatury
+Pressure unit	Jednostka ciśnienia
+Distance unit	Jednostka odległości
+Temperature	Temperatura
+Celsius	Stopnie Celsjusza
+Fahrenheit	Stopnie Fahrenheita
+Units	Jednostki
+metres	metry
+feet	stopy
+miles	mile
+1/4 mile	1/4 mili
+1/8 mile	1/8 mili
+Renderer	Renderer
+GPU 60 fps (default)	GPU 60 kl./s (domyślnie)
+Software	Programowo
+Screen layout	Układ ekranu
+Full screen	Pełny ekran
+Standard	Standardowe
+Peak hold	Zapamiętywanie wartości szczytowej
+Peak hold (0 = until reset)	Zapamiętywanie wartości szczytowej (0 = do resetu)
+Show peak markers	Pokaż znaczniki wartości szczytowej
+Max power (100% on sport display)	Maksymalna moc (100% na wskaźniku sportowym)
+Power from	Źródło mocy
+Sport display	Wskaźnik sportowy
+Torque x rpm	Moment obrotowy × obr./min
+Oil temp warning	Ostrzeżenie o wysokiej temperaturze oleju
+Boost	zwiększyć ciśnienie
+Boost from	Źródło ciśnienia doładowania
+Engine unit (OBD)	Jednostka sterująca silnika (OBD)
+Gearbox oil temperature	Temperatura oleju w skrzyni biegów
+Gearbox temperature (EGS)	Temperatura skrzyni biegów (EGS)
+Tyre card	panel opon
+Tyre temperatures	Temperatura opon
+xDrive card	Panel xDrive
+Intake air temperature	Temperatura powietrza dolotowego
+High pressure fuel	paliwo pod wysokim ciśnieniem
+Low pressure fuel	paliwo pod niskim ciśnieniem
+Ignition timing	Kąt wyprzedzenia zapłonu
+Misfire counter	Liczba pożarów
+Cold rev limit	Ograniczenie prędkości urządzenia chłodzącego
+Rev scale up to	Górna granica skali prędkości
+Cold-engine rev guard	Zabezpieczenie prędkości zimnego silnika
+Oil warm at	Temperatura nagrzewania oleju
+Shift point before redline	Przesuń punkt podpowiedzi (przed czerwoną linią)
+Blink and flash at shift point	Przypomnienie o migającym punkcie zmiany biegów
+Shift light style	Zmień styl światła
+M (green-yellow-red)	Styl M (zielony, żółty, czerwony)
+Race (green-red-blue)	Styl wyścigowy (zielony czerwony niebieski)
+Theme colour	kolor motywu
+Weight with driver + fuel	Masa pojazdu łącznie z kierowcą i paliwem
+Body shape (air drag)	Typ nadwozia (opór powietrza)
+Coupe / sedan	coupe/sedan
+Touring / hatch	kombi/hatchback
+SUV	SUV-a
+Drivetrain loss	Utrata transmisji
+Graph up to	Wykres ograniczenia prędkości
+Overlay ECU torque	Nałożony moment obrotowy ECU
+Baseline	krzywa odniesienia
+Tests	elementy testowe
+Distance split	Segmentacja odległości
+One-foot rollout	Zwolnienie od startu jedną nogą
+Circle size	Zakres dysków
+G-force display rate	Częstotliwość odświeżania wartości G
+Trail length	długość toru
+Swap left / right	Zamień kierunki lewy i prawy
+Counts as hard braking above	Nagły próg hamowania
+Oil is warm at	Docelowa temperatura rozgrzewania oleju
+Coolant is warm at	Docelowa temperatura rozgrzewania płynu chłodzącego
+Rev limit when cold	Ograniczenie prędkości urządzenia chłodzącego
+Turbo cool-down after hard driving	Turbochłodzenie po intensywnej jeździe
+Hybrid system	układ hybrydowy
+Battery size when new (gross)	Całkowita pojemność nowej baterii
+Electric range when full, 20 °C	Żywotność baterii czysto elektrycznej w temperaturze 20°C
+Engine starts at	Moc interwencji silnika
+Electricity price	cena prądu
+Read charge every	Interwał odczytu danych ładowania
+Read battery health every	Interwał odczytu stanu baterii
+Diagnostics page	strona diagnostyczna
+Diagnostics page (UDS replies)	Strona diagnostyczna (odpowiedź UDS)
+Scan when opened	Skanuj podczas otwierania
+Faults to read	Odczytaj zakres usterek
+Also read info memory	Jednocześnie odczytaj pamięć informacyjną
+Play	Rozpocznij grę
+Continue	kontynuować grę
+New game	nowe gry
+Back up	Powrót
+Turn left	skręć w lewo
+Turn right	skręć w prawo
+Walk left	Pan w lewo
+Walk right	Przesuń w prawo
+Walk	chodzić
+Stand	Przestań się ruszać
+Weapon	Zmień broń
+Move speed	Szybkość ruchu
+Slow walk (easiest to steer)	Idź powoli (łatwy do kontrolowania)
+Run	biegnij
+Aim speed (controller turn)	Prędkość celowania (obróć kontroler)
+Slow	powolny
+Normal	normalne
+Fast	Szybko
+Aim direction	kierunek celowania
+Reversed	odwrotny
+Difficulty (new game)	Poziom trudności (nowa gra)
+I'm too young to die	Pierwsze kroki
+Too young to die	Pierwsze kroki
+Hey, not too rough	proste
+Not too rough	proste
+Hurt me plenty	Zwyczajny
+Ultra-Violence	trudne
+Nightmare!	Koszmar!
+Episode (new game)	Rozdziały (nowa gra)
+1: Outpost Outbreak	1: Kryzys placówki
+2: Military Labs	2: Laboratorium wojskowe
+3: Event Horizon	3: Horyzont zdarzeń
+4: Double Impact	4: Podwójne uderzenie
+Render resolution	Rozdzielczość renderowania
+Full: 1920 x 504, every screen pixel	Pełna rozdzielczość: 1920 × 504
+Medium: 1440 x 378	Średni: 1440 × 378
+Low: 960 x 252	Niska: 960 × 252
+DEMO	Demo
+EST.	Oszacuj
+OK	normalne
+READY	gotowy
+Ready	gotowy
+Oil	olej silnikowy
+OIL	olej silnikowy
+Coolant	płyn chłodzący
+COOLANT	płyn chłodzący
+WATER	temperatura wody
+RPM	Prędkość
+SPEED	prędkość
+POWER	Moc
+TORQUE	Moment obrotowy
+PEAK	szczyt
+PEAK POWER	Moc szczytowa
+PEAK TORQUE	Maksymalny moment obrotowy
+PEAK DECEL	maksymalne spowolnienie
+DECEL g	Zwalnianie G
+FROM	zacznij
+WHEN	czas
+DATE	Data
+STATUS	Stan
+VALUE	wartość liczbowa
+READ	przeczytaj
+REPLY	odpowiedź
+DECODED	przeanalizowana wartość
+TEMP	temperatura
+ADDED	zwiększyć
+COST	koszt
+LEARNED	Już się nauczyłem
+FULL	W pełni naładowany
+RANGE	Żywotność baterii
+ENERGY	energia
+ALL TIME	kumulatywne
+THIS MONTH	w tym miesiącu
+FROM - TO	Moc rozruchu i zatrzymania
+WITH ENGINE	silnik pracuje
+LAST CHARGE	ostatnie ładowanie
+IN THE BATTERY NOW	Aktualna energia akumulatora
+HV BATTERY	akumulator wysokiego napięcia
+OUTSIDE	temperatura zewnętrzna
+CHARGING	Ładowanie
+CLIMATE ON	Klimatyzator włączony
+CLIMATE & ON-BOARD	Klimatyzacja i elektryka pojazdu
+CLIMATE OFF · ON-BOARD	Klimatyzator wyłączony · Pobór mocy na pokładzie
+CLIMATE OFF  ·  ON-BOARD	Klimatyzator wyłączony · Pobór mocy na pokładzie
+ENGINE ON  ·  battery	Silnik pracuje · Akumulator
+CHARGING  (engine / DC-DC running)	Ładowanie (praca silnikowa/DC-DC)
+KWH PER DAY, 14 DAYS	Dzienna wydajność ładowania w ciągu ostatnich 14 dni (kWh)
+Engine oil	olej silnikowy
+Engine speed	Prędkość silnika
+Gearbox oil	Temperatura oleju w skrzyni biegów
+Gearbox (EGS)	Skrzynia biegów (EGS)
+Ambient	temperatura otoczenia
+Intake air (IAT)	Temperatura powietrza dolotowego (IAT)
+Intake air above outside	Różnica temperatur powietrza dolotowego i otoczenia
+Ignition timing (before TDC)	Kąt wyprzedzenia zapłonu (przed górnym martwym punktem)
+Misfires	Liczba pożarów
+Tyres	opony
+Power	Moc
+Torque	Moment obrotowy
+G-force	Wartość G
+Front	oś przednia
+FRONT	oś przednia
+Rear	tylna oś
+FL	lewy przód
+FR	prawy przód
+RL	tył lewy
+RR	prawy tył
+2WD	Napęd na dwa koła
+4WD	napęd na cztery koła
+2WD mode	Tryb napędu na dwa koła
+4WD Sport	napęd na cztery koła
+Sand	piaszczysta ziemia
+DERATED / OFF	ograniczone/zamknięte
+Power (torque x rpm)	Moc (moment obrotowy x prędkość)
+last 5 min	prawie 5 minut
+this drive	Ta podróż
+engine temperatures	temperatura silnika
+heat soak	efekt nagrzewania
+needs IAT + outside temperature	Wymaga temperatury powietrza wlotowego i temperatury otoczenia
+not available on this car	Ten pojazd nie obsługuje
+no data	Brak danych
+no data from the car	Nie ma jeszcze danych pojazdu
+no target	Brak wartości docelowej
+no diagnostic link	Brak połączenia diagnostycznego
+no reading from the engine unit	Nie ma jeszcze danych silnika
+No data from the engine unit yet	Dane sterownika silnika nie zostały jeszcze odebrane
+Values show up here once the car answers. Settings: set one to Show to keep it on screen.	Dane wyświetlają się po otrzymaniu odpowiedzi pojazdu, element można przypiąć wybierając w ustawieniach opcję „Pokaż”.
+diagnostic link down	Utracono połączenie diagnostyczne
+reading...	Czytanie…
+engine unit: reading...	Odczyt sterownika silnika...
+not changing	Wartość pozostaje niezmieniona
+no boost from the sport display	Wskaźnik sportowy nie podaje ciśnienia doładowania
+all-wheel drive detected	Wykryto napęd na cztery koła
+car sends no torque split	Pojazd nie zapewnia rozdziału momentu obrotowego
+transfer case	sprawa transferowa
+transfer case, estimated	Szacunkowa sprawa transferowa
+transfer case: clutch open	Odłączone sprzęgło skrzyni rozdzielczej
+ (transfer case)	(sprawa transferu)
+target	cel
+max	maksymalnie
+min	minuty
+engine off	silnik wyłączony
+Cyl	cylinder
+cylinders (counted)	cylinder (liczba)
+cylinders (engine unit list)	Cylinder (lista jednostek sterujących)
+car sends	Raportowanie pojazdów
+sport display sends	Raportowanie instrumentów sportowych
+stuck at	Wartość pozostaje na poziomie
+from	Źródło
+raw	pierwotna wartość
+front	oś przednia
+Tach	obrotomierz
+Shift accuracy	Dokładność zmiany biegów
+Shift log	Zapis zmiany
+Recent upshifts	Niedawna zmiana na wyższy bieg
+LAST SHIFT	Ostatnia zmiana
+SHIFT AT	Prędkość zmiany biegów
+SHIFT	zmieniać biegi
+EARLY	Za wcześnie
+LATE	za późno
+SPOT ON	Dokładne
+LIMITER	Limit obrotów
+COLD	Maszyna chłodząca
+COLD REV	Prędkość chłodzenia
+COLD  ·  LIMIT	Zimny silnik · Górne ograniczenie prędkości
+OIL COLD  ·  GO EASY	Olej silnikowy nie jest gorący · Jedź ostrożnie
+AVG	średnia
+No shifts yet - go and use the rev range.	Nie ma jeszcze żadnych zapisów dotyczących zmiany biegów.
+rpm vs shift point	Prędkość i punkty zmiany biegów
+shifts)	zmiana)
+Dyno sheet	Krzywa mocy
+Saved runs	Test został zapisany
+No pull yet	Nie ma jeszcze przyspieszonego testu
+No runs yet.	Nie ma jeszcze żadnych zapisów z testów.
+Next run	Testuj następnym razem
+Recording	Nagrywanie
+NEW RUN RECORDED	Zapisano nowy test
+BASELINE	punkt odniesienia
+ECU TORQUE	Moment obrotowy ECU
+POWER NOW	Aktualna moc
+SETUP	parametry
+SPEED RANGE	Zakres prędkości
+Peak	szczyt
+estimate at the crank	Oszacuj moc wału korbowego
+waiting for a pull	Czekam na przyspieszone testy
+keep it pinned...	Trzymaj pełny gaz…
+pull too short	Proces testowy jest zbyt krótki
+Full throttle in 3rd gear from ~2000 rpm to the limiter, on a flat road	Przyspieszaj od około 2000 obr/min przy pełnym otwarciu przepustnicy do limitu obrotów na trzecim biegu na płaskiej, zamkniętej drodze
+Brake test	Próba hamulca
+All stops	Całe hamowanie
+Brake fade	zanik hamulca
+History	historia
+Last stop	ostatni hamulec
+Deceleration	Zwolnienie
+Stopping	Hamowanie
+STOPPING	Hamowanie
+STOPPED	Zaparkowany
+BRAKE HARD	Pełne hamowanie
+GET ABOVE	przyspieszyć do góry
+BEST	Najlepiej
+NEW BEST	nowy najlepszy
+CONSISTENT	stabilny
+FADING  +	Tłumienie +
+WARM  +	Tłumienie termiczne +
+No stops yet.	Nie ma jeszcze rekordu hamowania.
+no stops yet	Nie ma jeszcze rekordu hamowania
+need 3 stops	Wymaga 3 hamulców
+Brake hard from above	Rozpocznij pełne hamowanie powyżej prędkości docelowej
+Brake released - stop not counted	Jeśli hamulec zostanie zwolniony wcześniej, tym razem nie będzie to liczone.
+stop	hamulec
+vs best	Najlepsze porównanie
+Drag timer	przyspieszony czas
+Speed trace	Krzywa prędkości pojazdu
+Splits	Wynik przekroju
+Best times	Najlepszy wynik
+Recent runs	ostatnie testy
+Come to a stop to arm	Przygotuj się do testów po zaparkowaniu
+Launch when ready	Zacznij, kiedy będziesz gotowy
+STOP TO ARM	Zaparkuj, aby się przygotować
+READY - LAUNCH	Gotowe, proszę zacząć
+FINISHED	Ukończono
+TIMING	Czas
+ROLLOUT 1 FT	Rozpoczęcie rzutu obronnego z 1 stopy.
+No runs yet - stop, launch, and they show up here.	Nie ma jeszcze żadnego rekordu. Test można rozpocząć po zaparkowaniu samochodu i uruchomieniu.
+no best yet	Nie ma jeszcze najlepszego wyniku
+live speed	Prędkość w czasie rzeczywistym
+best	Najlepiej
+error	Błąd
+All-time records	zapis historyczny
+Records	rekord
+Now	prąd
+Session peaks	Ten szczyt
+Hardest launch	Najmocniejszy początek
+Hardest stop	Najbardziej przekonujący
+Left-hander	Zegnij w lewo
+Right-hander	Pochyl się w prawo
+Top speed	maksymalna prędkość
+Combined	Wynikowa wartość G
+COMBINED	synteza
+LATERAL	Poziomy
+LONGITUDINAL	portret
+LEFT	lewo
+RIGHT	prawda
+ACCEL	przyspieszyć
+BRAKE	hamulec
+ACC	przyspieszyć
+BRK	hamulec
+TOP	najwyższy
+Warm-up	Asystent rozgrzewki
+ENGINE OFF	silnik wyłączony
+NOT WARMING	Nie nagrzewa się
+electric driving	Czysto elektryczna jazda
+drive to warm up	Rozgrzewka przed jazdą
+NO OIL TEMP	Temperatura oleju nieorganicznego
+OIL HOT - EASE OFF	Olej jest przegrzany. Zmniejsz obciążenie
+COOLED - OK TO SWITCH OFF	Ostygło i można je wyłączyć
+TURBO COOL-DOWN	Chłodzenie turbiny
+WARMING UP	Rozgrzewka
+SAFE REV LIMIT	Zalecane ograniczenie prędkości
+COOL-DOWN LEFT	Pozostały czas chłodzenia
+OIL READY IN	Pozostało rozgrzać olej
+COOLANT READY IN	Pozostało nagrzać płyn chłodzący
+Oil ready in ~	Oczekuje się, że olej silnikowy zajmie ok
+Engine off - oil not warming	Silnik jest wyłączony, a olej nie nagrzewa się
+Oil not warming	Olej silnikowy nie nagrzewa się
+Oil warm	Olej jest gorący
+keep it gentle	jedź delikatnie
+paused - stay under	Wstrzymano. Proszę pozostać poniżej
+Real electric range	Rzeczywisty czas pracy baterii
+Range	Żywotność baterii
+Energy	energia
+Charge log	Rekord ładowania
+Diagnostics	Diagnoza
+Signals	sygnał
+Car signals	sygnał pojazdu
+Battery diagnostics	Diagnostyka akumulatora
+Battery health	stan baterii
+12 V battery	Bateria 12 V
+Driving	podróżować
+Driving by speed	Zużycie energii według prędkości pojazdu
+Climate (heating / A/C)	Klimatyzacja (ogrzewanie/chłodzenie)
+On-board electrics	Pobór mocy pojazdu
+Seat heating	Ogrzewanie siedzenia
+Steering wheel	kierownica
+Outside	temperatura zewnętrzna
+HV energy	energia z akumulatora wysokiego napięcia
+HV voltage	Napięcie akumulatora wysokiego napięcia
+Charge	ładowanie
+Charges	Liczba opłat
+Totals	łącznie
+Where the power goes now	Aktualny podział mocy
+Raw values as the car sends them - for checking the scalings (config.scaling in app.json).	Oryginalna wartość pojazdu służy do sprawdzenia konfiguracji konwersji config.scaling w app.json.
+A value n/a or wrong? Adjust config.battery in apps/edrive/app.json and rebuild.	Gdy wartość jest niedostępna lub niepoprawna, dostosuj config.battery w app.json i odbuduj ponownie.
+No hybrid system	Brak układu hybrydowego
+Hybrid car? Settings > Hybrid system > Yes	W przypadku pojazdów hybrydowych wybierz „Tak” w „Ustawienia > System hybrydowy”
+No high-voltage battery answered, so	Akumulator wysokiego napięcia nie reaguje, więc
+eDrive shows the 12 V battery only.	EDrive Assistant wyświetla tylko akumulatory 12 V.
+No charges logged yet.	Nie ma jeszcze żadnego rekordu ładowania.
+Every charge of	Zwiększona za każde ładowanie
+% or more shows up here,	Tutaj rejestruje się % lub więcej,
+also overnight charges.	Obejmuje ładowanie, gdy samochód jest w trybie uśpienia.
+Holds	dostępna pojemność
+Full:	W pełni naładowany:
+no charge reading yet	Brak danych dotyczących ładowania
+no reading yet	Nie ma jeszcze żadnych odczytów
+no reply	Brak odpowiedzi
+not read yet	jeszcze nie przeczytane
+not read	jeszcze nie przeczytane
+not started	Jeszcze nie rozpoczęte
+not yet	jeszcze nie
+none yet	Jeszcze żaden
+now	teraz
+today	dzisiaj
+days ago	dni temu
+h ago	godziny temu
+min ago	minut temu
+s ago	sekundy temu
+learns as you drive electric	Nauka podczas jazdy na czystym napędzie elektrycznym
+learns as you drive	Ucz się podczas jazdy
+estimate - learns as you drive electric	Wartość szacunkowa uzyskana podczas jazdy wyłącznie na napędzie elektrycznym
+typical	Typowa wartość
+measured	Rzeczywisty pomiar
+(est.)	(oszacowanie)
+(typical)	(Typowa wartość)
+your pace now	Aktualne tempo jazdy
+your pace	Twój rytm jazdy
+typical pace	Typowe tempo jazdy
+engine starts at	Moc interwencji silnika
+last hour  ·  healthy at rest: 12.4-12.8 V	Prawie jedna godzina · W spoczynku prawidłowe napięcie: 12,4–12,8 V
+GOOD  (about 75 %)	Dobry (około 75%)
+HALF  (about 50 %) - drive or charge soon	Średni (około 50%), zalecany do jazdy lub ładowania
+LOW - charge the battery	Niski poziom naładowania baterii. Naładuj
+Main page: demo data until the link answers	Strona główna wyświetla dane demo, zanim połączenie odpowie
+CAR SHOWS  (no power distribution from the car yet)	Wyświetlacz pojazdu (nie ma jeszcze danych dotyczących dystrybucji mocy pojazdu)
+CAR SHOWS  drive	Wyświetlacz pojazdu·Jedź
+with engine: + = charging the battery, - = still using it	Gdy silnik pracuje: + oznacza ładowanie, - oznacza ciągłe pobieranie energii
+screens, units, pumps	Ekran, jednostka sterująca, pompa wodna
+battery temp	temperatura akumulatora
+battery temperature	temperatura akumulatora
+climate control	system klimatyzacji
+seat heating	Ogrzewanie siedzenia
+steering wheel	kierownica
+rear L	tył lewy
+rear R	prawy tył
+pass.	drugi pilot
+driver	kierowca
+link down	Utracono połączenie
+link up	Połączono
+no hybrid battery unit: 12 V only	Brak akumulatora hybrydowego, pokazano tylko 12 V
+available	Dostępne
+n/a	Niedostępne
+Control units	jednostka sterująca
+Faults	Niepowodzenie
+Check Control	Sprawdź informacje kontrolne
+Check Control messages	Sprawdź informacje kontrolne
+Control units that answered	Zareagowała jednostka sterująca
+Active now	obecnie istnieje
+INFO MEMORY	przechowywanie informacji
+INFO:	Informacje:
+No faults stored	Brak zapisanych usterek
+No active Check Control messages	Obecnie nie są dostępne żadne informacje dotyczące kontroli kontroli
+No control unit answered	Brak reakcji jednostki sterującej
+No control unit answered - ignition on?	Brak reakcji sterownika, sprawdź stan zapłonu
+No answer	Brak odpowiedzi
+no answer	Brak odpowiedzi
+answering...	Oczekiwanie na odpowiedź…
+No faults	Bezproblemowy
+Nothing to clear	Brak elementów do wyczyszczenia
+Scan first	Najpierw zeskanuj
+Scan first, then clear	Najpierw zeskanuj, a potem wyczyść
+Press "Scan now" (ignition on)	Po włączeniu zapłonu kliknij „Skanuj teraz”
+Scanning...	Skanowanie…
+Asking every control unit...	Wysyłanie zapytania do każdej jednostki sterującej...
+Identifying control units...	Identyfikacja jednostki sterującej...
+Reading info memory...	Odczyt pamięci informacji...
+Info memory not read this time (unit busy) - scan again for it	Pamięć informacyjna nie została tym razem odczytana (urządzenie jest zajęte) i można ją przeskanować ponownie.
+Last scan	ostatni skan
+Scan failed:	Skanowanie nie powiodło się:
+Clears	oczyści się
+Clearing	Rozliczanie
+Cleared	wyczyszczone
+control unit(s) - press again within 5 s	jednostkę sterującą, kliknij ponownie w ciągu 5 sekund, aby potwierdzić
+control unit(s) - scanning again	jednostki sterujące, ponowne skanowanie
+control units,	jednostka sterująca,
+faults	wina
+fault	wina
+info	informacje
+more	Więcej
+possible texts (depends on unit type)	Opis kandydata (w zależności od modelu urządzenia)
+present right now	obecnie istnieje
+stored	zapisane
+scanning again	Skanuj ponownie
+Message	wiadomości
+Head unit	silnik samochodu
+DME engine	Silnik DME
 DME 2	DME 2
-EGS gearbox	КПП EGS
-BDC body	Кузов BDC
-BDC gateway	Шлюз BDC
-ATM telematics	Телематика ATM
-KOMBI cluster	Приборы KOMBI
-ACSM airbag	Подушки ACSM
-DSC brakes	Тормоза DSC
-DSC brake booster	Усилитель тормозов DSC
-EPS steering	Рулевое управление EPS
-EME e-motor	Электродвигатель EME
-SME HV battery	Высоковольтная батарея SME
-OBC charger	Зарядное устройство OBC
-IHKA climate	Климат IHKA
-RAM audio	Аудио RAM
-ZBE controller	Контроллер ZBE
-GWS gear selector	Селектор передач GWS
-VTG xDrive	xDrive VTG
-KAFAS camera	Камера KAFAS
-ICAM cameras	Камеры ICAM
-PDC parking	Парковка PDC
-USS park sensors	Парковочные датчики USS
-SAS assist sensors	Датчики ассистентов SAS
-FRR front radar	Передний радар FRR
-SRR corner radar	Боковой радар SRR
-DCS driver camera	Камера водителя DCS
-FZD roof	Крыша FZD
-FLM headlight	Фара FLM
-HKFM tailgate	Задняя дверь HKFM
-SM seat module	Модуль сиденья SM
-TFM fuel tank	Топливный бак TFM
-VDP dampers	Амортизаторы VDP
-Telematics: Mobile network connection limited	Телематика: мобильное соединение ограничено
-Assist sensors: Unexpected Ethernet communication/link	Датчики ассистентов: неожиданная связь/линия Ethernet
-Service requirements	Требования обслуживания
-Next service	Следующее обслуживание
-Service due	Требуется обслуживание
-Front brakes	Передние тормоза
-Rear brakes	Задние тормоза
-Brake fluid	Тормозная жидкость
-Vehicle check	Осмотр автомобиля
-Statutory vehicle inspection	Обязательный техосмотр
-DUE NOW	СРОК НАСТУПИЛ
-DUE SOON	СРОК СКОРО
-Due now	Срок наступил
-Due soon	Скоро срок
-Diagnostics - what the instrument cluster sends	Диагностика — данные приборной панели
-No details for this item	Нет подробностей для этого пункта
-Details not available (	Подробности недоступны (
-Waiting for the service data from the instrument cluster (ignition on)...	Ожидание данных обслуживания от приборной панели (включите зажигание)…
-Asking the car...	Запрос автомобиля…
-waiting for the car	ожидание автомобиля
-instrument cluster not reachable	приборная панель недоступна
-connecting...	подключение…
-not available yet	пока недоступно
-nothing received	ничего не получено
-item(s)	пункт(ов)
-items	пунктов
-(demo)	(демо)
-Loading...	Загрузка…
-Doom stopped	Doom остановлен
-Doom stopped:	Doom остановлен:
-In the game, BACK returns here and saves	В игре BACK возвращает сюда и сохраняет
-Saved game:	Сохранённая игра:
-Game:	Игра:
-health	здоровье
-(default)	(по умолчанию)
-LAST	ПОСЛЕДНИЙ
-answered	ответили
-messages	сообщений
-record	рекорд
-ELECTRIC	ЭЛЕКТРО
-over	более
-battery	батарея
-climate	климат
-blower	вентилятор
-seats	сиденья
-wheel	руль
-cells	ячейки
-heating	отопление
-compressor	компрессор
-charging	зарядка
-charge	заряд
-charges	зарядок
-climate boost	усиление климата
-seat bars	уровни сидений
-no link	нет связи
-use learning	использовать обучение
-using	используется
-with engine	с двигателем
-cold: less range, slower charging	холод: меньше запас хода, медленнее зарядка
-from your last	по вашим последним
-lasts ~	хватит примерно на
-a typical	типичный
-there	там
-at	при
-cell	ячейка
-pace	темп
-learned	изучено
-in	через
-by	к
-or	или
-of	из
-Scan	Сканирование
-Reading	Чтение
-Fault	Ошибка
-Info memory	Информационная память
-minimum	минимум
-maximum	максимум
-ACTIVE	АКТИВНАЯ
-WARNING LAMP	КОНТРОЛЬНАЯ ЛАМПА
-PENDING	ОЖИДАЕТ
-STORED	СОХРАНЕНА
-HISTORY	ИСТОРИЯ
-general reject	общий отказ
-service not supported	сервис не поддерживается
-sub-function not supported	подфункция не поддерживается
-bad length	неверная длина
-busy	занят
-conditions not correct	условия не выполнены
-out of range	вне диапазона
-security access denied	доступ запрещён
-programming failure	ошибка программирования
-pending	ожидание
-not supported in session	не поддерживается в сессии
-Debug mode active (SSH open)	Режим отладки активен (SSH открыт)
-HU-H: Reset	HU-H: сброс
-Check engine oil level	Проверьте уровень масла двигателя
-Drive system	Привод
-FA-CAN message missing: fuel tank level / range (0x373)	Нет сообщения FA-CAN: уровень топлива / запас хода (0x373)
-Message (driver assistance, comfort, safety) missing, receiver ACC/FRSF, transmitter DSC/SAS	Нет сообщения (ассистенты, комфорт, безопасность), получатель ACC/FRSF, отправитель DSC/SAS
-Message (chassis, acceleration data) missing, receiver ACC/FRSF, transmitter DSC/VIP	Нет сообщения (шасси, данные ускорения), получатель ACC/FRSF, отправитель DSC/VIP
-ZGM: Test operation is active	ZGM: активен тестовый режим
-ZGM: Ethernet: Communication ended unexpectedly	ZGM: Ethernet: связь неожиданно прервана
-Message (system time, 0x328) faulty, receiver ZGM, transmitter KOMBI	Ошибочное сообщение (системное время, 0x328), получатель ZGM, отправитель KOMBI
-Power window regulator, driver's side: LIN slave not present	Стеклоподъёмник водителя: ведомый LIN отсутствует
-Power window regulator on passenger's side: LIN slave	Стеклоподъёмник пассажира: ведомый LIN
-Rear driver's side power window regulator: LIN slave missing	Задний стеклоподъёмник со стороны водителя: нет ведомого LIN
-Power window, passenger's side, rear: LIN slave missing	Задний стеклоподъёмник со стороны пассажира: нет ведомого LIN
-Steering column switch cluster (SZL): LIN slave missing	Подрулевой переключатель (SZL): нет ведомого LIN
-Multifunction steering wheel: LIN slave absent	Многофункциональный руль: ведомый LIN отсутствует
-Steering wheel module: LIN slave missing	Модуль руля: нет ведомого LIN
-ELSV (LIN): LIN slave absent	ELSV (LIN): ведомый LIN отсутствует
-Brake light switch (BLS): wire break or short circuit to battery voltage	Датчик стоп-сигнала (BLS): обрыв или замыкание на напряжение батареи
-IBS wakeup: line disconnected or short circuit to battery voltage	Пробуждение IBS: линия отключена или замкнута на напряжение батареи
-Centre lock rocker switch in the front passenger door: Line fault or malfunctioning	Клавиша центрального замка в передней пассажирской двери: неисправность линии или клавиши
-Central locking drive for tailgate or split door, right: line break or short circuit to battery voltage	Привод центрального замка задней или правой распашной двери: обрыв или замыкание на батарею
-Rocker switch of central locking system in driver's door: Wiring fault or defective	Клавиша центрального замка в двери водителя: неисправность проводки или клавиши
-Engine compartment lid contact switch: Line fault or defective	Контактный выключатель капота: неисправность линии или выключателя
-Front passenger door contact Wiring broken or defective	Контакт передней пассажирской двери: проводка повреждена или неисправна
-Front passenger door door contact, rear / bottom: Wiring broken or defective	Задний/нижний контакт передней пассажирской двери: проводка повреждена или неисправна
-Driver's door contact: Line break or faulty	Контакт двери водителя: обрыв линии или неисправность
-Door contact, driver's door rear / bottom: Line break or faulty	Задний/нижний контакт двери водителя: обрыв линии или неисправность
-Headlight beam throw adjustment (LWR): System failure	Регулировка наклона фар (LWR): отказ системы
-Rain-light-solar-condensation sensor: Implausible signal from rain sensor or driving light sensor	Датчик дождя, света, солнца и конденсации: недостоверный сигнал датчика дождя или света
-Washer jet heating: Wiring break or short circuit to B+	Подогрев форсунки омывателя: обрыв или замыкание на B+
-Auxiliary coolant pump: Short circuit to positive terminal or open line	Дополнительный насос охлаждающей жидкости: замыкание на плюс или обрыв линии
-compressor clutch: Open line or short circuit to B+	муфта компрессора: обрыв линии или замыкание на B+
-control valve : Short circuit to positive terminal or circuit open	регулирующий клапан: замыкание на плюс или обрыв цепи
-Automatic air recirculation control (AUC) sensor: short circuit, interruption or defective pulse-width modulated signal	Датчик автоматической рециркуляции (AUC): замыкание, обрыв или неисправный ШИМ-сигнал
-Fanfare: B+ short circuit or line break or relay stuck	Звуковой сигнал: замыкание на B+, обрыв линии или залипание реле
-Shifting paddles: B+ short circuit or cable break	Подрулевые лепестки: замыкание на B+ или обрыв кабеля
-Light sources on the LIN bus system for interior light: Incorrect number of light sources	Светильники внутреннего освещения на шине LIN: неверное количество
-LIN master FAT-LIN: Communication absent	Ведущий LIN FAT-LIN: нет связи
-LIN master K-LIN_1: Communication not present	Ведущий LIN K-LIN_1: нет связи
-LIN master K-LIN_16: Communication not present	Ведущий LIN K-LIN_16: нет связи
-LIN master K-LIN_21: Communication not present	Ведущий LIN K-LIN_21: нет связи
-LIN master K-LIN_15: Communication not present	Ведущий LIN K-LIN_15: нет связи
-LIN master BFT-LIN: Communication absent	Ведущий LIN BFT-LIN: нет связи
-LIN master FI-LIN: Communication not present	Ведущий LIN FI-LIN: нет связи
-LIN master SV-LIN: Communication not present	Ведущий LIN SV-LIN: нет связи
-LIN master SV-LIN: Faulty communication	Ведущий LIN SV-LIN: ошибка связи
-Door switch centre operating facility (SZT), (LIN): No LIN slave present	Центральный блок дверных выключателей (SZT), (LIN): нет ведомого LIN
-Exterior mirror, left (LIN): No LIN slave present	Левое наружное зеркало (LIN): нет ведомого LIN
-Exterior mirror, right (LIN): No LIN slave present	Правое наружное зеркало (LIN): нет ведомого LIN
-Evaluation electronics, non-contact tailgate opening (LIN): LIN components absent or communication not possible	Электроника бесконтактного открытия задней двери (LIN): компоненты LIN отсутствуют или связь невозможна
-Windscreen wiper (LIN): No LIN-slave present	Стеклоочиститель (LIN): нет ведомого LIN
-Drivers side rear seat-heating electronics (LIN): LIN components missing or communication not possible	Электроника подогрева заднего сиденья со стороны водителя (LIN): нет компонентов LIN или связи
-Passengers side rear seat-heating electronics (LIN): LIN components missing or communication not possible	Электроника подогрева заднего сиденья со стороны пассажира (LIN): нет компонентов LIN или связи
-Switch block, seat functions driver's door (LIN): LIN components missing or communication not possible	Блок кнопок сиденья в двери водителя (LIN): нет компонентов LIN или связи
-Switch block, seat functions front passenger door (LIN): LIN components missing or communication not possible	Блок кнопок сиденья в передней пассажирской двери (LIN): нет компонентов LIN или связи
-Centre console control panel: LIN slave missing	Панель управления центральной консоли: нет ведомого LIN
-LIN power distribution box: LIN slave absent	Блок распределения питания LIN: ведомый LIN отсутствует
-Message not received (torque crankshaft 1, 0xA5), receiver BDC, transmitter DME/DDE	Не получено сообщение (момент коленвала 1, 0xA5), получатель BDC, отправитель DME/DDE
-Message missing (status of DSC stabilisation, 0x173), recipient BDC, sender DSC	Нет сообщения (статус стабилизации DSC, 0x173), получатель BDC, отправитель DSC
-Missing message (centre of gravity longitudinal acceleration, 0x199), BDC is receiver, DSC is transmitter	Нет сообщения (продольное ускорение центра масс, 0x199), получатель BDC, отправитель DSC
-Message not received (vehicle yaw rate, 0x19F), recipient BDC, sender DSC	Не получено сообщение (скорость рысканья, 0x19F), получатель BDC, отправитель DSC
-Missing message (vehicle speed, 0x1A1), BDC is receiver, DSC is transmitter	Нет сообщения (скорость автомобиля, 0x1A1), получатель BDC, отправитель DSC
-Message missing (status, assistance system display, 0x1C0), BDC receiver, KOMBI transmitter	Нет сообщения (статус отображения ассистентов, 0x1C0), получатель BDC, отправитель KOMBI
-Message missing (vehicle electrical system voltage value, 0x281), BDC receiver, DME/DDE transmitter	Нет сообщения (напряжение бортовой сети, 0x281), получатель BDC, отправитель DME/DDE
-Message not received (Seat occupancy seat belt buckle contact status, 0x297), receiver is BDC, transmitter is ACSM	Не получено сообщение (занятость сиденья, контакт замка ремня, 0x297), получатель BDC, отправитель ACSM
-Message absent (actual driver steering angle, 0x301), receiver BDC, transmitter DSC	Нет сообщения (фактический угол поворота руля, 0x301), получатель BDC, отправитель DSC
-Missing message (steering angle, front axle, effective, 0x302), BDC receiver, DSC transmitter	Нет сообщения (эффективный угол поворота передней оси, 0x302), получатель BDC, отправитель DSC
-Message absent (relative time, 0x328), BDC receiver, KOMBI transmitter	Нет сообщения (относительное время, 0x328), получатель BDC, отправитель KOMBI
-Message absent (data, drive train 2, 0x3F9), receiver is BDC, transmitter is DME/DDE	Нет сообщения (данные трансмиссии 2, 0x3F9), получатель BDC, отправитель DME/DDE
-Missing message (vehicle ride height, 0x83) receiver BDC, transmitter VDP	Нет сообщения (дорожный просвет, 0x83), получатель BDC, отправитель VDP
-Message not received (control, water valves, 0x2BF), receiver BDC, transmitter IHKA	Не получено сообщение (управление водяными клапанами, 0x2BF), получатель BDC, отправитель IHKA
-Missing message (exterior lighting front electronics 1 left status, 0x1E0), BDC is receiver, FLEL is transmitter	Нет сообщения (статус передней электроники освещения 1 слева, 0x1E0), получатель BDC, отправитель FLEL
-Absent message (exterior light front electronics 1 right status, 0x1E6), BDC is receiver, FLER is transmitter	Нет сообщения (статус передней электроники освещения 1 справа, 0x1E6), получатель BDC, отправитель FLER
-Missing message (exterior lighting front electronics 2 left status, 0x1FB), BDC is receiver, FLEL is transmitter	Нет сообщения (статус передней электроники освещения 2 слева, 0x1FB), получатель BDC, отправитель FLEL
-Absent message (exterior light front electronics 2 right status, 0x1FD), BDC is receiver, FLER is transmitter	Нет сообщения (статус передней электроники освещения 2 справа, 0x1FD), получатель BDC, отправитель FLER
-Message absent (target display, vibration, lane change warning, 0x1FC), receiver SAS, sender SWW	Нет сообщения (целевое отображение вибрации предупреждения о смене полосы, 0x1FC), получатель SAS, отправитель SWW
-Message absent (nominal haptics warning, lane departure, 0x23F), BDC receiver, KAFAS transmitter	Нет сообщения (заданное тактильное предупреждение о сходе с полосы, 0x23F), получатель BDC, отправитель KAFAS
-Message absent (target answer-back warning of lateral control assistance, 0x240), receiver BDC, sender SAS	Нет сообщения (целевое ответное предупреждение ассистента бокового управления, 0x240), получатель BDC, отправитель SAS
-Missing message (front climate control panel status, 0x246), receiver BDC, transmitter IHKA	Нет сообщения (статус передней панели климата, 0x246), получатель BDC, отправитель IHKA
-Message absent (data, drive train 2, 230.0.2), receiver is BDC, transmitter is DME/DDE	Нет сообщения (данные трансмиссии 2, 230.0.2), получатель BDC, отправитель DME/DDE
-FM/AM aerial: Line open between aerial amplifier and control unit	Антенна FM/AM: обрыв линии между усилителем антенны и блоком управления
-FM2 aerial: Disconnection of line between aerial amplifier and control unit	Антенна FM2: отключена линия между усилителем антенны и блоком управления
-RAM: Microphone 1: Wire break	RAM: микрофон 1: обрыв провода
-RAM: Microphone 2. Wire break in line	RAM: микрофон 2: обрыв провода в линии
-RAM, K-CAN4: Fault in line	RAM, K-CAN4: неисправность линии
-HU-H: Fault in secure ethernet communication occurred	HU-H: возникла ошибка защищённой связи Ethernet
-Bluetooth aerial: Disconnected line	Антенна Bluetooth: линия отключена
-WLAN aerial: Disconnected line	Антенна WLAN: линия отключена
-HU-H: Theft-proofing initialisation was not started	HU-H: инициализация защиты от кражи не запущена
-FAULTS	Ошибки
-CHARGES	ЗАРЯДКИ
-Hot film air mass meter: Intake air temp too high	Термоплёночный расходомер: слишком высокая температура впускного воздуха
-Intake air temperature sensor: Short to B+	Датчик температуры впускного воздуха: замыкание на B+
-BDC: LED GEN2: Headlight temperature too high	BDC: LED GEN2: слишком высокая температура фары
-Head unit: Bluetooth/Wi-Fi aerial 1: Disconnected line	Головное устройство: антенна Bluetooth/Wi-Fi 1: линия отключена
-KAFAS: camera calibration missing	KAFAS: отсутствует калибровка камеры
-EDrive	eDrive
-Battery power now	Текущая мощность батареи
-Battery unit	Блок батареи
-Battery unit (UDS)	Блок батареи (UDS)
-Battery (SME 0x07)	Батарея (SME 0x07)
-Battery unit (SME)	Блок батареи (SME)
-Climate, heater, A/C (IHKA 0x78)	Климат, отопление, кондиционер (IHKA 0x78)
-Diagnostics pages (UDS replies, scan, raw signals)	Страницы диагностики (ответы UDS, сканирование, исходные сигналы)
-Home-screen widget: redraw per second	Виджет главного экрана: обновлений в секунду
-Power gauge up to (until the car reports its limits)	Шкала мощности до (пока автомобиль не сообщит пределы)
-Read cells, temperatures, limits every	Считывать ячейки, температуры и пределы каждые
-Read power every (0.1 = as fast as the car answers)	Считывать мощность каждые (0,1 — по мере ответов автомобиля)
-Reset drive totals	Сбросить итоги поездки
-Scan page: control unit	Страница сканирования: блок управления
-CELLS	ЯЧЕЙКИ
-Cells	Ячейки
-Drive	Поездка
-THIS DRIVE	ЭТА ПОЕЗДКА
-This drive	Эта поездка
-CHARGE	ЗАРЯД
-DRIVING	ДВИЖЕНИЕ
-DRAWING	ПОТРЕБЛЕНИЕ
-REGEN	ВОЗВРАТ
-IDLE	ОЖИДАНИЕ
-ENGINE ON	ДВИГАТЕЛЬ ВКЛ.
-ENGINE RUNNING	ДВИГАТЕЛЬ РАБОТАЕТ
-READING	ЧТЕНИЕ
-NO DIAGNOSTIC LINK	НЕТ ДИАГНОСТИЧЕСКОЙ СВЯЗИ
-NO REPLY	НЕТ ОТВЕТА
-NO REPLY - SEE DIAGNOSTICS	НЕТ ОТВЕТА — СМ. ДИАГНОСТИКУ
-BATTERY MAX	МАКС. БАТАРЕИ
-REGEN MAX	МАКС. ВОЗВРАТ
-NET	ИТОГО
-USED	РАСХОД
-CAR SHOWS	АВТОМОБИЛЬ ПОКАЗЫВАЕТ
-CHANGED SINCE RESET	ИЗМЕНЕНИЕ ПОСЛЕ СБРОСА
-CLIMATE	КЛИМАТ
-CLIMATE OFF	КЛИМАТ ВЫКЛ.
-ON-BOARD	БОРТОВАЯ СЕТЬ
-HYBRID	ГИБРИД
-HIGHEST	МАКСИМАЛЬНОЕ
-LOWEST	МИНИМАЛЬНОЕ
-SPREAD	РАЗНИЦА
-TEMPERATURE	ТЕМПЕРАТУРА
-SCANNING	СКАНИРОВАНИЕ
-DONE	ГОТОВО
-ALL THAT ANSWER (identifier: bytes)	ВСЕ ОТВЕТИВШИЕ (идентификатор: байты)
-LIVE COMPARISON: starts when the scan is done	СРАВНЕНИЕ В РЕАЛЬНОМ ВРЕМЕНИ: начнётся после сканирования
-LOOK LIKE CELL VOLTAGES (V)	ПОХОЖЕ НА НАПРЯЖЕНИЯ ЯЧЕЕК (В)
-LOOK LIKE PACK VOLTAGE (V)	ПОХОЖЕ НА НАПРЯЖЕНИЕ БАТАРЕИ (В)
-ENGINE ON: charges = the engine fills the battery, uses = the battery still helps	ДВИГАТЕЛЬ ВКЛ.: заряд — двигатель заряжает батарею, расход — батарея помогает
-Climate OFF, press Reset drive totals, then set HI (heater) or LO with A/C: the values that follow it show up here.	Выключите климат, нажмите «Сбросить итоги поездки», затем выберите HI (отопление) или LO с кондиционером: изменившиеся значения появятся здесь.
-the engine charges the battery	двигатель заряжает батарею
-the battery still helps	батарея всё ещё помогает
-from the battery	от батареи
-battery unit (SME)	блок батареи (SME)
-climate unit (IHKA)	блок климата (IHKA)
-cell core (battery unit)	температура ячеек (блок батареи)
-the car's battery temperature	температура батареи по данным автомобиля
-no reading - see Diagnostics	нет показаний — см. «Диагностика»
-no diagnostic link yet	Связи пока нет
-well balanced	хорошо сбалансированы
-out of balance	разбалансированы
-high (normal under load)	высокое (норма под нагрузкой)
-just now	только что
-current pace	текущий темп
-range at 20 °C	запас хода при 20 °C
-range when full, 20 °C	запас хода при полном заряде, 20 °C
-last measured	последнее измерение
-measured before	измерено ранее
-per km	на км
-learning what the battery does meanwhile	изучение поведения батареи в это время
-(unit not answering)	(блок не отвечает)
-on (est.)	вкл. (оценка)
-electric	электро
-charged	заряжено
-uses	расход
-peak	пик
-ambient	снаружи
-power distribution	распределение мощности
-s (cell core), else the car	с (температура ячеек), иначе данные автомобиля
-Engine Config	Настройка двигателя
-Transmission Config	Настройка АКПП
-Open	Открыть
-Close	Закрыть
-OEM	Штатно
-Exhaust Flap	Заслонка
-Disarmed — simulated (safe)	Отключено — симуляция (безопасно)
-Armed — actuates the real valve	Активировано — управление реальной заслонкой
-Tuning software	Программа тюнинга
-Off — nothing is sent to the car (safe)	Выкл. — автомобилю ничего не отправляется (безопасно)
-BM3 — engine map, burbles, ASD	BM3 — прошивка, хлопки, ASD
-MHD — engine map, Max Cooling	MHD — прошивка, максимальное охлаждение
-View / refresh	Просмотр
-EGS variant	Вариант EGS
-Verified only (0F25D0)	Только проверенный (0F25D0)
-Try any (unverified)	Пробовать любой (непроверенный)
-Refresh while visible	Обновлять, пока страница видна
-Live refresh interval	Интервал обновления
-Shift map family	Семейство карт переключений
-Cold KF1	Хол. KF1
-Cold KF2	Хол. KF2
-Shift table	Таблица переключений
-Upshifts	Переключения вверх
-Downshifts	Переключения вниз
-Skip downshifts	Пропуск передач вниз
-GPU 60 fps	GPU 60 fps
-Boost target vs actual	Целевой и фактический наддув
-Air charge req. vs actual	Запрошенный и фактический заряд воздуха
-Power gauge up to	Шкала мощности до
-Live battery usage	Текущее использование батареи
-Learns while driving	Обучение во время движения
-Low battery: electric up to	Низкий заряд: электротяга до
-RANGE AT THIS RATE	ЗАПАС ХОДА ПРИ ТЕКУЩЕМ РАСХОДЕ
-IN BATTERY	В БАТАРЕЕ
-IN IT NOW	СЕЙЧАС В НЕЙ
-HOLDS	ВМЕЩАЕТ
-TOTAL	ИТОГО
-Reset	Сбросить
-Scan:	Сканирование:
-% per	% за
-- see Diagnostics page	— см. страницу диагностики
-Battery	Батарея
-Diagnostic	Диагностика
-battery held at 5-	заряд батареи удерживается на 5–
-battery helps -	батарея помогает —
-charge read	чтение заряда
-charging +	зарядка +
-climate unit	блок климата
-engine started while driving at	двигатель запустился во время движения при
-hybrid battery unit answers	блок гибридной батареи отвечает
-identifiers answer	идентификаторов отвечают
-identifiers known for this car	идентификаторов известно для этого автомобиля
-Reset = new baseline	Сброс = новая база
-learned from	изучено по
-live, at	в реальном времени, в
-ms avg /	мс в среднем /
-ms each	мс каждое
-ms each, queued	мс каждое, в очереди
-ms max, poll	мс макс., опрос
-pack --	батарея —
-power reads:	чтения мощности:
-scan done:	сканирование завершено:
-scan: no replies, stopped	сканирование: нет ответов, остановлено
-SEATS	СИДЕНЬЯ
-baseline	база
-missed	пропущено
-power missed	мощность пропущена
-power read	чтение мощности
-power sign	знак мощности
-Air charge: requested vs actual	Заряд: запрос и факт
-Boost: target vs actual	Наддув: цель и факт
-REQUESTED	ЗАПРОШЕНО
-TARGET	ЦЕЛЬ
-FES boost	Наддув FES
-FES g [lat, long]	Перегрузка FES [боковая, продольная]
-gear programme	программа переключений
-gear selection	выбор передачи
-gearbox oil	масло КПП
-lateral acceleration	боковое ускорение
-longitudinal acceleration	продольное ускорение
-on target	на цели
-over target	выше цели
-under target	ниже цели
-target only: the actual value does not answer	только цель: фактическое значение не отвечает
-target tyre pressure	целевое давление в шинах
-tyre pressure	давление в шинах
-tyre temperature	температура шин
-temperature	температура
-- not a real value	— не реальное значение
-- waiting for it to change	— ожидание изменения
-Accepted	Принято
-Active Sound	Активный звук
-Active Sound Design — the last setting the DME accepted	Active Sound Design — последняя настройка, принятая DME
-Active map — read from the DME	Активная прошивка — считана из DME
-Aggression	Интенсивность
-Aggression 0.0 – 12.0	Интенсивность 0.0–12.0
-Apply	Применить
-BM3 ROM not identified	BM3 ROM не распознан
-BM3 flap control is not armed	Управление заслонкой BM3 не активировано
-BM3 — exhaust flap	BM3 — заслонка выпуска
-Bosch MG1 — electric flap	Bosch MG1 — электрическая заслонка
-Burbles	Хлопки
-CLOSED	Закрыто
-DME (unvalidated)	DME (не проверен)
-DME accepted	DME принял
-DME detected but not supported	DME обнаружен, но не поддерживается
-DME took it	DME принял
-DME took it (read back)	DME принял (подтверждено чтением)
-ERROR	ОШИБКА
-Engine Map	Прошивка
-Engine off — needs over	Двигатель выключен — требуется более
-Engine running —	Двигатель работает —
-Engine speed unknown	Обороты двигателя неизвестны
-MAP	ПРОШИВКА
-MAP –	ПРОШИВКА –
-MG1 flap control is confirmed but not armed (needs bench validation + authorisation)	Управление заслонкой MG1 подтверждено, но не активировано (нужны стендовая проверка и разрешение)
-MHD flap control is not armed	Управление заслонкой MHD не активировано
-MHD — exhaust flap	MHD — заслонка выпуска
-Map	Карта
-Max Cooling	Охлаждение
-NONE	НЕТ
-No answer from the DME	Нет ответа от DME
-Not available for this tune	Недоступно для этого тюнинга
-Not available on this car	Недоступно на этом автомобиле
-Now on the DME:	Сейчас в DME:
-OFF	Выкл.
-OPEN	Открыто
-Pick a map	Выберите прошивку
-SIM	СИМУЛЯЦИЯ
-Selected map — accepted by the DME	Выбранная прошивка — принята DME
-Sending	Отправка
-Simulated	Симуляция
-Start the engine first — Max Cooling needs over	Сначала запустите двигатель — максимальному охлаждению требуется более
-The engine light may flash while the map changes — that is normal	При смене прошивки индикатор двигателя может мигать — это нормально
-UNKNOWN	НЕИЗВЕСТНО
-Unavailable	Недоступно
-Waiting for the diagnostic link	Ожидание диагностической связи
-burbles off	хлопки выключены
-custom value	пользовательское значение
-exhaust control not available on this car	управление выпуском недоступно на этом автомобиле
-no BM3 flash	нет прошивки BM3
-no DME detected	DME не обнаружен
-no MHD flash	нет прошивки MHD
-no MHD or BM3 flash	нет прошивки MHD или BM3
-no read	нет чтения
-no read-back on BM3	нет обратного чтения на BM3
-no read-back on MHD	нет обратного чтения на MHD
-no state read for this DME	состояние этого DME не считано
-not sent:	не отправлено:
-real control blocked:	реальное управление заблокировано:
-real flap control is not validated/authorised on this build	реальное управление заслонкой не проверено/не разрешено в этой сборке
-selected — press Apply to send	выбрано — нажмите «Применить» для отправки
-simulated (safe) mode	режим симуляции (безопасно)
-unexpected reply	неожиданный ответ
-accepted by the DME	принято DME
-confirmed by the DME	подтверждено DME
-- control blocked (not armed)	— управление заблокировано (не активировано)
-8HP hybrid	8HP hybrid
-A / B: brakes. C / D / E: clutches.	A / B — тормоза. C / D / E — муфты.
-Actual gear	Текущая передача
-Adapt. count	Число адаптаций
-Adaptation count	Количество адаптаций
-Additional measured data	Дополнительные измерения
-Age	Давность данных
-All available diagnostic records	Все доступные диагностические записи
-Cell indices do not reveal RPM/torque limits.	Индексы ячеек не раскрывают пределы оборотов/момента.
-Clutch fill adaptation / A - E	Адаптация заполнения муфт / A–E
-Clutches	Муфты
-Cold / warm	Холодная / прогретая
-Cold KF	Холодная KF
-Cold correction (raw units)	Холодная коррекция
-Cold evaluations	Оценки на холодную
-Cold maps contain single upshifts only	Холодные карты содержат только одиночные переключения вверх
-Cold shift counter	Холодные переключения
-Controller on this car:	Блок управления этого автомобиля:
-Converter / learning / service data	Гидротрансформатор / обучение / сервисные данные
-Converter clutch	Блокировка ГТ
-Counts belong to adaptation learning. Map statistics are learned pressure offsets; they are not shift durations.	Счётчики относятся к обучению адаптаций. Статистика карт — изученные поправки давления, а не длительность переключений.
-Data source: BMW/ZF GSZFBCE rev. 15.000.	Источник данных: BMW/ZF GSZFBCE ред. 15.000.
-EGS chip 1	Микросхема EGS 1
-EGS chip 2	Микросхема EGS 2
-EGS electronics	Электроника EGS
-EGS fault memory	Память ошибок EGS
-EGS identification	Идентификация EGS
-EGS oil-service RPM window	Диапазон оборотов замены масла EGS
-EGS oil-service temperature window	Температурный диапазон замены масла EGS
-EGS operating time (without standby)	Время работы EGS (без ожидания)
-EXPERIMENTAL	ЭКСПЕРИМЕНТ
-Engagement evaluations	Оценки включения
-Engagement offset D1 / D2 / R	Смещение включения D1 / D2 / R
-Expected applied elements / reference	Ожидаемые включённые элементы / справка
-Fast fill ms	Заполнение, мс
-Fill pressure and time: learned corrections.	Давление и время заполнения: изученные коррекции.
-Gear	Передача
-IDENTIFYING	ПОИСК EGS
-KF1 / KF2 keep separate adaptation maps.	KF1 / KF2 используют отдельные карты адаптаций.
-LINK STALE	ДАННЫЕ УСТАРЕЛИ
-LIVE	ОНЛАЙН
-LIVE — UNVERIFIED	ОНЛАЙН — НЕ ПРОВЕРЕНО
-LOCKED HIGH	ВЫСОКАЯ БЛОКИРОВКА
-LOCKED LOW	НИЗКАЯ БЛОКИРОВКА
-Learned offsets	Изученные смещения
-Learned pressure offset / mbar	Изученное смещение давления / мбар
-Live	Онлайн
-Max mbar	Макс., мбар
-Maximum	Максимум
-Mean	Среднее
-Mean mbar	Среднее, мбар
-Measured at the transmission	Измерено в трансмиссии
-Mechatronics / converter	Мехатроника
-Min mbar	Мин., мбар
-Minimum	Минимум
-NO LINK	НЕТ СВЯЗИ
-Next item: change plotted temperature.	Следующий пункт: изменить отображаемую температуру.
-Next item: next details view	Следующий пункт: следующий экран подробностей
-Next item: next records / View: return to summary	Следующий пункт: следующие записи / Просмотр: вернуться к сводке
-Next item: oil / electronics. Historical time counters read from EGS; these are not recommended temperature limits.	Следующий пункт: масло / электроника. Исторические счётчики времени считаны из EGS; это не рекомендуемые температурные пределы.
-Next item: shift   /   View: map family	Следующий пункт: переключение / Просмотр: семейство карт
-No matching positive response	Нет соответствующего положительного ответа
-No pending or confirmed EGS faults returned	Ожидающие и подтверждённые ошибки EGS не возвращены
-No response	Нет ответа
-Not an allowed read identifier	Неразрешённый идентификатор чтения
-Not on this EGS (	Нет в этом EGS (
-Not read yet	Ещё не считано
-OPENING	ОТКРЫТИЕ
-OTHER EGS	ДРУГОЙ EGS
-Output shaft	Выходной вал
-Pack	Пакет
-Pending and confirmed faults / read only	Ожидающие и подтверждённые ошибки / только чтение
-Per-shift map summary /	Сводка карты по переключениям /
-Positive / negative offsets are both possible.	Возможны положительные и отрицательные смещения.
-Pressure and fast-fill time are corrections to base calibration. Next item: select pack.	Давление и время быстрого заполнения — коррекции базовой калибровки. Следующий пункт: выбрать пакет.
-Pressure eval.	Оценка давления
-Pressure mbar	Давление, мбар
-REGULATED HIGH	ВЫСОКОЕ РЕГУЛИРОВАНИЕ
-REGULATED LOW	НИЗКОЕ РЕГУЛИРОВАНИЕ
-Raw-only records are saved without a guessed decoder. Snapshot keeps raw payloads and decoded values.	Записи только с исходными данными сохраняются без предполагаемого декодера. Снимок хранит исходные данные и расшифрованные значения.
-ReadDTCByStatusMask 0x0C / no erase command.	ReadDTCByStatusMask 0x0C / команда стирания не отправляется.
-Record	Запись
-Reference	Справка
-Reference matrix: ZF external transmission training, 8HP power flow. Applied-element diagram, not a pressure measurement.	Справочная матрица: внешнее обучение трансмиссии ZF, поток мощности 8HP. Схема включённых элементов, а не измерение давления.
-Refresh requested	Запрошено обновление
-Release evaluations	Оценки отключения
-Release offset D1 / D2 / R	Смещение отключения D1 / D2 / R
-Reported oil-service window	Диапазон замены масла
-Rows and columns are storage-cell indices. Physical RPM/torque breakpoints are not supplied by this record.	Строки и столбцы — индексы ячеек памяти. Эта запись не содержит физических опорных точек оборотов/момента.
-Rows: turbine-speed support-point index. Columns: torque support-point index; physical breakpoints not supplied.	Строки: индекс опорных точек скорости турбины. Столбцы: индекс опорных точек момента; физические точки не предоставлены.
-Settings: EGS variant, Try any (unverified) reads it anyway; values that don't fit show as errors	В настройках выберите вариант EGS; «Пробовать любой (непроверенный)» всё равно считает его, неподходящие значения показываются как ошибки
-Shift	Переключение
-Shift adaptation /	Адаптация переключений /
-Shifts	Смены
-Snapshot saved in the app data folder	Снимок сохранён в папке данных приложения
-Start evaluations	Оценки запуска
-Stationary adaptation counter	Счётчик адаптаций на месте
-TCC base-point adaptation	Адаптация базовой точки TCC
-TCC base-point evaluation counter	Счётчик оценок базовой точки TCC
-TCC fast-fill correction	Коррекция быстрого заполнения TCC
-TCC fast-fill evaluation counter	Счётчик оценок быстрого заполнения TCC
-TO LOCKED HIGH	К ВЫСОКОЙ БЛОКИРОВКЕ
-TO LOCKED LOW	К НИЗКОЙ БЛОКИРОВКЕ
-TO REGULATED HIGH	К ВЫСОКОМУ РЕГУЛИРОВАНИЮ
-TO REGULATED LOW	К НИЗКОМУ РЕГУЛИРОВАНИЮ
-Temperature bands	Температурные диапазоны
-Temperature tables show accumulated time.	Температурные таблицы показывают накопленное время.
-Thermal	Нагрев
-This EGS variant is not supported by the verified decoder	Проверенный декодер не поддерживает этот вариант EGS
-This map family has no selected shift group	В этом семействе карт нет выбранной группы переключений
-This map family has no such shift	В этом семействе карт нет такого переключения
-Three elements transmit each forward ratio.	Каждую переднюю передачу передают три элемента.
-Time eval.	Оценка времени
-Total recorded	Всего записано
-Transmission oil	Масло трансмиссии
-Turbine / input	Турбина / вход
-Understanding the data	Описание данных
-Unexpected length:	Неожиданная длина:
-Unsupported EGS variant:	Неподдерживаемый вариант EGS:
-Updated	Обновлено
-Upper temperature bands	Верхние температурные диапазоны
-View / refresh: open selected map	Просмотр / обновить: открыть выбранную карту
-View / refresh: save snapshot.	Просмотр / обновить: сохранить снимок.
-Waiting for an EGS fault-memory response	Ожидание ответа памяти ошибок EGS
-Waiting for fresh temperature samples	Ожидание новых значений температуры
-Waiting for the selected map	Ожидание выбранной карты
-ZF 8HP / shift-element reference	ZF 8HP / справка по элементам переключения
-bytes / raw	байты / исходные
-last good	последнее действительное
-min recorded	мин записано
-not identified yet	ещё не идентифицирован
-read error	ошибка чтения
-status 0x	статус 0x
-synthetic demo	синтетическое демо
-waiting for EGS	ожидание EGS
-saved	сохранено
-current session	текущая сессия
-cold adaptation	адаптация на холодную
-map summary	Сводка карты
-lifetime temperature distribution	температурное распределение за срок службы
-Map 1	Прошивка 1
-Map 2	Прошивка 2
-Map 3	Прошивка 3
-Map 4	Прошивка 4
-Disarmed · simulated (safe)	Отключено · симуляция (безопасно)
-Armed · actuates the real valve	Активировано · управление реальной заслонкой
-Off · nothing is sent to the car (safe)	Выкл. · ничего не отправляется (безопасно)
-BM3 · engine map, burbles, ASD	BM3 · прошивка, хлопки, ASD
-MHD · engine map, Max Cooling	MHD · прошивка, максимальное охлаждение
-Active Sound Design · the last setting the DME accepted	Active Sound Design · последняя настройка, принятая DME
-Active map · read from the DME	Активная прошивка · считана из DME
-BM3 · exhaust flap	BM3 · заслонка выпуска
-Bosch MG1 · electric flap	Bosch MG1 · электрическая заслонка
-Engine off · needs over	Двигатель выключен · требуется более
-MHD · exhaust flap	MHD · заслонка выпуска
-Selected map · accepted by the DME	Выбранная прошивка · принята DME
-Start the engine first · Max Cooling needs over	Сначала запустите двигатель · максимальному охлаждению требуется более
-The engine light may flash while the map changes · that is normal	При смене прошивки индикатор двигателя может мигать · это нормально
-selected · press Apply to send	выбрано · нажмите «Применить» для отправки
-LIVE · UNVERIFIED	ОНЛАЙН · БЕЗ ПРОВЕРКИ
-60-0 / 100-0 mph	60–0 / 100–0 mph
-Parked only (pauses while driving)	Только на стоянке (пауза во время движения)
-Reset service	Сбросить обслуживание
-Service reset (brake fluid, vehicle check)	Сброс обслуживания (тормозная жидкость, осмотр)
-24 cells	24 ячейки
-64 cells	64 ячейки
-down	вниз
-skip	с пропуском
-ago	назад
-Max Cooling ON	МАКСИМАЛЬНОЕ ОХЛАЖДЕНИЕ ВКЛ.
-Max Cooling OFF	МАКСИМАЛЬНОЕ ОХЛАЖДЕНИЕ ВЫКЛ.
-up	вверх
-m ago	мин назад
-Language	Язык
+EGS gearbox	Skrzynia biegów EGS
+BDC body	Organ BDC
+BDC gateway	Brama BDC
+ATM telematics	Telekomunikacja bankomatowa
+KOMBI cluster	Instrument KOMBI
+ACSM airbag	Poduszka powietrzna ACSM
+DSC brakes	Hamulec DSC
+DSC brake booster	Wspomaganie hamulców DSC
+EPS steering	Sterowanie EPS
+EME e-motor	Silnik EME
+SME HV battery	Akumulator wysokiego napięcia dla MŚP
+OBC charger	Ładowarka OBC
+IHKA climate	Klimatyzator IHKA
+RAM audio	Dźwięk RAMu
+ZBE controller	Kontroler ZBE
+GWS gear selector	Dźwignia zmiany biegów GWS
+VTG xDrive	Napęd na cztery koła VTG
+KAFAS camera	Kamera KAFAS
+ICAM cameras	Kamera ICAM
+PDC parking	Parking PDC
+USS park sensors	Czujnik parkowania USS
+SAS assist sensors	Czujnik pomocniczy SAS
+FRR front radar	Radar przedni FRR
+SRR corner radar	Radar kątowy SRR
+DCS driver camera	Kamera kierowcy DCS
+FZD roof	Dach FZD
+FLM headlight	Reflektor FLM
+HKFM tailgate	Tylna klapa HKFM
+SM seat module	Moduł siedziska SM
+TFM fuel tank	Zbiornik paliwa TFM
+VDP dampers	Amortyzator VDP
+Telematics: Mobile network connection limited	Telekomunikacja: ograniczone połączenie z siecią komórkową
+Assist sensors: Unexpected Ethernet communication/link	Czujnik pomocniczy: komunikacja Ethernet lub nieprawidłowość łącza
+Service requirements	Wymagania konserwacyjne
+Next service	Następna konserwacja
+Service due	Wymagana konserwacja
+Engine oil	olej silnikowy
+Front brakes	przedni hamulec
+Rear brakes	tylny hamulec
+Brake fluid	płyn hamulcowy
+Vehicle check	inspekcja pojazdu
+Statutory vehicle inspection	ustawowe badanie pojazdu
+DUE NOW	Wygasło
+DUE SOON	Wkrótce wygaśnie
+Due now	Wygasło
+Due soon	Wkrótce wygaśnie
+Diagnostics - what the instrument cluster sends	Diagnostyka · Surowe dane przesyłane przez przyrząd
+No details for this item	Brak szczegółów tego projektu
+Details not available (	Szczegóły niedostępne (
+Waiting for the service data from the instrument cluster (ignition on)...	Oczekiwanie na dane dotyczące konserwacji przyrządu, proszę włączyć zapłon...
+Asking the car...	Wyszukiwanie pojazdów…
+waiting for the car	oczekiwanie na pojazd
+instrument cluster not reachable	Nie można podłączyć instrumentu
+connecting...	Łączę…
+not available yet	Jeszcze niedostępne
+nothing received	Dane jeszcze nie odebrane
+item(s)	przedmiot
+items	przedmiot
+(demo)	(demo)
+Loading...	Ładowanie…
+Doom stopped	Gra została zatrzymana
+Doom stopped:	Gra została zatrzymana:
+In the game, BACK returns here and saves	Naciśnij WSTECZ podczas gry, aby wrócić tutaj i zapisać
+Saved game:	Zapisane gry:
+Game:	Gry:
+health	HP
+(default)	(domyślnie)
+LAST	ostatni raz
+answered	odpowiedział
+messages	wiadomości
+record	rekord
+ELECTRIC	czysta elektryczność
+over	wyższy niż
+battery	bateria
+climate	Klimatyzacja
+blower	fan
+seats	siedzenie
+wheel	kierownica
+cells	ogniwo akumulatora
+heating	ogrzewanie
+compressor	kompresor
+charging	Ładowanie
+charge	ładowanie
+charges	drugie ładowanie
+climate boost	zysk klimatyzatora
+seat bars	Pozycja siedzenia
+no link	Nie podłączony
+use learning	Korzystaj z wartości edukacyjnych
+using	Obecnie używany
+with engine	silnik pracuje
+cold: less range, slower charging	Niska temperatura: krótsza żywotność baterii i wolniejsze ładowanie
+from your last	Według niedawnych
+lasts ~	Szacowana dostępność wynosi ok.
+a typical	Typowa wartość
+there	o godz
+at	w
+pace	Zużycie energii
+learned	Już się nauczyłem
+in	Pozostało
+by	Wygaśnięcie
+or	lub
+of	łącznie
+Fault Scanner	Skaner usterek
+Scan	Skanuj
+Reading	Czytanie
+Fault	Niepowodzenie
+Info memory	przechowywanie informacji
+minimum	najmniejszy
+maximum	maksymalnie
+ACTIVE	aktualna usterka
+WARNING LAMP	żądanie kontrolki ostrzegawczej
+PENDING	Do potwierdzenia
+HISTORY	Błąd historyczny
+general reject	Żądanie odrzucone
+service not supported	Ta usługa nie jest obsługiwana
+sub-function not supported	Ta funkcja podrzędna nie jest obsługiwana
+bad length	Błąd długości danych
+busy	Jednostka sterująca jest zajęta
+conditions not correct	Obecne warunki nie są spełnione
+out of range	Żądanie poza zakresem
+security access denied	Odmowa dostępu zabezpieczającego
+programming failure	Programowanie nie powiodło się
+pending	Czekam
+not supported in session	Nieobsługiwane w bieżącej sesji
+Debug mode active (SSH open)	Tryb debugowania jest włączony (SSH jest otwarty)
+HU-H: Reset	HU-H: Reset hosta
+Check engine oil level	Sprawdź poziom oleju silnikowego
+Drive system	Układ napędowy
+FA-CAN message missing: fuel tank level / range (0x373)	Brak komunikatu FA-CAN: poziom paliwa w zbiorniku/zakres przelotu (0x373)
+Message (driver assistance, comfort, safety) missing, receiver ACC/FRSF, transmitter DSC/SAS	Brakujący komunikat (wspomaganie prowadzenia, komfort, bezpieczeństwo): odbiorca ACC/FRSF, nadawca DSC/SAS
+Message (chassis, acceleration data) missing, receiver ACC/FRSF, transmitter DSC/VIP	Brakujący komunikat (dane podwozia, przyspieszenia): odbiorca ACC/FRSF, nadawca DSC/VIP
+ZGM: Test operation is active	ZGM: Włączono tryb pracy testowej
+ZGM: Ethernet: Communication ended unexpectedly	ZGM: Komunikacja Ethernet została nieoczekiwanie przerwana
+Message (system time, 0x328) faulty, receiver ZGM, transmitter KOMBI	Wyjątek wiadomości (czas systemowy, 0x328): odbiorca ZGM, nadawca KOMBI
+Power window regulator, driver's side: LIN slave not present	Sterownik szyby bocznej kierowcy: węzeł podrzędny LIN nie istnieje
+Power window regulator on passenger's side: LIN slave	Regulator szyby pasażera z przodu: węzeł podrzędny LIN
+Rear driver's side power window regulator: LIN slave missing	Sterownik tylnej szyby po stronie kierowcy: brak węzła podrzędnego LIN
+Power window, passenger's side, rear: LIN slave missing	Tylna szyba po stronie pasażera: brak węzła podrzędnego LIN
+Steering column switch cluster (SZL): LIN slave missing	Zespół przełącznika kolumny kierownicy (SZL): brak węzła podrzędnego LIN
+Multifunction steering wheel: LIN slave absent	Kierownica wielofunkcyjna: węzeł podrzędny LIN nie istnieje
+Steering wheel module: LIN slave missing	Moduł kierownicy: brak węzła podrzędnego LIN
+ELSV (LIN): LIN slave absent	ELSV(LIN): Węzeł podrzędny LIN nie istnieje
+Brake light switch (BLS): wire break or short circuit to battery voltage	Włącznik świateł hamowania (BLS): przerwa w obwodzie lub zwarcie do dodatniego bieguna akumulatora
+IBS wakeup: line disconnected or short circuit to battery voltage	Obwód budzenia IBS: przerwa w obwodzie lub zwarcie do dodatniego bieguna akumulatora
+Centre lock rocker switch in the front passenger door: Line fault or malfunctioning	Przełącznik kołyskowy centralnego zamka drzwi pasażera: awaria obwodu lub nieprawidłowe działanie
+Central locking drive for tailgate or split door, right: line break or short circuit to battery voltage	Napęd centralnego zamka tylnej klapy lub prawych drzwi: przerwa w obwodzie lub zwarcie do dodatniego bieguna akumulatora
+Rocker switch of central locking system in driver's door: Wiring fault or defective	Przełącznik dźwigienkowy centralnego zamka drzwi kierowcy: awaria lub uszkodzenie okablowania
+Engine compartment lid contact switch: Line fault or defective	Przełącznik stykowy maski silnika: awaria lub uszkodzenie okablowania
+Front passenger door contact Wiring broken or defective	Przełącznik stykowy drzwi pasażera z przodu: przerwa w obwodzie lub uszkodzenie
+Front passenger door door contact, rear / bottom: Wiring broken or defective	Przełącznik stykowy tylnych drzwi po stronie pasażera lub dolnych drzwi: przerwa w obwodzie lub uszkodzenie
+Driver's door contact: Line break or faulty	Przełącznik stykowy drzwi kierowcy: przerwa w obwodzie lub awaria
+Door contact, driver's door rear / bottom: Line break or faulty	Przełącznik stykowy tylnych lub dolnych drzwi po stronie kierowcy: przerwa lub awaria obwodu
+Headlight beam throw adjustment (LWR): System failure	Regulacja wysokości reflektorów (LWR): Awaria systemu
+Rain-light-solar-condensation sensor: Implausible signal from rain sensor or driving light sensor	Czujniki deszczu, światła, nasłonecznienia i kondensacji: Nie można ufać sygnałom deszczu ani świateł drogowych
+Washer jet heating: Wiring break or short circuit to B+	Ogrzewanie dyszy czyszczącej: przerwa w obwodzie lub zwarcie do B+
+Auxiliary coolant pump: Short circuit to positive terminal or open line	Pomocnicza pompa płynu chłodzącego: zwarcie z obwodem dodatnim lub przerwa
+compressor clutch: Open line or short circuit to B+	Sprzęgło sprężarki: Obwód otwarty lub zwarcie do B+
+control valve : Short circuit to positive terminal or circuit open	Zawór sterujący: zwarcie do bieguna dodatniego lub przerwa w obwodzie
+Automatic air recirculation control (AUC) sensor: short circuit, interruption or defective pulse-width modulated signal	Czujnik automatycznej kontroli obiegu wewnętrznego (AUC): zwarcie, przerwa w obwodzie lub nieprawidłowy sygnał modulacji szerokości impulsu
+Fanfare: B+ short circuit or line break or relay stuck	Głośnik: zwarcie do B+, przerwa w linii lub zablokowany przekaźnik
+Shifting paddles: B+ short circuit or cable break	Łopatki zmiany biegów: zwarcie do B+ lub obwód otwarty
+Light sources on the LIN bus system for interior light: Incorrect number of light sources	Oświetlenie wewnętrzne Autobus LIN: nieprawidłowa liczba źródeł światła
+LIN master FAT-LIN: Communication absent	Węzeł główny LIN FAT-LIN: Brak komunikacji
+LIN master K-LIN_1: Communication not present	Węzeł główny LIN K-LIN_1: Brak komunikacji
+LIN master K-LIN_16: Communication not present	Węzeł główny LIN K-LIN_16: Brak komunikacji
+LIN master K-LIN_21: Communication not present	Węzeł główny LIN K-LIN_21: Brak komunikacji
+LIN master K-LIN_15: Communication not present	Węzeł główny LIN K-LIN_15: Brak komunikacji
+LIN master BFT-LIN: Communication absent	Węzeł główny LIN BFT-LIN: Brak komunikacji
+LIN master FI-LIN: Communication not present	Węzeł główny LIN FI-LIN: Brak komunikacji
+LIN master SV-LIN: Communication not present	Węzeł główny LIN SV-LIN: Brak komunikacji
+LIN master SV-LIN: Faulty communication	Węzeł główny LIN SV-LIN: Nieprawidłowość komunikacji
+Door switch centre operating facility (SZT), (LIN): No LIN slave present	Zespół sterujący wyłącznikiem drzwiowym (SZT, LIN): Brak węzła podrzędnego LIN
+Exterior mirror, left (LIN): No LIN slave present	Lewe zewnętrzne lusterko wsteczne (LIN): Brak węzła podrzędnego LIN
+Exterior mirror, right (LIN): No LIN slave present	Prawe zewnętrzne lusterko wsteczne (LIN): Brak węzła podrzędnego LIN
+Evaluation electronics, non-contact tailgate opening (LIN): LIN components absent or communication not possible	Bezdotykowy elektroniczny układ oceny otwarcia tylnej klapy (LIN): brak elementu lub brak komunikacji
+Windscreen wiper (LIN): No LIN-slave present	Wycieraczka szyby przedniej (LIN): Brak węzła podrzędnego LIN
+Drivers side rear seat-heating electronics (LIN): LIN components missing or communication not possible	Elektronika ogrzewania tylnego siedzenia po stronie kierowcy (LIN): brak elementu lub brak komunikacji
+Passengers side rear seat-heating electronics (LIN): LIN components missing or communication not possible	Elektronika ogrzewania tylnego siedzenia po stronie pasażera (LIN): brak elementu lub brak komunikacji
+Switch block, seat functions driver's door (LIN): LIN components missing or communication not possible	Zespół przełącznika funkcji siedzenia drzwi kierowcy (LIN): brak zespołu lub brak komunikacji
+Switch block, seat functions front passenger door (LIN): LIN components missing or communication not possible	Zespół przełącznika funkcji fotela przednich drzwi pasażera (LIN): brak zespołu lub brak komunikacji
+Centre console control panel: LIN slave missing	Panel operacyjny konsoli środkowej: brak węzła podrzędnego LIN
+LIN power distribution box: LIN slave absent	Skrzynka rozdzielcza LIN: Węzeł podrzędny LIN nie istnieje
+Message not received (torque crankshaft 1, 0xA5), receiver BDC, transmitter DME/DDE	Nie otrzymano wiadomości (moment obrotowy wału korbowego 1, 0xA5): odbiorca BDC, nadawca DME/DDE
+Message missing (status of DSC stabilisation, 0x173), recipient BDC, sender DSC	Brakujący komunikat (stabilny stan kontroli DSC, 0x173): odbiorca BDC, nadawca DSC
+Missing message (centre of gravity longitudinal acceleration, 0x199), BDC is receiver, DSC is transmitter	Brakujący komunikat (przyspieszenie wzdłużne środka masy, 0x199): odbiorca BDC, nadawca DSC
+Message not received (vehicle yaw rate, 0x19F), recipient BDC, sender DSC	Wiadomość nie została odebrana (prędkość kątowa odchylenia pojazdu, 0x19F): odbiorca BDC, nadawca DSC
+Missing message (vehicle speed, 0x1A1), BDC is receiver, DSC is transmitter	Brakujący komunikat (prędkość pojazdu, 0x1A1): odbiorca BDC, nadawca DSC
+Message missing (status, assistance system display, 0x1C0), BDC receiver, KOMBI transmitter	Brakujący komunikat (stan wyświetlania systemu pomocniczego, 0x1C0): odbiorca BDC, nadawca KOMBI
+Message missing (vehicle electrical system voltage value, 0x281), BDC receiver, DME/DDE transmitter	Brakujący komunikat (wartość napięcia sieci pojazdu, 0x281): odbiorca BDC, nadawca DME/DDE
+Message not received (Seat occupancy seat belt buckle contact status, 0x297), receiver is BDC, transmitter is ACSM	Nie odebrano żadnej wiadomości (siedzenie zajęte i stan styku zapięcia pasa, 0x297): odbiorca BDC, nadawca ACSM
+Message absent (actual driver steering angle, 0x301), receiver BDC, transmitter DSC	Brakujący komunikat (rzeczywisty kąt skrętu kierowcy, 0x301): odbiorca BDC, nadawca DSC
+Missing message (steering angle, front axle, effective, 0x302), BDC receiver, DSC transmitter	Brakujący komunikat (efektywny kąt skrętu przedniej osi, 0x302): odbiornik BDC, nadawca DSC
+Message absent (relative time, 0x328), BDC receiver, KOMBI transmitter	Brak wiadomości (czas względny, 0x328): odbiorca BDC, nadawca KOMBI
+Message absent (data, drive train 2, 0x3F9), receiver is BDC, transmitter is DME/DDE	Brakujący telegram (dane układu napędowego 2, 0x3F9): odbiorca BDC, nadawca DME/DDE
+Missing message (vehicle ride height, 0x83) receiver BDC, transmitter VDP	Brakująca wiadomość (wzrost ciała, 0x83): odbiorca BDC, nadawca VDP
+Message not received (control, water valves, 0x2BF), receiver BDC, transmitter IHKA	Nie odebrano wiadomości (sterowanie zaworem wody, 0x2BF): odbiorca BDC, nadawca IHKA
+Missing message (exterior lighting front electronics 1 left status, 0x1E0), BDC is receiver, FLEL is transmitter	Brakujący komunikat (stan elektroniki oświetlenia zewnętrznego lewego przedniego 1, 0x1E0): odbiornik BDC, nadawca FLEL
+Absent message (exterior light front electronics 1 right status, 0x1E6), BDC is receiver, FLER is transmitter	Brakujący komunikat (stan elektroniki oświetlenia zewnętrznego prawego przedniego 1, 0x1E6): odbiornik BDC, nadawca FLER
+Missing message (exterior lighting front electronics 2 left status, 0x1FB), BDC is receiver, FLEL is transmitter	Brakujący komunikat (stan elektroniki oświetlenia zewnętrznego lewego przedniego 2, 0x1FB): odbiornik BDC, nadawca FLEL
+Message absent (target display, vibration, lane change warning, 0x1FC), receiver SAS, sender SWW	Brakujący komunikat (wyświetlacz ostrzeżenia o zmianie pasa ruchu i cel wibracyjny, 0x1FC): odbiorca SAS, nadawca SWW
+Absent message (exterior light front electronics 2 right status, 0x1FD), BDC is receiver, FLER is transmitter	Brakujący komunikat (stan elektroniki oświetlenia zewnętrznego prawego przedniego 2, 0x1FD): odbiornik BDC, nadawca FLER
+Message absent (nominal haptics warning, lane departure, 0x23F), BDC receiver, KAFAS transmitter	Brakująca wiadomość (dotykowy cel ostrzegający o opuszczeniu pasa ruchu, 0x23F): odbiorca BDC, nadawca KAFAS
+Message absent (target answer-back warning of lateral control assistance, 0x240), receiver BDC, sender SAS	Brakujący komunikat (cel sprzężenia zwrotnego ostrzeżenia pomocniczego sterowania bocznego, 0x240): odbiorca BDC, nadawca SAS
+Missing message (front climate control panel status, 0x246), receiver BDC, transmitter IHKA	Brakujący komunikat (stan panelu sterowania klimatyzacji przedniej, 0x246): odbiorca BDC, nadawca IHKA
+Message absent (data, drive train 2, 230.0.2), receiver is BDC, transmitter is DME/DDE	Brak telegramu (dane układu napędowego 2, 230.0.2): odbiorca BDC, nadawca DME/DDE
+FM/AM aerial: Line open between aerial amplifier and control unit	Antena FM/AM: Przerwa w obwodzie pomiędzy wzmacniaczem antenowym a jednostką sterującą
+FM2 aerial: Disconnection of line between aerial amplifier and control unit	Antena FM2: przerwa w linii pomiędzy wzmacniaczem antenowym a jednostką sterującą
+RAM: Microphone 1: Wire break	RAM: Przerwa w linii mikrofonu 1
+RAM: Microphone 2. Wire break in line	RAM: Przerwa w linii mikrofonu 2
+RAM, K-CAN4: Fault in line	RAM, K-CAN4: Awaria linii
+HU-H: Fault in secure ethernet communication occurred	HU-H: Awaria bezpiecznej komunikacji Ethernet
+Bluetooth aerial: Disconnected line	Antena Bluetooth: przerwa w linii
+WLAN aerial: Disconnected line	Antena WLAN: przerwa w linii
+HU-H: Theft-proofing initialisation was not started	HU-H: Inicjalizacja zabezpieczenia przed kradzieżą nie została jeszcze rozpoczęta
+FAULTS	Niepowodzenie
+CHARGES	Liczba opłat
+Hot film air mass meter: Intake air temp too high	Przepływomierz gorącego powietrza: Temperatura na wlocie jest zbyt wysoka
+Intake air temperature sensor: Short to B+	Czujnik temperatury powietrza dolotowego: zwarcie do B+
+BDC: LED GEN2: Headlight temperature too high	BDC: Reflektory LED drugiej generacji są zbyt gorące
+Head unit: Bluetooth/Wi-Fi aerial 1: Disconnected line	Host: Antena Bluetooth/Wi-Fi, przerwa w linii 1
+KAFAS: camera calibration missing	KAFAS: Brak kalibracji aparatu
 
-# Дополнительные строки, найденные при визуальной проверке всех экранов.
-The car standing still (light show)	Автомобиль стоит (световое шоу)
-Per-shift map summary	Сводка карты переключений
-Next item: next pack	Следующий пункт: следующий пакет
-Next item: next temperature	Следующий пункт: следующая температура
-Next item: oil / electronics	Следующий пункт: масло / электроника
-Gear engagement / release	Включение / отключение передачи
-EGS / oil service	EGS / замена масла
-Fast-fill correction	Коррекция заполнения
-Fast-fill evaluations	Оценки заполнения
-Base-point adaptation	Базовая адаптация
-Base-point evaluations	Оценки базовой точки
-Engage, mbar	Включение, мбар
-Engage evaluations	Оценки включения
-Release, mbar	Отключение, мбар
-Operating time (no standby)	Время работы (без ожидания)
-Stationary adaptations	Адаптации на месте
-Oil-service temperature	Температура замены масла
-Oil-service speed	Обороты замены масла
-Up	Вверх
-Down	Вниз
-Skip	Пропуск
-Summary	Сводка
-Read again	Прочитать снова
-Electronics	Электроника
-DUE BY	СРОК ДО
-TIME LEFT	ОСТАЛОСЬ
-DISTANCE LEFT	ОСТАЛОСЬ КМ
-month	месяц
-months	мес.
-January	январь
-February	февраль
-March	март
-April	апрель
-May	май
-June	июнь
-July	июль
-August	август
-September	сентябрь
-October	октябрь
-November	ноябрь
-December	декабрь
-xDrive (experimental)	xDrive (эксперимент)
-Off · nothing is sent (safe)	Выкл. · ничего не отправляется (безопасно)
-On · xDrive tab, xDrive off until ignition off	Вкл. · вкладка xDrive, отключение до смены цикла зажигания
-RWD REQUESTED	ЗАПРОШЕН ЗАДНИЙ ПРИВОД
-xDrive active · read from the DSC	xDrive активен · данные DSC
-xDrive off · read from the DSC · back after an ignition cycle	xDrive выключен · данные DSC · вернётся после цикла зажигания
-Start the engine without switching the ignition off	Запустите двигатель, не выключая зажигание
-This DSC does not offer LMV_FUNKTION	Этот DSC не поддерживает LMV_FUNKTION
-The DSC reports the mode with the engine running	DSC сообщает режим при работающем двигателе
-Live car data	Данные автомобиля
-Stationary	На месте
-Selector in P	Селектор в P
-Parking brake on	Стояночный тормоз включён
-tested variant	проверенный вариант
-untested variant	непроверенный вариант
-DSC variant unknown	Вариант DSC неизвестен
-Experimental	Эксперимент
-xDrive returns when the ignition is switched off	xDrive вернётся после выключения зажигания
-Front axle torque · the transfer case does not report it	Момент передней оси · раздаточная коробка не сообщает его
-Front axle	Передняя ось
-actual	фактически
-peak requested while moving	пик запроса в движении
-Front axle torque shows with the engine running	Момент передней оси показывается при работающем двигателе
-Confirm xDrive off	Подтвердить отключение xDrive
-xDrive off	Отключить xDrive
-Switch on xDrive (experimental) in Settings	Включите xDrive (эксперимент) в настройках
-Busy	Занято
-DSC not answering yet	DSC пока не отвечает
-No live car data	Нет данных автомобиля
-Press again to switch xDrive off until the ignition is switched off	Нажмите снова, чтобы отключить xDrive до выключения зажигания
-Sending to the DSC…	Отправка в DSC…
-Accepted by the DSC · start the engine without switching the ignition off	Принято DSC · запустите двигатель, не выключая зажигание
-No answer from the DSC	Нет ответа от DSC
-conditions not met · ignition on, engine off, P, parking brake on, car stationary	условия не выполнены · зажигание вкл., двигатель выкл., P, стояночный тормоз, автомобиль на месте
-not supported by this DSC	не поддерживается этим DSC
-refused (security access) · switch drive readiness off: engine off, not READY (ignition on only)	отказано (доступ) · выключите готовность к движению: двигатель выкл., только зажигание
-not allowed even in the extended diagnostic session	не разрешено даже в расширенной диагностической сессии
-overdue	просрочено
-
-# Live Data: страницы, макеты, поездки и настройки.
-Live Data	Живые данные
-Gauges	Приборы
-Gauge	Прибор
-New screen	Новый экран
-Trips	Поездки
-Layout	Макет
-Browse	Обзор
-Stop browsing	Закрыть обзор
-Dial + 2 numbers	Шкала + 2 числа
-Dial + 3 numbers	Шкала + 3 числа
-2 dials	2 шкалы
-3 dials	3 шкалы
-2 bars	2 полосы
-Bar + 3 numbers	Полоса + 3 числа
-4 numbers	4 числа
-Fuel consumption (car signal)	Расход топлива (сигнал)
-Consumption, this trip	Расход в поездке
-Distance, this trip	Дистанция в поездке
-Cost, this trip	Стоимость в поездке
-no trip yet	пока нет поездки
-Trip computer	Бортовой компьютер
-The first trip starts with the engine: every drive is counted, also while this screen is closed	Первая поездка начнётся с запуска двигателя: учитывается каждая поездка, даже с закрытым экраном
-The trip computer is off (Settings)	Бортовой компьютер выключен (настройки)
-Last 5 trips	Последние 5 поездок
-Started	Начато
-Time	Время
-Distance	Дистанция
-Fuel	Топливо
-Cost	Цена
-max speed	Макс. скорость
-Tank	Бак
-No completed trip yet	Завершённых поездок нет
-This trip	Эта поездка
-Last 7 days	7 дней
-Last 30 days	30 дней
-All recorded	Все записи
-Fuel price	Цена топлива
-Set the fuel price	Указать цену топлива
-not set	не задано
-a litre	за литр
-Change	Изменить
-Change it with the knob or the buttons.	Измените поворотом контроллера или кнопками.
-The Fuel price button, then the knob.	Кнопка цены, затем контроллер.
-This trip, and trips that had no price, follow it; the others keep theirs.	Действует на эту поездку и поездки без цены.
-Fuel: the car's own fuel signal	Топливо: штатный сигнал автомобиля
-A trip runs from the engine start until the engine has been off for 10 minutes. Currency: Settings.	Поездка длится от запуска двигателя до 10 минут после его остановки. Валюта: настройки.
-Unit pages show	Показывать страницы блоков
-What the unit may have	Что может быть у блока
-Only what answered	Только ответившее
-Everything it lists	Весь список блока
-Names	Названия
-English	Английский
-German (BMW)	Немецкий (BMW)
-BMW identifiers	Идентификаторы BMW
-Scan units when opened	Сканировать блоки при открытии
-Home-screen widget shows	Виджет показывает
-Gauges 1	Приборы 1
-Gauges 2	Приборы 2
-Gauges 3	Приборы 3
-Gauges 4	Приборы 4
-Gauges 5	Приборы 5
-Gauges 6	Приборы 6
-Home-screen widget: picture	Виджет: изображение
-Small, clear of the edges	Малое, с отступом от краёв
-Medium	Среднее
-Fill the widget	Заполнить виджет
-Trip computer (counts every drive)	Бортовой компьютер (каждая поездка)
-Currency	Валюта
-Show sources and unverified values	Источники и непроверенные значения
-Scan units	Сканировать блоки
-Read all	Прочитать всё
-Stop reading	Остановить чтение
-
-# Live Data: сигналы и подписи таблиц.
-Engine power (torque x speed)	Мощность (момент × обороты)
-Power, % of maximum (sport display)	Мощность, % максимума (спортдисплей)
-Torque, % of maximum (sport display)	Момент, % максимума (спортдисплей)
-Maximum power (sport display)	Макс. мощность (спортдисплей)
-Maximum torque (sport display)	Макс. момент (спортдисплей)
-Boost peak (sport display)	Пик наддува (спортдисплей)
-Accelerator pedal	Педаль газа
-Engine oil (fuel signal)	Масло двигателя (топливный сигнал)
-running	работает
-starting	запуск
-on	вкл.
-Auto start-stop	Автостарт-стоп
-Fuel in the tank	Топливо в баке
-Fuel tank, left half	Бак, левая половина
-Fuel tank, right half	Бак, правая половина
-Odometer	Одометр
-Fuel consumption per 100 km	Расход на 100 км
-Fuel injection signal (raw)	Сигнал впрыска (исходный)
-Average consumption, trip 1	Средний расход, поездка 1
-Average speed, trip 1	Средняя скорость, поездка 1
-Average consumption, trip 2	Средний расход, поездка 2
-Average speed, trip 2	Средняя скорость, поездка 2
-Driving time	Время в пути
-Distance driven	Пройденное расстояние
-Fuel used, this trip	Топливо в поездке
-Cost of this trip	Стоимость поездки
-Time, this trip	Время в поездке
-Driving mode	Режим движения
-Acceleration, forward	Ускорение продольное
-Acceleration, sideways	Ускорение боковое
-Yaw rate	Скорость рысканья
-Roll rate	Скорость крена
-Pitch rate	Скорость тангажа
-Steering wheel angle	Угол поворота руля
-Parking brake	Стояночный тормоз
-Outside temperature	Наружная температура
-12 V battery charge	Заряд батареи 12 В
-Engine oil level	Уровень масла двигателя
-Tyre pressure, front left	Давление, передняя левая
-Tyre pressure, front right	Давление, передняя правая
-Tyre pressure, rear left	Давление, задняя левая
-Tyre pressure, rear right	Давление, задняя правая
-Tyre temperature, front left	Температура, передняя левая
-Tyre temperature, front right	Температура, передняя правая
-Tyre temperature, rear left	Температура, задняя левая
-Tyre temperature, rear right	Температура, задняя правая
-Tyre pressure target, front left	Целевое давление, передняя левая
-Tyre pressure target, front right	Целевое давление, передняя правая
-Tyre pressure target, rear left	Целевое давление, задняя левая
-Tyre pressure target, rear right	Целевое давление, задняя правая
-Chassis (raw numbers)	Шасси (исходные значения)
-Wheel speed, front left	Скорость колеса, передняя левая
-Wheel speed, front right	Скорость колеса, передняя правая
-Wheel speed, rear left	Скорость колеса, задняя левая
-Wheel speed, rear right	Скорость колеса, задняя правая
-Road gradient, along	Уклон продольный
-Road gradient, across	Уклон поперечный
-Vehicle mass	Масса автомобиля
-ABS status	Статус ABS
-Traction control (ASC) status	Статус ASC
-Stability control (DSC) status	Статус DSC
-Driver braking	Торможение водителем
-Fuel and trip	Топливо и поездка
-No finished trip yet	Завершённых поездок нет
-Last trip	Последняя поездка
-Last trips	Последние поездки
-Fuel used	Израсходовано
-Consumption	Расход
-Average speed	Средняя скорость
-Fuel: from the car's own fuel signal	Топливо: штатный сигнал автомобиля
-Fuel: from the engine unit until the car's fuel signal has learned its scaling	Топливо: блок двигателя, пока коэффициент сигнала не изучен
-A trip runs from the engine start until the engine has been off for 10 minutes.  Currency: Settings.	Поездка длится от запуска двигателя до 10 минут после остановки. Валюта: настройки.
-Tap or press here to choose its value	Нажмите, чтобы выбрать значение
-page	страница
-with a value	со значением
-
-# Live Data: полезные значения блока двигателя.
-Engine load	Нагрузка двигателя
-Throttle	Дроссель
-Engine power (engine unit)	Мощность (блок двигателя)
-Vehicle speed	Скорость автомобиля
-Time since engine start	Время с запуска двигателя
-Temperatures	Температуры
-Coolant, radiator outlet	Охлаждающая жидкость, выход радиатора
-Engine oil (after filter)	Масло двигателя (после фильтра)
-Engine oil in the sump	Масло двигателя в поддоне
-Intake air	Впускной воздух
-Charge air before throttle	Воздух перед дросселем
-Gearbox	КПП
-Engine unit	Блок двигателя
-Exhaust after catalyst (model)	Выхлоп после катализатора (модель)
-Particulate filter	Сажевый фильтр
-Catalyst, bank 1 sensor 1	Катализатор, банк 1 датчик 1
-Oil pressure	Давление масла
-Oil pressure (absolute)	Давление масла (абсолютное)
-Oil level above minimum	Уровень масла выше минимума
-Oil level	Уровень масла
-Oil life left (by engine hours)	Остаток масла (моточасы)
-Oil life left (by fuel used)	Остаток масла (по топливу)
-Engine hours on this oil	Моточасы на этом масле
-Distance on this oil	Пробег на этом масле
-Fuel in the oil	Топливо в масле
-Oil pump duty cycle	Рабочий цикл масляного насоса
-Fuel tank level	Уровень топлива в баке
-Time since refuelling	Время с заправки
-High pressure fuel (rail)	Топливо высокого давления (рейка)
-High pressure fuel target	Целевое давление высокого топлива
-Fuel consumption	Расход топлива
-Fuel mass flow	Массовый расход топлива
-Ethanol in the fuel	Этанол в топливе
-Fuel quality (adapted)	Качество топлива (адаптированное)
-Boost and air	Наддув и воздух
-Charge pressure (absolute)	Давление наддува (абсолютное)
-Boost target (absolute)	Целевой наддув (абсолютный)
-Boost control deviation	Отклонение управления наддувом
-Intake manifold pressure	Давление во впускном коллекторе
-Ambient pressure	Атмосферное давление
-Air mass flow	Массовый расход воздуха
-Air charge (relative)	Заряд воздуха (относительный)
-Wastegate position (0 = closed)	Положение перепускного клапана (0 = закрыт)
-Wastegate actuator duty cycle	Скважность привода перепускного клапана
-Ignition and knock	Зажигание и детонация
-Ignition angle	Угол зажигания
-Knock detected	Обнаружена детонация
-Knock control retard (mean)	Коррекция детонации (средняя)
-Knock control adaptation	Адаптация детонации
-VANOS and Valvetronic	VANOS и Valvetronic
-Intake camshaft (VANOS)	Впускной распредвал (VANOS)
-Intake camshaft target	Цель впускного распредвала
-Exhaust camshaft (VANOS)	Выпускной распредвал (VANOS)
-Exhaust camshaft target	Цель выпускного распредвала
-Intake valve lift (Valvetronic)	Подъём впускного клапана (Valvetronic)
-Intake valve lift target	Целевой подъём впускного клапана
-Mixture and injectors	Смесь и форсунки
-Lambda	Лямбда
-Lambda target	Целевая лямбда
-Short term fuel trim	Краткосрочная коррекция топлива
-Long term fuel trim	Долгосрочная коррекция топлива
-Mixture adaptation (factor)	Адаптация смеси (коэффициент)
-Injector flow adaptation (mean)	Адаптация потока форсунок (средняя)
-Battery and charging	Батарея и зарядка
-Battery voltage	Напряжение батареи
-Battery current	Ток батареи
-Battery temperature	Температура батареи
-Battery charge	Заряд батареи
-Alternator current	Ток генератора
-Wear and service	Износ и обслуживание
-Spark plugs: remaining distance	Свечи: оставшийся пробег
-Spark plugs: distance driven	Свечи: пройденный пробег
-Spark plug wear (normalised)	Износ свечей (нормированный)
-Particulate filter: soot	Сажевый фильтр: сажа
-Particulate filter: load (adapted)	Сажевый фильтр: нагрузка (адапт.)
-Particulate filter: ash (adapted)	Сажевый фильтр: зола (адапт.)
-Catalyst oxygen storage	Кислород катализатора
-Engine operating hours	Моточасы двигателя
-Check engine lamp (MIL) on	Индикатор двигателя (MIL) вкл.
-Stored emission faults	Сохранённые ошибки выбросов
-The engine unit isn't answering (ignition on?)	Блок двигателя не отвечает (зажигание включено?)
-The engine unit has no values to show	Нет значений блока двигателя
-values read	значений прочитано
-Applied elements	Включённые элементы
-Controller	Блок управления
-Scan units to see the car's control units (ignition on)	Сканируйте блоки, чтобы увидеть блоки автомобиля (включите зажигание)
-Only reads: identification and live values, nothing is written or changed in the car.	Только чтение: идентификация и текущие значения; ничего не записывается и не изменяется в автомобиле.
-Reading the DME - press again in a moment	Чтение DME — повторите через мгновение
-Take a photo when it says DONE. Settings > Scan unit picks the unit. Replies are saved in the app's data folder (scan_07.json).	После ГОТОВО сделайте фото. Блок выбирается в настройках. Ответы сохраняются в scan_07.json.
-
-# Plural forms: English for 1|English for many (as English shows it) <TAB> every form the language needs, in kit/runtime/i18n.js PLURAL_RULES order
-fault|faults	ошибка|ошибки|ошибок
-charge|charges	зарядка|зарядки|зарядок
-messages|messages	сообщение|сообщения|сообщений
-items|items	пункт|пункта|пунктов
-month|months	месяц|месяца|месяцев
-shifts|shifts	переключение|переключения|переключений
-cells|cells	ячейка|ячейки|ячеек
-records|records	запись|записи|записей
-control unit(s) - press again within 5 s|control unit(s) - press again within 5 s	блок — нажмите снова в течение 5 с|блока — нажмите снова в течение 5 с|блоков — нажмите снова в течение 5 с
-control unit(s) - scanning again|control unit(s) - scanning again	блок — повторное сканирование|блока — повторное сканирование|блоков — повторное сканирование
-control units answered|control units answered	блок управления ответил|блока управления ответили|блоков управления ответили
-answered|answered	ответил|ответили|ответили
-identifiers known for this car|identifiers known for this car	идентификатор известен для этого автомобиля|идентификатора известно для этого автомобиля|идентификаторов известно для этого автомобиля
-possible texts (depends on unit type)|possible texts (depends on unit type)	возможное описание (зависит от типа блока)|возможных описания (зависит от типа блока)|возможных описаний (зависит от типа блока)
-# Live Data: standard OBD/UDS values and the engine unit catalog
-Accelerator pedal (relative)	Педаль газа (относительная)
-Accelerator pedal angle (normalised)	Угол педали газа (нормированный)
-Accelerator pedal position D	Положение педали газа D
-Accelerator pedal position E	Положение педали газа E
-Active diagnostic session	Активный сеанс диагностики
-Adapted fuel quality factor (0 = RON 98, 1 = RON 91)	Адаптация качества топлива (0 = АИ-98, 1 = АИ-91)
-Air mass flow (filtered)	Массовый расход воздуха (фильтр.)
-Air mass flow taking part in combustion	Расход воздуха, участвующего в сгорании
-Air mass flow through throttle, bank 1	Расход воздуха через дроссель, банк 1
-Air mass meter flow (16 bit)	Расходомер воздуха (16 бит)
-Alcohol in the fuel	Спирт в топливе
-Ash mass in particulate filter (adapted)	Масса золы в сажевом фильтре (адапт.)
-BMW coding	Кодирование BMW
-Barometric pressure	Атмосферное давление
-Battery sensor (IBS) battery current	Датчик IBS: ток батареи
-Battery sensor (IBS) battery temperature	Датчик IBS: температура батареи
-Battery sensor (IBS) battery voltage	Датчик IBS: напряжение батареи
-Battery state of charge now	Текущий заряд батареи
-Boost actuator output duty cycle	Скважность привода наддува
-Boost pressure control deviation, bank 1	Отклонение регулирования наддува, банк 1
-Boost pressure target	Целевое давление наддува
-Catalyst 1 oxygen storage capacity, bank 1	Кислородная ёмкость катализатора 1, банк 1
-Catalyst temperature, bank 1 sensor 1	Температура катализатора, банк 1 датчик 1
-Catalyst temperature, bank 1 sensor 2	Температура катализатора, банк 1 датчик 2
-Catalyst temperature, bank 2 sensor 1	Температура катализатора, банк 2 датчик 1
-Catalyst temperature, bank 2 sensor 2	Температура катализатора, банк 2 датчик 2
-Closed loop	Замкнутый контур
-Closed loop (sensor fault)	Замкнутый контур (ошибка датчика)
-Clutch engine torque actual	Фактический момент на сцеплении
-Control module voltage	Напряжение блока управления
-Current gear, internal (incl. neutral and reverse)	Текущая передача, внутр. (вкл. N и R)
-Default	Стандартный
-Diesel	Дизель
-Dipstick fault	Ошибка датчика уровня масла
-Distance since faults cleared	Пробег после сброса ошибок
-Distance with check engine lamp on	Пробег с горящей лампой Check Engine
-Effective engine power	Эффективная мощность двигателя
-Electric wastegate actual position (0 = closed, 100 = open)	Положение эл. перепускного клапана (0 = закрыт, 100 = открыт)
-Engine friction torque	Момент трения двигателя
-Engine load (absolute)	Нагрузка двигателя (абсолютная)
-Engine load (calculated)	Нагрузка двигателя (расчётная)
-Engine oil level above minimum (cl)	Уровень масла выше минимума (сл)
-Engine torque without anti-jerk (clutch torque)	Момент без антирывка (на сцеплении)
-Ethanol	Этанол
-Evaporative purge (commanded)	Продувка адсорбера (заданная)
-Exhaust VANOS spread actual	VANOS выпуска, факт
-Exhaust VANOS spread target	VANOS выпуска, цель
-Exhaust temperature after catalyst (model)	Температура выхлопа после катализатора (модель)
-Exhaust temperature after main catalyst (model)	Температура выхлопа после осн. катализатора (модель)
-Extended	Расширенный
-Fuel level, left tank half	Уровень топлива, левая половина бака
-Fuel level, right tank half	Уровень топлива, правая половина бака
-Fuel rail pressure	Давление в топливной рампе
-Fuel rail pressure (to manifold)	Давление в рампе (отн. коллектора)
-Fuel rate	Расход топлива
-Fuel system	Топливная система
-Fuel type	Тип топлива
-Fuel volume flow (ml/s)	Объёмный расход топлива (мл/с)
-Generator output current	Ток генератора
-Hardware number	Номер аппаратной части
-Hybrid diesel	Гибрид, дизель
-Hybrid petrol	Гибрид, бензин
-Ignition angle, cylinder 1	Угол зажигания, цил. 1
-Ignition angle, cylinder 2	Угол зажигания, цил. 2
-Ignition angle, cylinder 3	Угол зажигания, цил. 3
-Ignition angle, cylinder 4	Угол зажигания, цил. 4
-Ignition angle, cylinder 5	Угол зажигания, цил. 5
-Ignition angle, cylinder 6	Угол зажигания, цил. 6
-Ignition timing advance	Угол опережения зажигания
-Injector flow adaptation, mean of all cylinders	Адаптация форсунок, среднее по цилиндрам
-Injector flow correction (limited), cylinder 1	Коррекция форсунки (огр.), цил. 1
-Injector flow correction (limited), cylinder 2	Коррекция форсунки (огр.), цил. 2
-Injector flow correction (limited), cylinder 3	Коррекция форсунки (огр.), цил. 3
-Injector flow correction (limited), cylinder 4	Коррекция форсунки (огр.), цил. 4
-Injector flow correction (limited), cylinder 5	Коррекция форсунки (огр.), цил. 5
-Injector flow correction (limited), cylinder 6	Коррекция форсунки (огр.), цил. 6
-Intake VANOS spread actual	VANOS впуска, факт
-Intake VANOS spread target	VANOS впуска, цель
-Intake air temperature before throttle (measured)	Температура воздуха перед дросселем (изм.)
-Intake manifold absolute pressure (measured)	Абс. давление во впускном коллекторе (изм.)
-Intake valve lift (Valvetronic, with adaptation and prediction)	Подъём впускного клапана (Valvetronic, с адаптацией)
-Intake valve lift target (filtered)	Целевой подъём впускного клапана (фильтр.)
-Lambda (commanded)	Лямбда (заданная)
-Lambda actual (from sensor)	Лямбда фактическая (по датчику)
-Lambda sensor current, bank 1 sensor 1	Ток лямбда-зонда, банк 1 датчик 1
-Lambda target at the lambda sensor	Целевая лямбда на зонде
-Lambda, bank 1 sensor 1	Лямбда, банк 1 датчик 1
-Lambda, bank 2 sensor 1	Лямбда, банк 2 датчик 1
-Long term fuel trim, bank 1	Долгосрочная коррекция топлива, банк 1
-Long term fuel trim, bank 2	Долгосрочная коррекция топлива, банк 2
-Low fuel pressure raw value (unfiltered)	Низкое давление топлива, сырое (без фильтра)
-Low pressure fuel sensor: fuel pressure raw value	Датчик низкого давления: сырое значение
-Manufacturing date	Дата выпуска
-Mass flow at the intake valve (without correction factor)	Расход у впускного клапана (без коррекции)
-Mean ignition retard by knock control (all cylinders)	Среднее запаздывание зажигания от детонации
-Methanol	Метанол
-Misfire counter, cylinder 1	Пропуски зажигания, цил. 1
-Misfire counter, cylinder 2	Пропуски зажигания, цил. 2
-Misfire counter, cylinder 3	Пропуски зажигания, цил. 3
-Misfire counter, cylinder 4	Пропуски зажигания, цил. 4
-Misfire counter, cylinder 5	Пропуски зажигания, цил. 5
-Misfire counter, cylinder 6	Пропуски зажигания, цил. 6
-Mixture adaptation multiplicative correction	Мультипликативная адаптация смеси
-Oil availability from fuel used	Ресурс масла по расходу топлива
-Oil availability from operating hours	Ресурс масла по моточасам
-Oil level (unfiltered) in mm	Уровень масла (без фильтра), мм
-Oil operating hours	Моточасы масла
-Oil pressure PWM duty cycle	Скважность ШИМ давления масла
-Oil pressure actual (absolute)	Давление масла фактическое (абс.)
-Oil remaining distance (dipstick)	Остаток пробега масла (по датчику)
-Oil temperature	Температура масла
-Oil temperature (unfiltered)	Температура масла (без фильтра)
-Oil temperature after filter	Температура масла после фильтра
-Oil temperature in the sump	Температура масла в поддоне
-Oil wear function	Функция износа масла
-Open loop (cold)	Разомкнутый контур (холодный)
-Open loop (fault)	Разомкнутый контур (ошибка)
-Open loop (load)	Разомкнутый контур (нагрузка)
-Operating hours counter	Счётчик моточасов
-Outside air temperature	Температура наружного воздуха
-Particulate filter temperature, bank 1	Температура сажевого фильтра, банк 1
-Particulate filter total load (adapted)	Общая загрузка сажевого фильтра (адапт.)
-Petrol	Бензин
-Petrol + alcohol in the oil (total mass)	Бензин и спирт в масле (общая масса)
-Pressure before throttle (0...5120 hPa)	Давление перед дросселем (0...5120 гПа)
-Programming	Программирование
-Radiator outlet coolant temperature	Температура ОЖ на выходе радиатора
-Rail pressure actual (filtered, absolute)	Давление в рампе факт. (фильтр., абс.)
-Rail pressure control target	Целевое давление в рампе
-Relative air charge	Относительное наполнение воздухом
-Rough running, cylinder 1	Неравномерность работы, цил. 1
-Rough running, cylinder 2	Неравномерность работы, цил. 2
-Rough running, cylinder 3	Неравномерность работы, цил. 3
-Rough running, cylinder 4	Неравномерность работы, цил. 4
-Rough running, cylinder 5	Неравномерность работы, цил. 5
-Rough running, cylinder 6	Неравномерность работы, цил. 6
-SGBD index (control unit type)	Индекс SGBD (тип блока)
-Serial number	Серийный номер
-Short term fuel trim, bank 1	Краткосрочная коррекция топлива, банк 1
-Short term fuel trim, bank 2	Краткосрочная коррекция топлива, банк 2
-Soot mass in particulate filter, bank 1	Масса сажи в сажевом фильтре, банк 1
-Soot mass in the particulate filter	Масса сажи в сажевом фильтре
-Spare part number	Номер запчасти
-Spark plug distance	Пробег свечей зажигания
-Spark plug wear model, current values	Модель износа свечей, текущие значения
-Spark plug wear, current set (accumulated, normalised)	Износ текущего комплекта свечей (накопл., норм.)
-Spark plugs: estimated remaining distance	Свечи: расчётный остаток пробега
-State of health	Состояние (SOH)
-Supplier software version	Версия ПО поставщика
-System name	Название системы
-System supplier	Поставщик системы
-Throttle actuator (commanded)	Привод дросселя (заданный)
-Throttle angle above lower stop	Угол дросселя от нижнего упора
-Throttle position	Положение дросселя
-Throttle position (relative)	Положение дросселя (относительное)
-Throttle position B	Положение дросселя B
-Time since faults cleared	Время после сброса ошибок
-Time since last refuelling	Время с последней заправки
-Time with check engine lamp on	Время с горящей лампой Check Engine
-Torque demanded by the driver	Момент, запрошенный водителем
-Vehicle identification number (VIN)	VIN-номер автомобиля
-Warm-ups since faults cleared	Прогревы после сброса ошибок
-CLOSE	Закрыто
-ON	Вкл.
-RECORDS	Записи
-ELECTRONICS	ЭЛЕКТРОНИКА
-ALL UNITS	Все блоки
-Back	Назад
-Done	Готово
-Engine off	Двигатель выкл.
-None (an empty gauge)	Нет (пустой прибор)
-Boost (sport display)	Наддув (спортдисплей)
-All	Все
-days	дн.
-dial	шкала
-number	число
-gauge	прибор
-read	прочитано
-battery held at	заряд удерживается на
-speed	скорость
-off	выкл.
-# Live Adjustments 0.7.2: xDrive
-Engine off, not READY	Двигатель и готовность выкл.
-Needs: engine off, not READY	Нужно: выключить двигатель и готовность к движению
-Needs: stationary	Нужно: автомобиль на месте
-Needs: selector in p	Нужно: селектор в P
-Needs: parking brake on	Нужно: стояночный тормоз включён
-DSC refused the extended diagnostic session	DSC отказал в расширенной диагностической сессии
-Boost gauge max	Максимум шкалы наддува
+# Updated app and home-screen widget labels (2026-10-31).
+The car standing still (light show)	Pojazd stoi (pokaz świateł)
+EDrive	Asystent eDrive
+Battery power now	Aktualna moc baterii
+Battery unit	jednostka sterująca akumulatorem
+Battery unit (UDS)	Jednostka sterująca akumulatorem (UDS)
+Battery (SME 0x07)	Bateria (MŚP 0x07)
+Battery unit (SME)	Jednostka sterująca akumulatorem (MŚP)
+Climate, heater, A/C (IHKA 0x78)	Klimatyzacja, ogrzewanie i chłodzenie (IHKA 0x78)
+Diagnostics pages (UDS replies, scan, raw signals)	Strona diagnostyczna (odpowiedź UDS, skanowanie, surowy sygnał)
+Home-screen widget: redraw per second	Widget strony głównej: odświeża się na sekundę
+Power gauge up to (until the car reports its limits)	Górna granica zakresu miernika mocy (gdy pojazd nie zgłasza limitu)
+Read cells, temperatures, limits every	Interwały odczytu limitów ogniwa, temperatury i mocy
+Read power every (0.1 = as fast as the car answers)	Interwał odczytu mocy (0,1 oznacza odczyt w zależności od prędkości reakcji pojazdu)
+Reset drive totals	Zresetuj statystyki dla tej podróży
+Scan page: control unit	Strona skanowania: Jednostka sterująca
+CELLS	ogniwo akumulatora
+Cells	ogniwo akumulatora
+Drive	trasa
+THIS DRIVE	Ta podróż
+This drive	Ta podróż
+CHARGE	ładowanie
+DRIVING	podróżować
+DRAWING	zużycie energii elektrycznej
+REGEN	odzyskiwanie energii
+IDLE	gotowość
+ENGINE ON	silnik pracuje
+ENGINE RUNNING	silnik pracuje
+READING	Czytanie
+NO DIAGNOSTIC LINK	Diagnoza nie jest podłączona
+NO REPLY	Brak odpowiedzi
+NO REPLY - SEE DIAGNOSTICS	Brak odpowiedzi. Sprawdź diagnostykę
+BATTERY MAX	Górny limit mocy akumulatora
+REGEN MAX	Górny limit mocy odzyskiwania
+NET	wartość netto
+USED	Zużyty
+CAR SHOWS	wyświetlacz pojazdu
+CHANGED SINCE RESET	Zmiany po resecie
+CLIMATE	Klimatyzacja
+CLIMATE OFF	klimatyzacja wyłączona
+ON-BOARD	Pobór mocy pojazdu
+HYBRID	hybrydowy
+HIGHEST	najwyższy
+LOWEST	najniższy
+SPREAD	Różnica
+TEMPERATURE	temperatura
+SCANNING	Skanowanie
+DONE	Kompletny
+ALL THAT ANSWER (identifier: bytes)	Wszystkie elementy odpowiedzi (identyfikator: liczba bajtów)
+LIVE COMPARISON: starts when the scan is done	Porównanie w czasie rzeczywistym: rozpoczyna się po zakończeniu skanowania
+LOOK LIKE CELL VOLTAGES (V)	Podejrzewane napięcie ogniwa (V)
+LOOK LIKE PACK VOLTAGE (V)	Podejrzewane napięcie akumulatora (V)
+ENGINE ON: charges = the engine fills the battery, uses = the battery still helps	Silnik pracuje: Ładowanie oznacza, że silnik ładuje akumulator, moc oznacza, że akumulator nadal dostarcza energię
+Climate OFF, press Reset drive totals, then set HI (heater) or LO with A/C: the values that follow it show up here.	Po wyłączeniu klimatyzatora kliknij „Resetuj statystyki podróży”, a następnie ustaw ogrzewanie HI lub chłodzenie LO; w tym miejscu zostaną wyświetlone odpowiednie zmienione wartości.
+the engine charges the battery	Silnik ładuje akumulator
+the battery still helps	Bateria nadal dostarcza energię
+from the battery	z akumulatora
+battery unit (SME)	Jednostka sterująca akumulatorem (MŚP)
+climate unit (IHKA)	Jednostka sterująca klimatyzacją (IHKA)
+cell core (battery unit)	Temperatura rdzenia ogniwa (jednostka sterująca akumulatorem)
+the car's battery temperature	Zgłoszona przez pojazd temperatura akumulatora
+no reading - see Diagnostics	Brak odczytów. Sprawdź diagnostykę
+no diagnostic link yet	Diagnostyka nie jest jeszcze podłączona
+well balanced	dobrze zrównoważone
+out of balance	Niezrównoważony
+high (normal under load)	Wysoki (obciążenie jest normalne)
+just now	Właśnie teraz
+current pace	Bieżące zużycie energii
+range at 20 °C	Żywotność baterii w temperaturze 20°C
+range when full, 20 °C	20°C Pełna żywotność baterii
+last measured	ostatni pomiar
+measured before	wcześniej zmierzone
+per km	na kilometr
+learning what the battery does meanwhile	Stan baterii podczas nauki
+(unit not answering)	(Jednostka sterująca nie reaguje)
+on (est.)	Wł. (oszacowanie)
+electric	czysta elektryczność
+charged	Zdeponowane
+uses	zużycie energii elektrycznej
+peak	szczyt
+ambient	temperatura otoczenia
+power distribution	Dystrybucja mocy
+s (cell core), else the car	sekund (temperatura rdzenia ogniwa), w przeciwnym razie użyj odczytu pojazdu
+Engine Config	Konfiguracja silnika
+Transmission Config	Konfiguracja skrzyni biegów
+Open	otwarte
+Close	Zamknij
+OEM	Oryginalna kontrola fabryczna
+Exhaust Flap	zawór wydechowy
+Disarmed — simulated (safe)	Niewłączone: tryb personifikacji (bezpieczny)
+Armed — actuates the real valve	Włączone: steruje rzeczywistym zaworem
+Tuning software	Oprogramowanie do strojenia
+Off — nothing is sent to the car (safe)	Wył.: Do pojazdu nie są wysyłane żadne polecenia (bezpieczeństwo)
+BM3 — engine map, burbles, ASD	BM3: program silnika, dźwięk strzelania, dźwięk aktywny
+MHD — engine map, Max Cooling	MHD: program silnika, maksymalne chłodzenie
+View / refresh	Wyświetl/Odśwież
+EGS variant	Wersja sterownika EGS
+Verified only (0F25D0)	Używaj tylko zweryfikowanych wersji (0F25D0)
+Try any (unverified)	Wypróbuj wszystkie wersje (niezweryfikowane)
+Refresh while visible	Odśwież po wyświetleniu strony
+Live refresh interval	Interwał odświeżania w czasie rzeczywistym
+Shift map family	Zestaw map adaptacyjnych zmiany biegów
+Cold KF1	Zimny ​​KF1
+Cold KF2	Zimny ​​KF2
+Shift table	stół zmianowy
+Upshifts	Zmiana biegu na wyższy
+Downshifts	Redukcja
+Skip downshifts	Przejdź na niższy bieg
+GPU 60 fps	Karta graficzna 60 kl./s
+Boost target vs actual	Docelowe a rzeczywiste ciśnienie doładowania
+Air charge req. vs actual	Żądana a rzeczywista opłata za pobór
+Power gauge up to	Górna granica zakresu miernika mocy
+Live battery usage	Zużycie baterii w czasie rzeczywistym
+Learns while driving	Nauka w drodze
+Low battery: electric up to	Niski poziom naładowania baterii: Czysta energia elektryczna może osiągnąć do
+RANGE AT THIS RATE	Oszacuj żywotność baterii na podstawie bieżącego zużycia energii
+IN BATTERY	Pozostała energia akumulatora
+IN IT NOW	aktualna energia
+HOLDS	pojemność baterii
+TOTAL	łącznie
+Reset	zresetować
+Scan:	Skanuj:
+% per	%／
+- see Diagnostics page	Proszę obejrzeć stronę diagnostyczną
+Battery	bateria
+Diagnostic	Diagnoza
+battery held at 5-	Poziom naładowania baterii pozostaje na poziomie 5-
+battery helps -	Napęd akumulatorowy:
+charge read	Odczyt baterii
+charging +	Ładuj +
+climate unit	jednostka sterująca klimatyzacją
+engine started while driving at	Ilość energii elektrycznej po uruchomieniu silnika podczas jazdy
+hybrid battery unit answers	Zadziałała jednostka sterująca akumulatora hybrydowego
+identifiers answer	identyfikatory odpowiedziały
+identifiers known for this car	znany identyfikator pojazdu
+Reset = new baseline	Resetuj = ustal nowy poziom bazowy
+learned from	źródło nauki
+live, at	czytanie w czasie rzeczywistym, czas
+ms avg /	Średnia milisekundowa/
+ms each	milisekunda/czas
+ms each, queued	milisekundy/czas, w kolejce
+ms max, poll	szczyt milisekundowy, odpytywanie
+pack --	Zestaw akumulatorów --
+power reads:	Odczyt mocy:
+scan done:	Skanowanie zakończone:
+scan: no replies, stopped	Skanowanie nie odpowiada i zostało zatrzymane
+SEATS	siedzenie
+baseline	punkt odniesienia
+missed	Nie odpowiadam
+power missed	Zasilanie nie odpowiada
+power read	Odczyt mocy
+power sign	Moc w kierunku dodatnim i ujemnym
+Air charge: requested vs actual	Ładunek powietrza dolotowego: wartość żądana vs. wartość rzeczywista
+Boost: target vs actual	Ciśnienie doładowania: wartość docelowa a wartość rzeczywista
+REQUESTED	Poproś o wartość
+TARGET	wartość docelowa
+FES boost	Ciśnienie doładowania FES
+FES g [lat, long]	Przyspieszenie FES [poziome, pionowe]
+gear programme	program zmiany biegów
+gear selection	Wybór biegów
+gearbox oil	olej przekładniowy
+lateral acceleration	Przyspieszenie boczne
+longitudinal acceleration	Przyspieszenie wzdłużne
+on target	osiągnąć cel
+over target	powyżej celu
+under target	poniżej celu
+target only: the actual value does not answer	Tylko wartość docelowa: Wartość rzeczywista nie odpowiada
+target tyre pressure	docelowe ciśnienie w oponach
+tyre pressure	ciśnienie w oponach
+tyre temperature	Temperatura opon
+temperature	temperatura
+- not a real value	Nieprawdziwe czytanie
+- waiting for it to change	Poczekaj, aż wartość się zmieni
+Accepted	Zaakceptowano
+Active Sound	Aktywny głos
+Active Sound Design — the last setting the DME accepted	Aktywny szum: ostatnie zaakceptowane ustawienie DME
+Active map — read from the DME	Aktualny program: Czytanie z DME
+Aggression	Siła odpuszczania
+Aggression 0.0 – 12.0	Wytrzymałość na odpuszczanie 0,0–12,0
+Apply	Zastosowanie
+BM3 ROM not identified	Nie rozpoznano pamięci ROM BM3
+BM3 flap control is not armed	Sterowanie zaworem BM3 nie jest włączone
+BM3 — exhaust flap	BM3: zawór wydechowy
+Bosch MG1 — electric flap	Bosch MG1: Zawór elektryczny
+Burbles	Odwrotny skutek
+CLOSED	Zamknięte
+DME (unvalidated)	DME (niezweryfikowany)
+DME accepted	DME zaakceptowane
+DME detected but not supported	Wykryto DME, ale jeszcze nie jest obsługiwane
+DME took it	DME zaakceptowane
+DME took it (read back)	DME zaakceptowane (przeczytaj ponownie)
+ERROR	Błąd
+Engine Map	program silnika
+Engine off — needs over	Silnik nie pracuje, prędkość musi być wyższa niż
+Engine running —	Praca silnika:
+Engine speed unknown	Prędkość silnika nieznana
+MAP	programu
+MAP –	Program –
+MG1 flap control is confirmed but not armed (needs bench validation + authorisation)	Sterowanie zaworem MG1 zostało potwierdzone, ale nie włączone (wymagana weryfikacja na stanowisku badawczym i autoryzacja)
+MHD flap control is not armed	Sterowanie zaworem MHD nie jest włączone
+MHD — exhaust flap	MHD: zawór wydechowy
+Map	wykres adaptacyjny
+Max Cooling	maksymalne chłodzenie
+NONE	Żadne
+No answer from the DME	DME nie odpowiada
+Not available for this tune	Bieżąca regulacja nie jest obsługiwana
+Not available on this car	Ten samochód nie obsługuje
+Now on the DME:	Aktualne ustawienia DME:
+OFF	Zamknij
+OPEN	Otwarty
+Pick a map	Wybierz program silnika
+SIM	Symulacja
+Selected map — accepted by the DME	Wybrana procedura: Zaakceptowano DME
+Sending	Wysyłanie
+Simulated	Tryb symulacji
+Start the engine first — Max Cooling needs over	Najpierw uruchom silnik: maksymalna wymagana prędkość chłodzenia jest wyższa niż
+The engine light may flash while the map changes — that is normal	Lampka sygnalizująca usterkę może migać podczas przełączania programów silnika, co jest zjawiskiem normalnym.
+UNKNOWN	nieznany
+Unavailable	Niedostępne
+Waiting for the diagnostic link	Oczekiwanie na połączenie diagnostyczne
+burbles off	Dźwięk strzału wstecznego wyłączony
+custom value	wartość niestandardowa
+exhaust control not available on this car	Ten pojazd nie obsługuje sterowania zaworem wydechowym
+no BM3 flash	Nie wykryto programu BM3
+no DME detected	Nie wykryto DME
+no MHD flash	Nie wykryto programu MHD
+no MHD or BM3 flash	Nie wykryto programu MHD ani BM3
+no read	Żadnego czytania
+no read-back on BM3	BM3 nie obsługuje odczytu zwrotnego
+no read-back on MHD	MHD nie obsługuje odczytu zwrotnego
+no state read for this DME	Nie można odczytać statusu tego DME
+not sent:	Nie wysłano:
+real control blocked:	Rzeczywista kontrola zablokowana:
+real flap control is not validated/authorised on this build	Rzeczywiste sterowanie zaworami dla tej wersji nie zostało zweryfikowane ani autoryzowane
+selected — press Apply to send	Wybrano, kliknij „Zastosuj”, aby wysłać
+simulated (safe) mode	Tryb symulacji (bezpieczny)
+unexpected reply	Nienormalna reakcja
+accepted by the DME	DME zaakceptowane
+confirmed by the DME	DME potwierdzone
+- control blocked (not armed)	Sterowanie zablokowane (nie włączone)
+8HP hybrid	Przekładnia hybrydowa 8KM
+A / B: brakes. C / D / E: clutches.	A/B to hamulce; C/D/E to sprzęgła.
+Actual gear	Rzeczywisty sprzęt
+Adapt. count	Czasy adaptacji
+Adaptation count	Czasy adaptacji
+Additional measured data	Inne dane pomiarowe
+Age	czas danych
+All available diagnostic records	Wszystkie dostępne zapisy diagnostyczne
+Cell indices do not reveal RPM/torque limits.	Indeks komórki nie reprezentuje ograniczenia prędkości ani momentu obrotowego.
+Clutch fill adaptation / A - E	Adaptacyjne napełnianie olejem sprzęgła/A–E
+Clutches	sprzęgło
+Cold / warm	zimno/ciepło
+Cold KF	Zimny ​​KF
+Cold correction (raw units)	Modyfikator zimna (jednostki oryginalne)
+Cold evaluations	Liczba ocen stanu zimnego
+Cold maps contain single upshifts only	Zimna mapa zawiera tylko przesunięcia w górę
+Cold shift counter	Liczba zmian na zimno
+Controller on this car:	Jednostka sterująca pojazdu:
+Converter / learning / service data	Dane przemiennika momentu obrotowego/uczenia się/konserwacji
+Converter clutch	Sprzęgło blokujące przemiennika momentu obrotowego
+Counts belong to adaptation learning. Map statistics are learned pressure offsets; they are not shift durations.	Liczenie należy do uczenia się adaptacyjnego; wartość statystyczna na rysunku to przesunięcie ciśnienia po nauce, a nie czas trwania zmiany.
+Data source: BMW/ZF GSZFBCE rev. 15.000.	Źródło danych: BMW/ZF GSZFBCE wersja 15.000.
+EGS chip 1	Układ EGS 1
+EGS chip 2	Układ EGS 2
+EGS electronics	Urządzenie elektroniczne EGS
+EGS fault memory	Pamięć usterek EGS
+EGS identification	Identyfikacja EGS
+EGS oil-service RPM window	Zakres prędkości wymiany oleju EGS
+EGS oil-service temperature window	Zakres temperatur wymiany oleju EGS
+EGS operating time (without standby)	Czas pracy EGS (z wyłączeniem trybu czuwania)
+EXPERIMENTAL	Funkcje eksperymentalne
+Engagement evaluations	Liczba ocen zaangażowania
+Engagement offset D1 / D2 / R	Przesunięcie złącza D1／D2／R
+Expected applied elements / reference	Oczekiwane wspólne komponenty/referencje
+Fast fill ms	Szybkie napełnianie olejem ms
+Fill pressure and time: learned corrections.	Ciśnienie i czas napełniania olejem: wielkość korekty po nauce.
+Gear	Bieg
+IDENTIFYING	Rozpoznawanie
+KF1 / KF2 keep separate adaptation maps.	KF1/KF2 zapisują odpowiednio mapy adaptacyjne.
+LINK STALE	Dane połączenia wygasły
+LIVE	czasie rzeczywistym
+LIVE — UNVERIFIED	Na żywo (niezweryfikowany)
+LOCKED HIGH	wysoki zamek
+LOCKED LOW	Niski zamek
+Learned offsets	Przesunięcie uczenia się
+Learned pressure offset / mbar	Dowiedz się offset ciśnienia/mbar
+Live	Na żywo
+Max mbar	Maks. mbar
+Maximum	wartość maksymalna
+Mean	średnia
+Mean mbar	średni mbar
+Measured at the transmission	Pomiary końcówek skrzyni biegów
+Mechatronics / converter	Mechatroniczna jednostka sterująca/przemiennik momentu obrotowego
+Min mbar	Minimalny mbar
+Minimum	wartość minimalna
+NO LINK	Nie podłączony
+Next item: change plotted temperature.	Następny element: Przełącz profil temperatury.
+Next item: next details view	Następny element: Przełącz stronę szczegółów
+Next item: next records / View: return to summary	Następny element: Kontynuacja/Wyświetl: Wróć do przeglądu
+Next item: oil / electronics. Historical time counters read from EGS; these are not recommended temperature limits.	Następna pozycja: Temperatura oleju/elektronika. Historyczne liczniki czasu pochodzą z EGS i nie reprezentują zalecanych limitów temperatur.
+Next item: shift   /   View: map family	Następny element: Shift/View: Przełącz grupy obrazów
+No matching positive response	Nie otrzymano pasującej pozytywnej odpowiedzi
+No pending or confirmed EGS faults returned	Nie zwrócono żadnych oczekujących ani potwierdzonych usterek EGS
+No response	Brak odpowiedzi
+Not an allowed read identifier	Odczyt tego identyfikatora nie jest dozwolony
+Not on this EGS (	Niniejszy EGS nie zapewnia (
+Not read yet	jeszcze nie przeczytane
+OPENING	Otwarcie
+OTHER EGS	Inne EGS
+Output shaft	wał wyjściowy
+Pack	grupa sprzęgła
+Pending and confirmed faults / read only	Oczekujące i potwierdzone błędy/tylko do odczytu
+Per-shift map summary /	Przegląd każdej mapy adaptacji zmiany biegów/
+Positive / negative offsets are both possible.	Przesunięcie może być dodatnie lub ujemne.
+Pressure and fast-fill time are corrections to base calibration. Next item: select pack.	Ciśnienie i szybki czas napełniania to korekty podstawowej kalibracji. Następna pozycja: Wybierz pakiet sprzęgła.
+Pressure eval.	ocena stresu
+Pressure mbar	Ciśnienie mbar
+REGULATED HIGH	Wysoka regulacja
+REGULATED LOW	Niska regulacja
+Raw-only records are saved without a guessed decoder. Snapshot keeps raw payloads and decoded values.	Rekordy zawierające wyłącznie surowe dane zapisywane są bezpośrednio, bez zgadywania metody dekodowania. Migawki zachowują oryginalne dane i zdekodowane wartości.
+ReadDTCByStatusMask 0x0C / no erase command.	ReadDTCByStatusMask 0x0C/Nie wysyłaj polecenia kasowania.
+Record	rekord
+Reference	Odniesienie
+Reference matrix: ZF external transmission training, 8HP power flow. Applied-element diagram, not a pressure measurement.	Macierz referencyjna pochodzi z materiałów szkoleniowych dotyczących przenoszenia mocy w modelu ZF 8HP i przedstawia zależności sprzęgania podzespołów, a nie pomiary ciśnienia.
+Refresh requested	Zażądano odświeżenia
+Release evaluations	Liczba odrębnych ocen
+Release offset D1 / D2 / R	Przesunięcie separacji D1／D2／R
+Reported oil-service window	Zgłaszany zakres temperatur wymiany oleju
+Rows and columns are storage-cell indices. Physical RPM/torque breakpoints are not supplied by this record.	Wiersze i kolumny reprezentują indeksy komórek pamięci; ten zapis nie podaje rzeczywistych wartości granicznych prędkości/momentu obrotowego.
+Rows: turbine-speed support-point index. Columns: torque support-point index; physical breakpoints not supplied.	Wiersz: wskaźnik punktu wsparcia prędkości turbiny; Kolumna: Indeks punktu podparcia momentu obrotowego. Nie podano żadnych rzeczywistych punktów przerwania.
+Settings: EGS variant, Try any (unverified) reads it anyway; values that don't fit show as errors	Aby kontynuować czytanie, w ustawieniach wybierz „Wersja jednostki sterującej EGS → Wypróbuj wszystkie wersje (niezweryfikowane)”. Niedopasowane dane wyświetlą błąd
+Shift	zmieniać biegi
+Shift adaptation /	Zmiana biegów/adaptacyjna
+Shifts	zmieniać biegi
+Snapshot saved in the app data folder	Zrzut ekranu zapisany w folderze danych aplikacji
+Start evaluations	Liczba ocen początkowych
+Stationary adaptation counter	statyczne liczenie adaptacyjne
+TCC base-point adaptation	Adaptacja punktu odniesienia sprzęgła blokującego
+TCC base-point evaluation counter	Liczba ocen punktu referencyjnego sprzęgła blokującego
+TCC fast-fill correction	Korekcja szybkiego napełniania olejem sprzęgła blokującego
+TCC fast-fill evaluation counter	Liczba ocen szybkiego napełniania sprzęgła blokującego
+TO LOCKED HIGH	Przełącz na blokadę w górnym położeniu
+TO LOCKED LOW	Przełącz na blokadę pozycji dolnej
+TO REGULATED HIGH	Przełącz na wysoką regulację
+TO REGULATED LOW	Przełącz na regulację dolną
+Temperature bands	zakres temperatur
+Temperature tables show accumulated time.	Termometr pokazuje skumulowany czas.
+Thermal	Rozkład temperatur
+This EGS variant is not supported by the verified decoder	Zweryfikowany dekoder nie obsługuje tej wersji EGS
+This map family has no selected shift group	W tej grupie obrazów nie wybrano kategorii zmiany
+This map family has no such shift	W tej grupie obrazów nie ma takiego elementu zmiany
+Three elements transmit each forward ratio.	Każdy bieg do przodu napędzany jest trzema elementami.
+Time eval.	ocena czasu
+Total recorded	Zgromadzone zapisy
+Transmission oil	Olej przekładniowy
+Turbine / input	turbina/wał wejściowy
+Understanding the data	Opis danych
+Unexpected length:	Wyjątek dotyczący długości danych:
+Unsupported EGS variant:	Nieobsługiwane wersje EGS:
+Updated	Czas aktualizacji
+Upper temperature bands	Wysoki zakres temperatur
+View / refresh: open selected map	Wyświetl/Odśwież: Otwórz wybrany wykres adaptacyjny
+View / refresh: save snapshot.	Wyświetl/Odśwież: Zapisz migawkę.
+Waiting for an EGS fault-memory response	Oczekiwanie na odpowiedź pamięci usterek EGS
+Waiting for fresh temperature samples	Czekam na nowe próbki temperatur
+Waiting for the selected map	Poczekaj na wybrany wykres adaptacyjny
+ZF 8HP / shift-element reference	Odniesienie do elementu ZF 8HP/przerzutki
+bytes / raw	Bajty/surowe dane
+last good	Ostatni ważny odczyt
+min recorded	rekord minutowy
+not identified yet	Jeszcze nie rozpoznany
+read error	odczytaj błąd
+status 0x	Stan 0x
+synthetic demo	Demonstracja symulacyjna
+waiting for EGS	Czekam na odpowiedź EGS
+saved	zapisane
+current session	tę sesję
+cold adaptation	adaptacja do zimna
+map summary	Przegląd wykresu adaptacyjnego
+lifetime temperature distribution	Skumulowany rozkład temperatury
+Map 1	Program 1
+Map 2	Program 2
+Map 3	Program 3
+Map 4	Program 4
+Disarmed · simulated (safe)	Niewłączone: tryb personifikacji (bezpieczny)
+Armed · actuates the real valve	Włączone: steruje rzeczywistym zaworem
+Off · nothing is sent to the car (safe)	Wył.: Do pojazdu nie są wysyłane żadne polecenia (bezpieczeństwo)
+BM3 · engine map, burbles, ASD	BM3: program silnika, dźwięk strzelania, dźwięk aktywny
+MHD · engine map, Max Cooling	MHD: program silnika, maksymalne chłodzenie
+Active Sound Design · the last setting the DME accepted	Aktywny szum: ostatnie zaakceptowane ustawienie DME
+Active map · read from the DME	Aktualny program: Czytanie z DME
+BM3 · exhaust flap	BM3: zawór wydechowy
+Bosch MG1 · electric flap	Bosch MG1: Zawór elektryczny
+Engine off · needs over	Silnik nie pracuje, prędkość musi być wyższa niż
+MHD · exhaust flap	MHD: zawór wydechowy
+Selected map · accepted by the DME	Wybrana procedura: Zaakceptowano DME
+Start the engine first · Max Cooling needs over	Najpierw uruchom silnik: maksymalna wymagana prędkość chłodzenia jest wyższa niż
+The engine light may flash while the map changes · that is normal	Lampka sygnalizująca usterkę może migać podczas przełączania programów silnika, co jest zjawiskiem normalnym.
+selected · press Apply to send	Wybrano, kliknij „Zastosuj”, aby wysłać
+LIVE · UNVERIFIED	Na żywo (niezweryfikowany)
+60-0 / 100-0 mph	60–0/100–0 mil na godzinę
+Parked only (pauses while driving)	Działa tylko po zaparkowaniu (pauzuje podczas jazdy)
+Reset service	Zresetuj elementy konserwacyjne
+Service reset (brake fluid, vehicle check)	Reset serwisowy (płyn hamulcowy, przegląd pojazdu)
+24 cells	24 komórki
+64 cells	64 komórki
+down	Redukcja
+skip	Przejdź na niższy bieg
+ago	wcześniej
+Max Cooling ON	Maksymalne chłodzenie włączone
+Max Cooling OFF	Maksymalne ochłodzenie
+up	Zmiana biegu na wyższy
+down	Redukcja
+skip	Przejdź na niższy bieg
+m ago	minut temu
+Boost gauge max	Maksymalna wartość manometru
 # eDrive: the 48 V mild hybrid page and the 12 V details
-Plug-in hybrid	Подключаемый гибрид
-48 V mild hybrid	Мягкий гибрид 48 В
-None (12 V only)	Нет (только 12 В)
-48 V system	Система 48 В
-48 V battery	Батарея 48 В
-DC/DC converter	Преобразователь DC/DC
-12 V details	Подробно о 12 В
-12 V SIDE	СТОРОНА 12 В
-48 V SIDE	СТОРОНА 48 В
-SUPPLYING	ОТДАЁТ ТОК
-VOLTAGE	НАПРЯЖЕНИЕ
-HEALTH	СОСТОЯНИЕ
-CURRENT	ТОК
-ALTERNATOR	ГЕНЕРАТОР
-CURRENT · CHARGE	ТОК · ЗАРЯД
-No hybrid system answered.	Гибридная система не ответила.
-Hybrid car? Settings > Hybrid system	Гибрид? Настройки > Гибридная система
-no current reading	нет показаний тока
-Standby	Ожидание
-Error	Ошибка
-Precharge	Предзаряд
-Charging 12 V	Зарядка 12 В
-Charging 48 V	Зарядка 48 В
-Emergency mode	Аварийный режим
-Crash	Авария
-since reset	после сброса
-Torque gauge max	Максимум шкалы момента
-Advanced settings	Дополнительные настройки
-Tiles	Плитки
-Over its life	За весь срок службы
-Capacity and resistance	Ёмкость и сопротивление
-ENERGY THROUGHPUT	ПРОПУЩЕННАЯ ЭНЕРГИЯ
-CHARGED IN TOTAL	ВСЕГО ЗАРЯЖЕНО
-DISCHARGED IN TOTAL	ВСЕГО РАЗРЯЖЕНО
-PACK VOLTAGE	НАПРЯЖЕНИЕ БЛОКА
-NOMINAL CAPACITY	НОМИНАЛЬНАЯ ЁМКОСТЬ
-MEASURED CAPACITY	ИЗМЕРЕННАЯ ЁМКОСТЬ
-CURRENT CAPACITY	ТЕКУЩАЯ ЁМКОСТЬ
-RESISTANCE NOW	СОПРОТИВЛЕНИЕ СЕЙЧАС
-RESISTANCE WHEN NEW	СОПРОТИВЛЕНИЕ НОВОЙ
-CHARGE · HEALTH ESTIMATE QUALITY	ТОЧНОСТЬ ОЦЕНКИ ЗАРЯДА · СОСТОЯНИЯ
-Spark plugs and engine	Свечи и двигатель
-LIFE BY ENGINE HOURS	РЕСУРС ПО МОТОЧАСАМ
-LIFE BY FUEL USED	РЕСУРС ПО ТОПЛИВУ
-ENGINE HOURS ON IT	МОТОЧАСОВ НА НЁМ
-DISTANCE ON IT	ПРОБЕГ НА НЁМ
-SPARK PLUGS: LEFT	СВЕЧИ: ОСТАЛОСЬ
-SPARK PLUGS: DRIVEN	СВЕЧИ: ПРОЙДЕНО
-ENGINE HOURS	МОТОЧАСЫ
-SOOT	САЖА
-LOAD (ADAPTED)	ЗАГРУЗКА (АДАПТ.)
-ASH (ADAPTED)	ЗОЛА (АДАПТ.)
-Reading the engine unit...	Чтение блока двигателя...
+Plug-in hybrid	hybryda typu plug-in
+48 V mild hybrid	Mieszanka światła 48 V
+None (12 V only)	Brak (tylko akumulator 12 V)
+48 V system	System 48V
+48 V battery	Bateria 48 V
+DC/DC converter	Przetwornica DC/DC
+12 V details	Szczegóły 12 V
+12 V SIDE	Strona 12 V
+48 V SIDE	Strona 48 V
+SUPPLYING	Zasilanie w toku
+VOLTAGE	Napięcie
+HEALTH	zdrowie
+CURRENT	prąd
+ALTERNATOR	generator
+CURRENT · CHARGE	Prąd · Ładowanie
+No hybrid system answered.	Brak reakcji układu hybrydowego.
+Hybrid car? Settings > Hybrid system	Modele hybrydowe: Ustawienia > System hybrydowy
+no current reading	Brak aktualnego odczytu
+Standby	gotowość
+Error	Błąd
+Precharge	wstępne ładowanie
+Charging 12 V	Ładowanie 12 V
+Charging 48 V	Ładowanie 48 V
+Emergency mode	tryb awaryjny
+Crash	kolizja
+since reset	Po zresetowaniu
+Torque gauge max	Maksymalna wartość tabeli momentu obrotowego
+Advanced settings	Ustawienia zaawansowane
+Tiles	karta
+Over its life	w okresie użytkowania
+Capacity and resistance	Pojemność i rezystancja wewnętrzna
+ENERGY THROUGHPUT	przepustowość energii
+CHARGED IN TOTAL	Depozyt skumulowany
+DISCHARGED IN TOTAL	Wydanie zbiorcze
+PACK VOLTAGE	Napięcie akumulatora
+NOMINAL CAPACITY	Pojemność znamionowa
+MEASURED CAPACITY	Zmierzona pojemność
+CURRENT CAPACITY	pojemność bieżąca
+RESISTANCE NOW	Aktualny opór wewnętrzny
+RESISTANCE WHEN NEW	Rezystancja wewnętrzna nowego akumulatora
+CHARGE · HEALTH ESTIMATE QUALITY	Moc · Jakość oceny stanu zdrowia
+Spark plugs and engine	świece zapłonowe i silnik
+Particulate filter	filtr cząstek
+LIFE BY ENGINE HOURS	Szacowana trwałość według godzin pracy
+LIFE BY FUEL USED	Szacowana trwałość na podstawie zużycia paliwa
+ENGINE HOURS ON IT	Czas pracy po wymianie oleju
+DISTANCE ON IT	Przebieg po wymianie oleju
+SPARK PLUGS: LEFT	Pozostały przebieg świecy zapłonowej
+SPARK PLUGS: DRIVEN	Przebieg świecy zapłonowej
+ENGINE HOURS	Czas pracy silnika
+SOOT	Sadza
+LOAD (ADAPTED)	Obciążenie węglowe (adaptacyjne)
+ASH (ADAPTED)	Zawartość popiołu (adaptacyjna)
+Reading the engine unit...	Odczyt sterownika silnika...
+# Service: the CBS read states and the Engine page.
+From the engine unit (B58 / B48 / B38), read	Ze sterownika silnika (B58/B48/B38), czytaj w
+From the engine unit	ze sterownika silnika
+the engine unit has none of these values	Jednostka sterująca silnika nie ma tych danych
+Engine unit:	Jednostka sterująca silnika:
+Reading CBS (read-only)...	Czytanie CBS (tylko do odczytu)...
+CBS read stopped (demo enabled)	Odczyt CBS zatrzymany (włączony tryb demonstracyjny)
+CBS read complete	Odczyt CBS zakończony
+CBS read failed:	Odczyt CBS nie powiódł się:
+CBS read in progress - wait before resetting	Odczytywanie CBS. Poczekaj na zakończenie przed zresetowaniem.
+Reset is limited to native brake fluid and vehicle check items	Resetuj tylko płyn hamulcowy właściwy dla pojazdu i elementy kontroli pojazdu
+No reset in demo mode	Nie można zresetować w trybie demonstracyjnym
+Asking the instrument cluster what can be reset...	Pytanie, które elementy licznika można zresetować...
+The instrument cluster allows no reset right now	Miernik obecnie nie pozwala na reset
+Reset not available:	Nie można zresetować:
+Details not available	Szczegóły niedostępne
+TASU not available	TASU jest niedostępne
+Service counter*	Ilość konserwacji*
+Availability*	Dostępność*
+Distance interval*	Przedział przebiegu*
+Time interval*	przedział czasowy*
+Remaining*	Pozostało*
+Record status*	Stan nagrania*
+UDS due date*	Data ważności UDS*
+CBS identifier	Numer CBŚ
+Not read / unavailable	Nieprzeczytane/niedostępne
+Diagnostics - read-only CBS	Diagnostyka — tylko do odczytu CBS
+UDS candidate fields - validate for this car	Pola kandydatów do UDS, sprawdź w tym samochodzie
+UDS only - not a native service requirement	Tylko UDS, a nie elementy konserwacji pojazdu
+# Settings pages.
+Auto (from the car)	Automatyczny (odczytaj pojazd)
+Diesel	Diesel
+Petrol	benzyna
+G-force circle: swap accel / brake (brake on top)	Koło wartości G: zamiana przyspieszania i hamowania (hamowanie na górze)
+Swap accel / brake (brake on top)	Zamiana przyspieszania i hamowania (hamowanie na górze)
+Currency	Waluta
+Everything it lists	Wszystkie wymienione pozycje
+Fill the widget	Wypełnij widżet
+Gauges 1	Instrument 1
+Gauges 2	Instrument 2
+Gauges 3	Instrument 3
+Gauges 4	Instrument 4
+Gauges 5	Instrument 5
+Gauges 6	Instrument 6
+Home-screen widget shows	Wyświetlanie widżetu na ekranie głównym
+Home-screen widget: picture	Widget ekranu głównego: Ekran
+Medium	w
+Only what answered	Pokaż tylko elementy, na które udzielono odpowiedzi
+Scan units when opened	Skanuj jednostkę sterującą po otwarciu
+Show sources and unverified values	Pokaż źródło i niezweryfikowane wartości
+Small, clear of the edges	Mniejszy, unikaj krawędzi
+Trip computer (counts every drive)	Komputer jazdy (zlicza każdy przejazd)
+Unit pages show	Wyświetlanie strony jednostki sterującej
+What the unit may have	Elementy, które może posiadać jednostka sterująca
+Off · nothing is sent (safe)	Wyłączone · Nie wysyłaj żadnych poleceń (bezpieczne)
+On · xDrive tab, xDrive off until ignition off	Włącz · Wyświetl stronę xDrive, wyłącz xDrive, aż się wyłączy
+xDrive (experimental)	xDrive (eksperymentalny)
+Reset is off - turn on "Service reset" in Settings	Reset konserwacyjny jest wyłączony, proszę włączyć opcję „Reset konserwacyjny” w ustawieniach
+# Live Data: trip computer, Gauges, signal names and prompts.
+Live Data	dane w czasie rzeczywistym
+Gauges	instrument
+Trips	trasa
+Trip computer	komputer podróży
+This trip	Ta podróż
+Last trip	ostatnia podróż
+Last trips	ostatnia trasa
+Started	zacznij
+Time	czas
+Distance	przebieg
+Fuel	paliwo
+Tank	zbiornik paliwa
+Consumption	Zużycie paliwa
+Average speed	średnia prędkość
+Temperatures	temperatura
+Gearbox	skrzynia biegów
+Browse	Przeglądaj
+Stop browsing	Zatrzymaj przeglądanie
+Change	zmienić
+Back	Wróć
+Gauge	instrument
+Read all	przeczytaj wszystko
+Read all done:	Całość czytania ukończona:
+Scan units	Jednostka sterująca skanowaniem
+Scan units first	Najpierw przeskanuj jednostkę sterującą
+All units	Wszystkie jednostki sterujące
+All recorded	Wszystkie rekordy
+Last 7 days	ostatnie 7 dni
+Last 30 days	ostatnie 30 dni
+Fuel price	cena paliwa
+FUEL PRICE	cena paliwa
+a litre	na litr
+set the fuel price	Ustaw cenę paliwa
+The Fuel price button, then the knob.	Kliknij przycisk „Cena paliwa” i obróć pokrętło.
+This trip, and trips that had no price, follow it; the others keep theirs.	Ten plan podróży i trasy bezpłatne są odpowiednio obliczane, a inne plany podróży pozostają w oryginalnych cenach.
+Knob: ±0.10  ·  press: keep  ·  this trip, and trips that had no price, follow it; the others keep theirs	Pokrętło: ±0,10 · Naciśnięcie: Zapisz · Ten plan podróży oraz plan podróży bez ceny są obliczane zgodnie z tym, inne plany podróży zachowują cenę pierwotną
+A trip runs from the engine start until the engine has been off for 10 minutes.  Currency: Settings.	Podróż rozpoczyna się w momencie uruchomienia silnika i kończy 10 minut po wyłączeniu silnika. Walutę można zmienić w ustawieniach.
+The first trip starts with the engine: every drive is counted, also while this screen is closed	Pierwsza podróż rozpoczyna się w momencie uruchomienia silnika; statystyki są zbierane za każdym razem, gdy jedziesz, także po zamknięciu tej strony
+The trip computer is off (Settings)	Komputer pokładowy jest wyłączony (można go włączyć w ustawieniach)
+No finished trip yet	Nie ma jeszcze ukończonych tras
+no trip yet	Nie ma jeszcze planu podróży
+under 1 km	Mniej niż 1 km
+Fuel: from the car's own fuel signal	Paliwo: Sygnał zużycia paliwa z pojazdu
+Fuel: from the engine unit until the car's fuel signal has learned its scaling	Paliwo: Przed zakończeniem uczenia się sygnału zużycia paliwa przez pojazd wykorzystywane są dane ze sterownika silnika
+no fuel figure for	Brak danych dotyczących zużycia paliwa:
+h (not counted)	godziny (nie wliczone)
+h driving,	godziny podróży,
+h standing, fuel from	Godziny postoju, paliwo pochodzi
+Make a screen in the app	Najpierw utwórz stronę w aplikacji
+Make a screen in the app first	Najpierw utwórz stronę w aplikacji
+No Gauges	Brak strony z instrumentami
+Unsupported layout	Nieobsługiwany układ
+Layout:	Układ:
+Remove this screen	Usuń tę stronę
+Press again to remove this screen	Naciśnij ponownie, aby usunąć tę stronę
+Tap or press here to choose its value	Dotknij lub naciśnij tutaj, aby wybrać wartość
+None (an empty gauge)	Brak (pusty licznik)
+2 bars	2 bary
+2 dials	2 tarcze
+3 dials	3 tarcze
+4 numbers	4 wartości
+Bar + 3 numbers	słupek + 3 wartości
+Dial + 2 numbers	Wybierz + 2 wartości
+Dial + 3 numbers	Wybierz + 3 wartości
+Change it with the knob or the buttons.	Można zmienić za pomocą pokrętła lub przycisku.
+knob: choose  ·  press: open	Pokrętło: Wybierz · Naciśnij: Otwórz
+knob: choose a gauge  ·  press: its value and the layout  ·  push up / down: page	Pokrętło: wybór instrumentu · Naciśnięcie: ustawienie wartości i układu · Naciśnięcie w górę i w dół: przewracanie stron
+knob: scroll  ·  push up / down: page	Pokrętło: przewijanie · Naciśnij w górę i w dół: przewracaj strony
+Nothing to show	Nic do pokazania
+Nothing to show (Settings: Unit pages show)	Nic do wyświetlenia (Ustawienia: Wyświetlanie strony jednostki sterującej)
+Nothing has come from the car yet	Dane pojazdu nie zostały jeszcze odebrane
+Only reads: identification and live values, nothing is written or changed in the car.	Tylko do odczytu: identyfikuje informacje i wartości w czasie rzeczywistym, nie zapisuje ani nie zmienia niczego w pojeździe.
+Scan units to see the car's control units (ignition on)	Po zeskanowaniu można obejrzeć sterownik pojazdu (należy włączyć zapłon)
+The engine unit has no values to show	Jednostka sterująca silnika nie ma żadnych wartości do wyświetlenia
+The engine unit isn't answering (ignition on?)	Sterownik silnika nie reaguje (czy zapłon jest włączony?)
+stopped answering (ignition on?)	Przestał reagować (czy zapłon jest włączony?)
+this unit has no such value	Ta jednostka sterująca nie ma tej wartości
+not in this unit	Ta jednostka sterująca nie ma
+not in this unit type	Tego typu jednostka sterująca nie posiada
+not in this version	Ta wersja nie ma
+not available	Niedostępne
+not available now	Obecnie niedostępne
+not set	nie ustawione
+not supported	Nieobsługiwane
+Not identified	Nierozpoznany
+Asking control unit	Zapytanie o jednostkę sterującą
+Engine unit	jednostka sterująca silnika
+engine unit	jednostka sterująca silnika
+transport busy	Komunikacja jest zajęta
+stopped:	Zatrzymany:
+refused:	Odrzucone:
+Boost and air	Doładowanie i wlot powietrza
+Ignition and knock	Zapłon i detonacja
+Mixture and injectors	Mieszanka i wtryskiwacz paliwa
+VANOS and Valvetronic	VANOS i Valvetronic
+Wear and service	Noszenie i konserwacja
+Fuel and trip	Paliwo i podróż
+Chassis (raw numbers)	Podwozie (wartość oryginalna)
+Environment	środowisko
+Accelerator pedal	pedał przyspieszenia
+Accelerator pedal (relative)	Pedał gazu (względny)
+Air charge (relative)	Ładunek powietrza dolotowego (względny)
+Air mass flow	przepływ mas powietrza
+Alternator current	Prąd generatora
+Ambient pressure	ciśnienie powietrza otoczenia
+Barometric pressure	ciśnienie atmosferyczne
+Battery charge	Moc baterii
+Battery current	prąd baterii
+Battery current (negative = charging)	Prąd akumulatora (wartości ujemne oznaczają ładowanie)
+Battery voltage	napięcie akumulatora
+12 V battery charge	Zasilanie bateryjne 12 V
+Boost control deviation	Odchylenie kontroli wzmocnienia
+Boost target (absolute)	Docelowe ciśnienie (ciśnienie absolutne)
+Boost (sport display)	Zwiększenie (wskaźnik sportowy)
+Boost peak (sport display)	Szczyt doładowania (wskaźnik sportowy)
+Catalyst oxygen storage	Zdolność magazynowania tlenu w katalizatorze
+Catalyst, bank 1 sensor 1	Katalizator, rząd 1, czujnik 1
+Charge air before throttle	Doładuj powietrze przed przepustnicą
+Charge pressure (absolute)	Ciśnienie doładowania (ciśnienie absolutne)
+Check engine lamp (MIL) on	Świeci się kontrolka awarii silnika
+Coolant, radiator outlet	płyn chłodzący, wylot chłodnicy
+Coolant temperature	temperatura płynu chłodzącego
+Engine load	obciążenie silnika
+Engine load (absolute)	Obciążenie silnika (bezwzględne)
+Engine load (calculated)	Obciążenie silnika (obliczone)
+Engine oil (after filter)	Olej silnikowy (za filtrem)
+Engine oil in the sump	Olej do miski olejowej
+Engine oil temperature	Temperatura oleju silnikowego
+Engine oil level	Poziom oleju silnikowego
+Engine oil (fuel signal)	Olej silnikowy (sygnał zużycia paliwa)
+Engine operating hours	Czas pracy silnika
+Engine power (engine unit)	Moc silnika (jednostka sterująca)
+Engine power (torque x speed)	Moc silnika (moment obrotowy x prędkość)
+Engine torque	moment obrotowy silnika
+Engine hours on this oil	Czas pracy po wymianie oleju
+Distance on this oil	Przebieg po wymianie oleju
+Ethanol in the fuel	Zawartość etanolu w paliwie
+Exhaust after catalyst (model)	Spaliny za katalizatorem (wartość modelu)
+Exhaust camshaft (VANOS)	Wałek rozrządu wydechu (VANOS)
+Exhaust camshaft target	Wartość docelowa wałka rozrządu zaworów wydechowych
+Intake camshaft (VANOS)	Wałek rozrządu zaworów dolotowych (VANOS)
+Intake camshaft target	Wartość docelowa wałka rozrządu zaworów dolotowych
+Fuel consumption	Zużycie paliwa
+Fuel consumption (car signal)	Zużycie paliwa (sygnał pojazdu)
+Fuel consumption per 100 km	Zużycie paliwa na 100 kilometrów
+Fuel in the oil	paliwo w oleju silnikowym
+Fuel in the tank	Magazynowanie zbiornika paliwa
+Fuel mass flow	przepływ masy paliwa
+Fuel quality (adapted)	Jakość paliwa (adaptacyjna)
+Fuel rail pressure	ciśnienie szyny
+Fuel rate	przepływ paliwa
+Fuel system	układ paliwowy
+Fuel tank level	Poziom zbiornika
+Fuel tank, left half	Lewa połowa zbiornika paliwa
+Fuel tank, right half	Prawa połowa zbiornika paliwa
+Fuel type	Rodzaj paliwa
+Fuel used	Zużyte paliwo
+Fuel used, this trip	Zużycie paliwa podczas tej podróży
+High pressure fuel (rail)	Paliwo pod wysokim ciśnieniem (szyna paliwowa)
+High pressure fuel target	Docelowa wartość paliwa pod wysokim ciśnieniem
+Ignition angle	Kąt zapłonu
+Ignition timing advance	Kąt wyprzedzenia zapłonu
+Injector correction	Korekta wtryskiwaczy
+Injector flow adaptation (mean)	Adaptacja przepływu wtryskiwaczy (średnia)
+Intake air	wlot powietrza
+Intake manifold pressure	Ciśnienie w kolektorze dolotowym
+Intake valve lift (Valvetronic)	Skok zaworu dolotowego (Valvetronic)
+Intake valve lift target	Wartość docelowa wzniosu zaworu dolotowego
+Knock control adaptation	Adaptacyjna kontrola stuków
+Knock control retard (mean)	Kąt opóźnienia kontroli spalania stukowego (średni)
+Knock detected	Wykryto pukanie
+Lambda	Stosunek powietrza do paliwa λ
+Lambda target	Wartość docelowa stosunku powietrza do paliwa λ
+Lambda (commanded)	Stosunek powietrza do paliwa λ (polecenie)
+Long term fuel trim	długoterminowa korekta zużycia paliwa
+Short term fuel trim	krótkoterminowa korekta poziomu paliwa
+Long term fuel trim, bank 1	Długoterminowa korekta poziomu paliwa, kolumna 1
+Long term fuel trim, bank 2	Długoterminowa korekta poziomu paliwa, kolumna 2
+Short term fuel trim, bank 1	Krótkoterminowa korekta poziomu paliwa, kolumna 1
+Short term fuel trim, bank 2	Krótkoterminowa korekta poziomu paliwa, kolumna 2
+Mixture adaptation (factor)	Adaptacja mieszanki (współczynnik)
+Oil level	poziom oleju
+Oil level above minimum	Poziom oleju silnikowego jest wyższy niż dolny limit
+Oil life left (by engine hours)	Pozostała żywotność oleju (w godzinach pracy)
+Oil life left (by fuel used)	Pozostały czas życia oleju (na podstawie zużycia paliwa)
+Oil pressure	ciśnienie oleju
+Oil pressure (absolute)	Ciśnienie oleju (ciśnienie absolutne)
+Oil pump duty cycle	Cykl pracy pompy olejowej
+Particulate filter: ash (adapted)	Filtr cząstek: popiół (adaptacyjny)
+Particulate filter: load (adapted)	Filtr cząstek stałych: ładowanie węglem (adaptacyjny)
+Particulate filter: soot	Filtr cząstek stałych: Sadza
+Rough running	Silnik pracuje nierówno
+Spark plug wear (normalised)	Zużycie świec zapłonowych (znormalizowane)
+Spark plugs: distance driven	Świeca zapłonowa: przebieg używany
+Spark plugs: remaining distance	Świeca zapłonowa: pozostały przebieg
+Stored emission faults	Zapisany błąd emisji
+Throttle	przepustnica
+Throttle position	położenie przepustnicy
+Time since engine start	Czas po uruchomieniu silnika
+Time since refuelling	czas po zatankowaniu
+Vehicle speed	prędkość
+Wastegate actuator duty cycle	Cykl pracy siłownika wastegate
+Wastegate position (0 = closed)	Pozycja wastegate (0 = zamknięta)
+ABS status	Stan ABS
+Acceleration, forward	Przyspieszenie wzdłużne
+Acceleration, sideways	Przyspieszenie boczne
+Auto start-stop	Automatyczny start i stop
+Average consumption, trip 1	Średnie zużycie paliwa, podróż 1
+Average consumption, trip 2	Średnie zużycie paliwa, podróż 2
+Average speed, trip 1	Średnia prędkość, podróż 1
+Average speed, trip 2	Średnia prędkość, podróż 2
+Consumption, this trip	Zużycie paliwa podczas tej podróży
+Cost of this trip	Koszt tej podróży
+Distance driven	Przebieg
+Distance, this trip	Przebieg tej podróży
+Driver braking	hamowanie kierowcy
+Driving mode	tryb jazdy
+Driving time	czas jazdy
+Comfort	Wygodne
+Comfort plus	Komfort+
+Comfort individual	Komfort (spersonalizowany)
+Eco pro	Oszczędność energii
+Eco pro plus	Oszczędność energii+
+Eco pro individual	Oszczędność energii (spersonalizowana)
+Sport	sport
+Sport plus	Sport+
+Sport individual	Sport (spersonalizowany)
+Adaptive	Adaptacyjny
+Maximum power (sport display)	Maksymalna moc (miernik sportowy)
+Maximum torque (sport display)	Maksymalny moment obrotowy (instrument sportowy)
+Odometer	całkowity przebieg
+Outside temperature	temperatura zewnętrzna
+Parking brake	hamulec postojowy
+Pitch rate	prędkość skoku
+Roll rate	prędkość kątowa toczenia
+Yaw rate	Szybkość odchylenia
+Power, % of maximum (sport display)	Moc, % wartości maksymalnej (miernik sportowy)
+Torque, % of maximum (sport display)	Moment obrotowy, % wartości maksymalnej (instrument sportowy)
+Road gradient, across	nachylenie poprzeczne drogi
+Road gradient, along	nachylenie podłużne drogi
+Stability control (DSC) status	Stan kontroli stabilności nadwozia (DSC).
+Traction control (ASC) status	Stan kontroli trakcji (ASC).
+Steering wheel angle	kąt kierownicy
+Time, this trip	Czas tej podróży
+Tyre pressure target	docelowe ciśnienie w oponach
+Vehicle mass	jakość pojazdu
+Wheel speed	prędkość koła
+above full	wyższa niż górna granica
+at minimum	przy dolnej granicy
+below minimum	poniżej dolnej granicy
+front left	lewy przód
+front right	prawy przód
+rear left	tył lewy
+rear right	prawy tył
+Active standby	Aktywny tryb gotowości
+Passive standby	pasywny tryb gotowości
+Invalid	Nieprawidłowe
+State of charge (SOC)	Moc (SOC)
+State of health (SOH)	Zdrowie (SOH)
+Capacity SOH (separate estimate)	Kondycja pojemności (szacowana osobno)
+SOC estimate quality	Jakość szacunkowa SOC
+Highest cell temperature	Maksymalna temperatura ogniwa
+12 V current	Prąd 12 V
+12 V power	Zasilanie 12 V
+12 V side voltage	Napięcie boczne 12 V
+48 V current	Prąd 48 V
+48 V power	Zasilanie 48 V
+48 V side voltage	Napięcie boczne 48 V
+48 V / 12 V converter	Przetwornica 48 V/12 V
+No battery or converter values are available	Brak dostępnych wartości baterii i konwertera
+Serial number	numer seryjny
+Hardware number	Numer sprzętu
+Spare part number	Numer części zamiennej
+Manufacturing date	Data produkcji
+System name	Nazwa systemu
+System supplier	dostawca systemu
+Supplier software version	Wersja oprogramowania dostawcy
+Engine unit name	Nazwa jednostki sterującej silnika
+SGBD index (control unit type)	Indeks SGBD (typ jednostki sterującej)
+Vehicle identification number (VIN)	Numer ramy pojazdu (VIN)
+Control module voltage	Napięcie modułu sterującego
+Reference torque	Moment odniesienia
+Torque (actual)	rzeczywisty moment obrotowy
+Torque demanded by the driver	Zapotrzebowanie kierowcy na moment obrotowy
+Engine friction torque	Moment tarcia silnika
+Distance since faults cleared	Przebieg po usunięciu usterki
+Time since faults cleared	Czas po usunięciu usterki
+Warm-ups since faults cleared	Czasy nagrzewania po usunięciu usterki
+Distance with check engine lamp on	Przebieg po zapaleniu się kontrolki usterki
+Time with check engine lamp on	Czas po zaświeceniu się kontrolki awarii
+Closed loop	zamknięta pętla
+Closed loop (sensor fault)	Zamknięta pętla (awaria czujnika)
+Open loop (cold)	Otwarta pętla (zimna maszyna)
+Open loop (fault)	Otwarta pętla (usterka)
+Open loop (load)	Otwarta pętla (obciążenie)
+48 V battery: scan required; absence is inconclusive	Akumulator 48 V: należy przeskanować, nie znaleziony, nie znaczy, że nie jest dostępny
+48 V converter: scan required	Przetwornica 48 V: wymagane skanowanie
+48 V converter: PCU48_2	Przetwornica 48 V: PCU48_2
+page	strona
+values read	Artykuł przeczytany
+with a value	Pozycja ma wartość liczbową
+# Sentences where "back" is not the Back button, so the short row must not reach them.
+xDrive on brings it back	Otwórz xDrive, aby odzyskać
+back after an ignition cycle	Przywróć po wyłączeniu i ponownym włączeniu zapłonu
+Press again to switch xDrive back on	Naciśnij ponownie, aby ponownie otworzyć xDrive
+xDrive is back · the transfer case reports it on	xDrive przywrócony · Raport dotyczący przeniesienia jest włączony
+Cleared; back at once (still present):	Usunięty, ale natychmiast pojawił się ponownie (błąd nadal występuje):
 # eDrive 12 V battery (battery12.js)
-orig.	ориг.
-collecting...	сбор данных...
-the car's signal	сигнал автомобиля
-Confirm	Подтвердить
-EARLIER	РАНЕЕ
-low	низкое
-resting	покой
-VOLTAGE, LAST 2 MIN	НАПРЯЖЕНИЕ, ПОСЛЕДНИЕ 2 МИН
-voltage says: alternator charging	по напряжению: генератор заряжает
-CAPACITY	ЁМКОСТЬ
-STATE OF CHARGE  (%, FROM THE DME)	УРОВЕНЬ ЗАРЯДА  (%, ОТ DME)
-STATE OF CHARGE, LAST 5	УРОВЕНЬ ЗАРЯДА, ПОСЛЕДНИЕ 5
-older	раньше
-TIME SPENT PER CHARGE BAND	ВРЕМЯ ПО ДИАПАЗОНАМ ЗАРЯДА
-GOOD	ХОРОШО
-engine off, car awake: well charged	двигатель выключен, автомобиль не спит: хорошо заряжена
-no voltage readings yet	показаний напряжения пока нет
-lowish - a longer drive helps	низковато - поможет долгая поездка
-engine off, car awake: about half charged or more	двигатель выключен, автомобиль не спит: заряжена наполовину или больше
-low - use a battery charger	низкий - используйте зарядное устройство
-LOW	НИЗКИЙ
-engine off, car awake: low - drive or charge soon	двигатель выключен, автомобиль не спит: низкий - скоро поездка или зарядка
-VERY LOW	ОЧЕНЬ НИЗКИЙ
-engine off, car awake: charge the battery	двигатель выключен, автомобиль не спит: зарядите аккумулятор
-alternator resting, battery feeds the car (normal)	генератор отдыхает, аккумулятор питает автомобиль (норма)
-into the battery	в аккумулятор
-the alternator charges the battery	генератор заряжает аккумулятор
-out of the battery	из аккумулятора
-DISCHARGING	РАЗРЯД
-engine off: the battery feeds the car	двигатель выключен: аккумулятор питает автомобиль
-RESTING	ПОКОЙ
-little current	малый ток
-hardly any current	тока почти нет
-resting, but low: charge or drive soon	в покое, но низкий: скоро зарядка или поездка
-well charged	хорошо заряжена
-strong charge after a start or a deep drain	сильный заряд после пуска или глубокого разряда
-waiting for the engine unit	ожидание блока двигателя
-not available	недоступно
-PAUSED	ПАУЗА
-parked: reads stopped so the car can sleep	стоянка: чтение остановлено, автомобиль может уснуть
-slowing down: braking energy charges the battery	замедление: энергия торможения заряжает аккумулятор
-charge low: charged all the time until it recovers	заряд низкий: заряжается постоянно до восстановления
-State of charge	Уровень заряда
-Last hour	Последний час
-Recorded by the car	Записано автомобилем
-CURRENT  (A, + = INTO THE BATTERY)	ТОК  (A, + = В АККУМУЛЯТОР)
-HEALTH (SOH)	СОСТОЯНИЕ (SOH)
+orig.	oryginał
+collecting...	Zbieranie...
+the car's signal	sygnał pojazdu
+Confirm	Potwierdź
+EARLIER	poprzednio
+low	niski
+resting	Odstaw
+VOLTAGE, LAST 2 MIN	Napięcie, ostatnie 2 minuty
+voltage says: alternator charging	Sądząc po napięciu: generator ładuje się
+CAPACITY	Pojemność
+STATE OF CHARGE  (%, FROM THE DME)	Stan naładowania (%, z DME)
+STATE OF CHARGE, LAST 5	Stan naładowania, ostatnie 5 razy
+older	wcześniej
+TIME SPENT PER CHARGE BAND	Czas spędzony w każdym interwale ładowania
+GOOD	dobrze
+engine off, car awake: well charged	Silnik jest wyłączony i pojazd się budzi: poziom naładowania akumulatora jest wystarczający
+no voltage readings yet	Nie ma jeszcze odczytu napięcia
+lowish - a longer drive helps	Niska - pomocna podczas jazdy na długich dystansach
+engine off, car awake: about half charged or more	Silnik wyłączony, pojazd się budzi: mniej więcej w połowie lub dłużej
+low - use a battery charger	Niski poziom – użyj ładowarki
+LOW	niski
+engine off, car awake: low - drive or charge soon	Silnik wyłączony, pojazd się budzi: niski poziom – należy jak najszybciej jechać lub naładować akumulator
+VERY LOW	niezwykle niski
+engine off, car awake: charge the battery	Silnik jest wyłączony, a pojazd się budzi: naładuj akumulator
+alternator resting, battery feeds the car (normal)	Generator odpoczywa, a akumulator zasila pojazd (normalnie)
+into the battery	wpłynąć do akumulatora
+the alternator charges the battery	Generator ładuje akumulator
+out of the battery	rozładować akumulator
+DISCHARGING	Rozładowanie
+engine off: the battery feeds the car	Silnik wyłączony: akumulator dostarcza energię do pojazdu
+RESTING	Odstaw
+little current	Prąd jest bardzo mały
+hardly any current	prawie brak prądu
+resting, but low: charge or drive soon	Stoi nieruchomo, ale nisko: naładuj lub jedź tak szybko, jak to możliwe
+well charged	Wystarczająca bateria
+strong charge after a start or a deep drain	Wydajne ładowanie po uruchomieniu lub głębokim rozładowaniu
+waiting for the engine unit	Czekam na sterownik silnika
+PAUSED	Zawieszony
+parked: reads stopped so the car can sleep	Zaparkowany: odczyt został zatrzymany i pojazd może przejść w stan uśpienia
+slowing down: braking energy charges the battery	Podczas zwalniania: energia hamowania ładuje akumulator
+charge low: charged all the time until it recovers	Niski poziom naładowania akumulatora: kontynuować ładowanie do momentu przywrócenia stanu naładowania
+State of charge	stan naładowania
+Last hour	Ostatnia 1 godzina
+Recorded by the car	ewidencja pojazdów
+CURRENT  (A, + = INTO THE BATTERY)	Prąd (A, + = do akumulatora)
+HEALTH (SOH)	Zdrowie (SOH)
 # Engine Config: Exhaust Flap - Drive mode, hold, the Close rpm guard (auto.js)
-Drive mode	Режим движения
-Hold Open / Close	Удержание Открыть / Закрыть
-On · sent again every 15 s	Вкл · повтор каждые 15 с
-Off · the car takes over after ~20 s	Выкл · через ~20 с управляет автомобиль
-Close: hand back above	Закрыто: вернуть автомобилю выше
-Never (not recommended)	Никогда (не рекомендуется)
-RPM signal lost · OEM requested · select CLOSE again	Нет сигнала оборотов · включён штатный режим · выберите Закрыть снова
-RPM signal lost · Close paused · the car has the flap	Нет сигнала оборотов · закрытие на паузе · заслонкой управляет автомобиль
-Close paused above {rpm} rpm · the car has the flap	Закрытие на паузе выше {rpm} об/мин · заслонкой управляет автомобиль
-Waiting for the driving mode	Ожидание режима движения
-holding	удержание
-Sport	Спорт
-Sport+	Спорт+
-Sport Individual	Спорт индивидуальный
-Comfort	Комфорт
-Comfort+	Комфорт+
-Comfort Individual	Комфорт индивидуальный
-Eco Pro	Эко Про
-Eco Pro+	Эко Про+
-Eco Pro Individual	Эко Про индивидуальный
-Adaptive	Адаптивный
-ENGINE	ДВИГАТЕЛЬ
-VOLTAGE FROM	НАПРЯЖЕНИЕ ИЗ
-Ambient config	Настройка подсветки
-Colour by driving mode	Цвет по режиму движения
-Leave as is	Не менять
-Leave as is gives my own colour back	«Не менять» возвращает мой цвет
-By driving mode	По режиму движения
-Following driving mode	По режиму движения: вкл.
-Not following	По режиму движения: выкл.
-Car type	Тип автомобиля
-Petrol or diesel	Бензин или дизель
-Hybrid Eco Pro	Гибрид Эко Про
-Hybrid	Гибрид
-Electric	Электро
-Give the HUD back to Cluster functions at switch-off	Возвращать HUD приложению Cluster functions при выключении
-Hybrid Eco	Гибрид Эко
-Hybrid Comfort	Гибрид Комфорт
-Electric Individual	Электро индивидуальный
-Sport Boost	Спорт Буст
-Fully electric (BEV)	Электромобиль (BEV)
-Fully electric: usable battery when new	Электромобиль: полезная ёмкость новой батареи
-Fully electric: range counts down to	Электромобиль: запас хода считается до
-0 % (empty)	0 % (полный разряд)
-Real range	Реальный запас хода
-down to	запас до
-cell charge	заряд ячейки
-lowest to highest cell	мин. – макс. ячейка
-Cell voltage spread	Разброс напряжения ячеек
-Cell charge spread	Разброс заряда ячеек
-Cell voltages	Напряжения ячеек
-no reading	нет показаний
-Hybrid or electric car? Settings > Drive system	Гибрид или электромобиль? Настройки > Привод
-Battery power	Мощность батареи
-Fast (the car's eDRIVE needle)	Быстро (стрелка eDRIVE автомобиля)
-Battery readings only	Только показания батареи
-Bank 2	Банк 2
-SOOT, BANK 1	САЖА, БАНК 1
-SOOT, BANK 2	САЖА, БАНК 2
-Bank 1	Банк 1
+Drive mode	tryb jazdy
+Hold Open / Close	włącz/wyłącz
+On · sent again every 15 s	Wł.: wysyłaj ponownie co 15 sekund
+Off · the car takes over after ~20 s	Wył.: sterowanie przez pojazd po ok. 20 sekund
+Close: hand back above	Zamknij prędkość zwalniania
+Never (not recommended)	Nigdy (niezalecane)
+RPM signal lost · OEM requested · select CLOSE again	Brak sygnału prędkości: przełączono na oryginalne sterowanie fabryczne, wybierz ponownie opcję Zamknij
+RPM signal lost · Close paused · the car has the flap	Brak sygnału prędkości: Zamykanie jest zawieszone, zawór jest sterowany przez pojazd
+Close paused above {rpm} rpm · the car has the flap	Powyżej obrotów {rpm}: zamknięcie jest zawieszone, zawór sterowany jest przez pojazd
+Waiting for the driving mode	Oczekiwanie na tryb samochodowy
+holding	Wstrzymane
+Sport+	Sport+
+Sport Individual	Personalizacja sportowa
+Comfort+	Komfort+
+Comfort Individual	Wygodny i spersonalizowany
+Eco Pro	Oszczędność energii
+Eco Pro+	Oszczędność energii+
+Eco Pro Individual	Oszczędność energii i personalizacja
+ENGINE	silnik
+VOLTAGE FROM	źródło napięcia
+running	Bieganie
+Ambient config	Ustawienia oświetlenia otoczenia
+Colour by driving mode	Ustaw kolor zgodnie z trybem jazdy
+Leave as is	pozostają niezmienione
+Leave as is gives my own colour back	Przywróć mi kolor, zachowując go tak samo
+By driving mode	Naciśnij tryb jazdy
+Following driving mode	postępuj zgodnie z trybem jazdy
+Not following	nie podążaj
+Car type	typ pojazdu
+Petrol or diesel	Benzyna lub olej napędowy
+Hybrid Eco Pro	Hybrydowa oszczędność energii
+Hybrid	hybrydowy
+Electric	czysta elektryczność
+Give the HUD back to Cluster functions at switch-off	Po wyłączeniu płomieni przywróć HUD do funkcji klastra
+Hybrid Eco	Hybrydowa oszczędność energii
+Hybrid Comfort	Komfort hybrydowy
+Electric Individual	Czysta elektryczna personalizacja
+Sport Boost	usprawnienie ćwiczeń
+Fully electric (BEV)	Pojazd elektryczny na baterie (BEV)
+Fully electric: usable battery when new	Pojazdy wyłącznie elektryczne: dostępna pojemność nowych akumulatorów
+Fully electric: range counts down to	Pojazdy wyłącznie elektryczne: dolna granica żywotności baterii
+0 % (empty)	0% (bateria wyczerpana)
+Real range	Rzeczywisty czas pracy baterii
+down to	Dolny limit żywotności baterii
+cell charge	Pojemność baterii
+lowest to highest cell	Komórki od najniższej do najwyższej
+Cell voltage spread	Różnica napięcia ogniwa
+Cell charge spread	Słaba pojemność baterii
+Cell voltages	Napięcie ogniwa
+no reading	żadnego czytania
+Hybrid or electric car? Settings > Drive system	Model hybrydowy lub elektryczny: Ustawienia > Układ napędowy
+Battery power	moc baterii
+Fast (the car's eDRIVE needle)	Szybki (pojazdowy miernik mocy eDRIVE)
+Battery readings only	Tylko odczyt baterii
+Bank 2	Zespół cylindrów 2
+SOOT, BANK 1	Sadza, rząd cylindrów 1
+SOOT, BANK 2	Sadza, rząd cylindrów 2
+Bank 1	Zespół cylindrów 1
