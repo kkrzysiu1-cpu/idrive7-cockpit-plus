@@ -75,9 +75,6 @@ function testActivateAndDeactivateWithExistingLocalConf() {
   assert.ok(updatedLocal.includes('hud_width_pct = 85'), 'preserves hud setting');
   assert.ok(/^\s*fullview_profile\s*=\s*ID7-cockpit\s*$/m.test(updatedLocal));
   assert.ok(/^\s*speed_pod\s*=\s*0\s*$/m.test(updatedLocal));
-  const featuresOut = fs.readFileSync(path.join(wocDir, 'features.conf'), 'utf8');
-  assert.ok(/^\s*hosted_vpp_scale\s*=\s*1\s*$/m.test(featuresOut), 'must enable hosted_vpp_scale in features.conf');
-  assert.ok(/^\s*always_packed\s*=\s*1\s*$/m.test(featuresOut), 'must enable always_packed in features.conf');
 
   // Idempotent second activate must not overwrite .cockpit-bak backup
   fs.writeFileSync(path.join(wocDir, 'waze-on-cluster.local.conf'), updatedLocal + '\nspeed_pod = 0\n', 'utf8');
@@ -87,7 +84,6 @@ function testActivateAndDeactivateWithExistingLocalConf() {
   const deactRes = deactivate({ wocDir, skipSystemctl: true, mockLog });
   assert.ok(deactRes.status.includes('Restored'));
   assert.strictEqual(fs.readFileSync(path.join(wocDir, 'waze-on-cluster.local.conf'), 'utf8'), origLocal);
-  assert.strictEqual(fs.existsSync(path.join(wocDir, 'features.conf')), false, 'must remove generated features.conf on deactivate');
   assert.strictEqual(fs.existsSync(path.join(wocDir, 'vehicles', `${PROFILE_NAME}.conf`)), false);
   assert.strictEqual(fs.existsSync(path.join(wocDir, 'waze-on-cluster.local.conf.cockpit-bak')), false);
   assert.strictEqual(fs.existsSync(path.join(wocDir, 'cockpit-fullview.state.json')), false);
@@ -112,12 +108,7 @@ function testRepairAndRestoreStaleClusterRenderLocalConf() {
   assert.ok(actRes.status.includes('repaired stale cluster-render.local.conf'), 'must report stale cluster-render repair');
   const repaired = fs.readFileSync(path.join(crDir, 'cluster-render.local.conf'), 'utf8');
   assert.ok(/^\s*panel_scene_id\s*=\s*0x010004f8\s*$/m.test(repaired), 'must repair panel_scene_id to 0x010004f8');
-  assert.ok(/^\s*panel_yield_slots\s*=\s*0x202\s*$/m.test(repaired), 'must configure panel_yield_slots = 0x202 for steering-wheel Phone/Media list');
-  assert.ok(/^\s*hud_yield_slots\s*=\s*0x321,0x322\s*$/m.test(repaired), 'must configure hud_yield_slots = 0x321,0x322 for HUD calls/lists');
-  assert.ok(/^\s*panel_linger_ms\s*=\s*300\s*$/m.test(repaired), 'must configure panel_linger_ms = 300 for fast call yield');
   assert.strictEqual(fs.readFileSync(path.join(crDir, 'cluster-render.local.conf.cockpit-bak'), 'utf8'), staleCr);
-  const featOpen = fs.readFileSync(path.join(wocDir, 'features.conf'), 'utf8');
-  assert.ok(/^\s*hosted_vpp_scale\s*=\s*1\s*$/m.test(featOpen) && /^\s*always_packed\s*=\s*1\s*$/m.test(featOpen), 'open-source woc without vehicles/ID7.conf must still get features.conf acceleration');
 
   // Idempotent second run must not clobber backup
   activate({ wocDir, crDir, skipSystemctl: true, mockLog });
@@ -127,19 +118,6 @@ function testRepairAndRestoreStaleClusterRenderLocalConf() {
   assert.ok(deactRes.status.includes('Restored'));
   assert.strictEqual(fs.readFileSync(path.join(crDir, 'cluster-render.local.conf'), 'utf8'), staleCr);
   assert.strictEqual(fs.existsSync(path.join(crDir, 'cluster-render.local.conf.cockpit-bak')), false);
-  assert.strictEqual(fs.existsSync(path.join(wocDir, 'features.conf')), false, 'must remove generated features.conf on deactivate');
-
-  // Fresh cluster-render dir without pre-existing cluster-render.local.conf: creates it and removes it cleanly on deactivate
-  const crFreshDir = path.join(tmp, 'cluster-render-fresh');
-  fs.mkdirSync(crFreshDir, { recursive: true });
-  activate({ wocDir, crDir: crFreshDir, skipSystemctl: true, mockLog });
-  const freshConf = fs.readFileSync(path.join(crFreshDir, 'cluster-render.local.conf'), 'utf8');
-  assert.ok(/^\s*panel_yield_slots\s*=\s*0x202\s*$/m.test(freshConf), 'fresh crDir must get panel_yield_slots = 0x202');
-  assert.ok(/^\s*hud_yield_slots\s*=\s*0x321,0x322\s*$/m.test(freshConf), 'fresh crDir must get hud_yield_slots = 0x321,0x322');
-  assert.ok(/^\s*panel_linger_ms\s*=\s*300\s*$/m.test(freshConf), 'fresh crDir must get panel_linger_ms = 300');
-  activate({ wocDir, crDir: crFreshDir, skipSystemctl: true, mockLog }); // idempotent second call
-  deactivate({ wocDir, crDir: crFreshDir, skipSystemctl: true, mockLog });
-  assert.strictEqual(fs.existsSync(path.join(crFreshDir, 'cluster-render.local.conf')), false, 'deactivate must remove newly generated cluster-render.local.conf');
 
   const calls = fs.readFileSync(mockLog, 'utf8').trim().split(/\r?\n/);
   assert.ok(calls.includes('systemctl try-restart cluster-render.service'), 'must try-restart cluster-render.service');
@@ -160,9 +138,9 @@ function testActivateNoOpWhenWazeAbsent() {
 
 function testAppRequiresAndSchema2Catalog() {
   const appJson = JSON.parse(fs.readFileSync(path.join(ROOT, 'apps', 'id7_cockpit_plus', 'app.json'), 'utf8'));
-  assert.strictEqual(appJson.requires['cluster-render'], '2.9.9');
-  assert.strictEqual(appJson.requires['waze-on-cluster'], '2.9.5');
-  assert.strictEqual(appJson.requires['cockpit-fullview'], '1.1.0');
+  assert.strictEqual(appJson.requires['cluster-render'], '2.9.5');
+  assert.strictEqual(appJson.requires['waze-on-cluster'], '2.9.2');
+  assert.strictEqual(appJson.requires['cockpit-fullview'], '1.0.0');
 
   const dryRes = childProcess.execFileSync(
     process.execPath,
@@ -180,15 +158,8 @@ function testAppRequiresAndSchema2Catalog() {
   const appEntry = catalog.components.find((c) => c.id === 'id7_cockpit_plus');
   assert.ok(toolEntry && toolEntry.kind === 'tool' && toolEntry.artifact && toolEntry.artifact.sha256);
   assert.ok(appEntry && appEntry.kind === 'app' && appEntry.artifact && appEntry.artifact.sha256);
-<<<<<<< Updated upstream
-  assert.ok(toolEntry.texts && toolEntry.texts['zh-CN'] && toolEntry.texts['zh-CN'].title, 'tool catalog entry must include zh-CN texts');
-  assert.ok(appEntry.texts && appEntry.texts['zh-CN'] && appEntry.texts['zh-CN'].title, 'app catalog entry must include zh-CN texts');
-  assert.ok(toolEntry.texts && toolEntry.texts['zh-TW'] && toolEntry.texts['zh-TW'].title, 'tool catalog entry must include zh-TW texts');
-  assert.ok(appEntry.texts && appEntry.texts['zh-TW'] && appEntry.texts['zh-TW'].title, 'app catalog entry must include zh-TW texts');
-=======
   assert.ok(toolEntry.texts && toolEntry.texts['en-EN'] && toolEntry.texts['en-EN'].title, 'tool catalog entry must include en-EN texts');
   assert.ok(appEntry.texts && appEntry.texts['en-EN'] && appEntry.texts['en-EN'].title, 'app catalog entry must include en-EN texts');
->>>>>>> Stashed changes
   assert.strictEqual(appEntry.requires['cockpit-fullview'], toolEntry.version);
 
   const toolTgz = path.join(ROOT, 'dist', toolEntry.artifact.name);
@@ -211,7 +182,6 @@ function testFullviewUpstreamPatcherAndExtraCatalog() {
   fs.mkdirSync(path.join(crDir, 'kit'), { recursive: true });
   fs.mkdirSync(path.join(crDir, 'src'), { recursive: true });
   fs.mkdirSync(path.join(wocDir, 'patch'), { recursive: true });
-  fs.mkdirSync(path.join(wocDir, 'src'), { recursive: true });
   fs.mkdirSync(path.join(wocAppDir, 'src'), { recursive: true });
   fs.mkdirSync(path.join(wocAppDir, 'package'), { recursive: true });
 
@@ -322,16 +292,6 @@ function testFullviewUpstreamPatcherAndExtraCatalog() {
     "var ALT_URL = 'maps:/car/instrumentcluster';\nvar SHOWUI_URL = ALT_URL + '?showETA=yes';\n",
     'utf8'
   );
-  fs.writeFileSync(
-    path.join(wocDir, 'src', 'map_feed.cpp'),
-    [
-      '    } else if (cfg_.target == "hud" && cfg_.scale_down) {',
-      '        shape_.radius = cfg_.hud_round_corners ? (sh / 12 > 6 ? sh / 12 : 6) : 0;',
-      '        shape_.black = cfg_.hud_black_background;',
-      '    }'
-    ].join('\n'),
-    'utf8'
-  );
   fs.writeFileSync(path.join(wocDir, 'component.json'), JSON.stringify({ id: 'waze-on-cluster', kind: 'tool', version: '0.14.15', requires: { 'cluster-render': '0.5.3' } }), 'utf8');
   fs.writeFileSync(path.join(wocAppDir, 'release.json'), JSON.stringify({ requires: { 'waze-on-cluster': '0.14.2' } }), 'utf8');
   fs.writeFileSync(path.join(wocAppDir, 'package', 'package.json'), JSON.stringify({ name: 'robertn_waze_cluster', version: '0.6.16' }), 'utf8');
@@ -343,8 +303,8 @@ function testFullviewUpstreamPatcherAndExtraCatalog() {
   );
 
   const res = patchIdriveApps(idriveRoot);
-  assert.strictEqual(res.clusterRenderVersion, '2.9.9');
-  assert.strictEqual(res.wazeOnClusterVersion, '2.9.5');
+  assert.strictEqual(res.clusterRenderVersion, '2.9.5');
+  assert.strictEqual(res.wazeOnClusterVersion, '2.9.2');
   assert.strictEqual(res.robertnWazeAppVersion, '0.6.17');
   assert.strictEqual(fs.readFileSync(path.join(crDir, 'kit', 'yuv_atlas.cpp'), 'utf8'), origAtlas, 'kit/yuv_atlas.cpp must stay untouched for upstream TraceGpu shader hash parity');
   assert.strictEqual(fs.readFileSync(path.join(crDir, 'kit', 'block_pack.cpp'), 'utf8'), origBlock, 'kit/block_pack.cpp must stay untouched for upstream TraceGpu shader hash parity');
@@ -352,11 +312,8 @@ function testFullviewUpstreamPatcherAndExtraCatalog() {
   assert.ok(fs.readFileSync(path.join(crDir, 'src', 'video_layer.h'), 'utf8').includes('masked_quads_'));
   const vlCppOut = fs.readFileSync(path.join(crDir, 'src', 'video_layer.cpp'), 'utf8');
   assert.ok(vlCppOut.includes('if (ma <= 0.002) discard;'));
-  assert.ok(vlCppOut.includes('ax < 620.0 - fPx * 1.4') && vlCppOut.includes('-42.11') && vlCppOut.includes('topY = 86.0 + 26.0 * tTop * tTop') && vlCppOut.includes('botY = 606.0 - 8.0 * tBot * tBot') && vlCppOut.includes('dayBoost') && vlCppOut.includes('fSide') && vlCppOut.includes('fTop') && vlCppOut.includes('fBot'));
-  assert.ok(vlCppOut.includes('halfW = 560.0 - 220.0 * aDy') && vlCppOut.includes('sqrt(dy * dy + 0.025)') && !vlCppOut.includes('leftX = 612.0') && vlCppOut.includes('112.0 - wy') && vlCppOut.includes('wy - 608.0'));
+  assert.ok(vlCppOut.includes('smin_m') && vlCppOut.includes('808.0 - 191.2') && vlCppOut.includes('browY = 91.0') && vlCppOut.includes('botY = 664.0 - 65.0') && vlCppOut.includes('qTop') && vlCppOut.includes('topY = mix(20.0') && vlCppOut.includes('132.0 * dy * dy') && vlCppOut.includes('120.0 - wy') && vlCppOut.includes('wy - 600.0') && vlCppOut.includes('sdSpd'));
   assert.ok(vlCppOut.includes('VideoLayer::set_mask()'));
-  const mfOut = fs.readFileSync(path.join(wocDir, 'src', 'map_feed.cpp'), 'utf8');
-  assert.ok(mfOut.includes('COCKPIT_NATIVE_MAP_ZOOM') && mfOut.includes('cfg_.video.w * 7u / 10u'));
   assert.ok(fs.readFileSync(path.join(crDir, 'src', 'compositor.h'), 'utf8').includes('mask_effects()'));
   assert.ok(fs.readFileSync(path.join(crDir, 'src', 'compositor.cpp'), 'utf8').includes('Compositor::mask_effects()'));
   assert.ok(fs.readFileSync(path.join(crDir, 'src', 'compositor.cpp'), 'utf8').includes('h.edge.any()'));
@@ -435,58 +392,52 @@ function testOverlayRendererFullviewMapHost() {
   const profile = { kind: 'ice', isPhev: false, isCold: false };
   const model = { units, profile, telemetry: { speedKmh: 62, gear: 3 }, efficiency: {} };
 
-  // 1a. Cold-boot guard: before hosting state reports 'live', auto redrawn speed stays hidden so OEM speed is not covered
-  r.render(model, { enabled: true, clusterSlotMode: 'panel_only', mapHostMode: 'fullview_dials' }, 960);
-  assert.strictEqual(r.lastSummary.showClusterSpeed, false, 'cold-boot guard must suppress auto speed before map hosting is live');
-
-  // 1b. Once hosting reports live, default fullview_dials sends cropped 1632x540 (y=76..616) mask_mode: 1 and auto-enables speed overlay
-  r.cr.emit('hosting', 'map', { state: 'live' });
+  // 1. Default fullview_dials sends mask_mode: 1 inside native video shader (y=0..668) and auto-enables speed overlay
   r.render(model, { enabled: true, clusterSlotMode: 'panel_only', mapHostMode: 'fullview_dials' }, 1000);
-  assert.ok(calls.hosts.length >= 1);
-  const lastHost = calls.hosts[calls.hosts.length - 1];
-  assert.strictEqual(lastHost.into, 'panel');
-  assert.deepStrictEqual(lastHost.opts, {
-    target: 'map', x: 144, y: 76, w: 1632, h: 540, src_x: 0, src_y: 50, src_w: 1088, src_h: 360, shown: 1, mask_mode: 1, mask_feather: 52
+  assert.strictEqual(calls.hosts.length, 1);
+  assert.strictEqual(calls.hosts[0].into, 'panel');
+  assert.deepStrictEqual(calls.hosts[0].opts, {
+    target: 'map', x: 144, y: 0, w: 1632, h: 668, src_x: 0, src_y: 0, src_w: 1088, src_h: 444, shown: 1, mask_mode: 1, mask_feather: 96
   });
   assert.strictEqual(calls.effects.length, 0, 'video-shader cutout must NOT create any separate effect layer');
   assert.strictEqual(r.lastSummary.bezelMaskMode, 'dials');
-  assert.strictEqual(r.lastSummary.showClusterSpeed, true, 'speed overlay auto-enables in calibrated fullview_dials mode once map is live');
+  assert.strictEqual(r.lastSummary.showClusterSpeed, true, 'speed overlay auto-enables in calibrated fullview_dials mode');
 
   // 2. Legacy fullview normalizes to fullview_dials (mask_mode: 1) and adjusts tight/wide feathering
   r.render(model, { enabled: true, clusterSlotMode: 'panel_only', mapHostMode: 'fullview', mapBezelFeather: 'tight' }, 1040);
   assert.strictEqual(calls.hosts[calls.hosts.length - 1].opts.mask_mode, 1);
-  assert.strictEqual(calls.hosts[calls.hosts.length - 1].opts.mask_feather, 36);
+  assert.strictEqual(calls.hosts[calls.hosts.length - 1].opts.mask_feather, 68);
   assert.strictEqual(r.lastSummary.hostModeActive, 'fullview_dials');
   assert.strictEqual(r.lastSummary.showClusterSpeed, true);
 
   r.render(model, { enabled: true, clusterSlotMode: 'panel_only', mapHostMode: 'fullview_dials', mapBezelFeather: 'wide' }, 1080);
   assert.strictEqual(calls.hosts[calls.hosts.length - 1].opts.mask_mode, 1);
-  assert.strictEqual(calls.hosts[calls.hosts.length - 1].opts.mask_feather, 84);
+  assert.strictEqual(calls.hosts[calls.hosts.length - 1].opts.mask_feather, 130);
 
   // 2b. Custom feather width ('custom' + mapBezelFeatherCustomPx = 44 -> sends mask_feather: 44)
   r.render(model, { enabled: true, clusterSlotMode: 'panel_only', mapHostMode: 'fullview_dials', mapBezelFeather: 'custom', mapBezelFeatherCustomPx: 44 }, 1090);
   assert.strictEqual(calls.hosts[calls.hosts.length - 1].opts.mask_mode, 1);
   assert.strictEqual(calls.hosts[calls.hosts.length - 1].opts.mask_feather, 44);
 
-  // 3. Center Small Map ('center_panel' / legacy 'center') unhosts map to native 0x100 (authentic OEM trapezoid cutout)
-  // while keeping panel 0x203 active (outer vitals + self-drawn BC right_widget) and NOT auto-enabling redrawn speed!
-  const unhostsBeforeCenter = calls.unhosts.length;
-  r.render(model, { enabled: true, mapHostMode: 'center_panel', mapBezelFeather: 'custom', mapBezelFeatherCustomPx: 72 }, 1100);
+  // 3. Center Small Map ('center_panel' / legacy 'center') keeps panel 0x203 active in BOTH driving (mask_mode: 2)
+  // and engine-off (mask_mode: 3), keeping outer vitals + BC right_widget alive and hiding redrawn speed!
+  r.render(model, { enabled: true, clusterSlotMode: 'panel_only', mapHostMode: 'center_panel', mapBezelFeather: 'custom', mapBezelFeatherCustomPx: 72, clusterSpeedOverlay: 'on' }, 1100);
   assert.strictEqual(r.lastSummary.isCenterPanelMode, true);
   assert.strictEqual(r.lastSummary.panelAllowed, true);
-  assert.strictEqual(r.lastSummary.hostModeActive, 'native');
-  assert.strictEqual(r.lastSummary.bezelMaskMode, 'off');
-  assert.ok(calls.unhosts.length > unhostsBeforeCenter && calls.unhosts[calls.unhosts.length - 1] === 'map', 'center_panel must unhost map to native 0x100');
-  assert.strictEqual(r.lastSummary.showClusterSpeed, false, 'Center Small Map must use native OEM speed by default (auto)');
+  assert.strictEqual(r.lastSummary.hostModeActive, 'center_masked');
+  assert.strictEqual(r.lastSummary.bezelMaskMode, 'center');
+  assert.strictEqual(calls.hosts[calls.hosts.length - 1].opts.mask_mode, 2);
+  assert.strictEqual(calls.hosts[calls.hosts.length - 1].opts.mask_feather, 72);
+  assert.strictEqual(r.lastSummary.showClusterSpeed, false, 'Center Small Map must hide redrawn speed');
   assert.notStrictEqual(r.lastSummary.rightWidgetPage, 'off', 'center_panel keeps Cockpit+ BC right_widget active');
 
-  // 3b. Engine-off in center_panel stays cleanly in native 0x100 + 0x203 right_widget (zero shader standby jump)
+  // 3b. Engine-off in center_panel switches smoothly to symmetric mask_mode: 3 while keeping 0x203 & right_widget alive
   const parkedCenterModel = { units, profile, telemetry: { speedKmh: 0, rpm: 0, stage: null, navRouteActive: true }, efficiency: {} };
-  r.render(parkedCenterModel, { enabled: true, mapHostMode: 'center_panel' }, 1130);
+  r.render(parkedCenterModel, { enabled: true, clusterSlotMode: 'panel_only', mapHostMode: 'center_panel' }, 1130);
   assert.strictEqual(r.lastSummary.panelAllowed, true);
-  assert.strictEqual(r.lastSummary.hostModeActive, 'native');
-  assert.strictEqual(r.lastSummary.bezelMaskMode, 'off');
-  assert.strictEqual(r.lastSummary.showClusterSpeed, false);
+  assert.strictEqual(r.lastSummary.hostModeActive, 'standby_center');
+  assert.strictEqual(r.lastSummary.bezelMaskMode, 'standby');
+  assert.strictEqual(calls.hosts[calls.hosts.length - 1].opts.mask_mode, 3);
   assert.notStrictEqual(r.lastSummary.rightWidgetPage, 'off');
 
   // 3c. Pure Stock Mode ('native' / legacy 'off') releases panel 0x203 and unhosts to 0x100 in BOTH driving & engine-off
@@ -557,48 +508,34 @@ function testClusterWidgetPlateToggles() {
     return n;
   }
 
-  // 1. Default plate configuration: speed frameless, nav widgets light translucent glass ('glass_light', neutral RGB)
-  r.render(model, { enabled: true, mapHostMode: 'fullview_dials', clusterSpeedOverlay: 'on' }, 2000);
+  // 1. Default plate configuration: speed frameless, nav widgets natural smoked glass (neutral RGB, zero blue border)
+  r.render(model, { enabled: true, clusterSlotMode: 'panel_only', mapHostMode: 'fullview_dials', clusterSpeedOverlay: 'on' }, 2000);
   assert.strictEqual(r.layers.guidance_turn_card.visible, true, 'turn card must read maneuver from hn.show when hn.guide is provider string');
   assert.strictEqual(r.layers.guidance_turn_card.rect.y, 18, 'turn card relocated into 5AU top-center pocket');
   assert.strictEqual(r.layers.lane_guidance, undefined, 'cluster lane_guidance layer must be removed (stock OEM cluster lanes used)');
   assert.strictEqual(pxAt(r.layers.speed.cv, 24, 10)[3], 0, 'speed default frameless body sample must be transparent');
-  assert.strictEqual(pxAt(r.layers.guidance_turn_card.cv, 6, 10)[3], 0, 'auto_fit turn card outer left margin must stay transparent');
   for (const name of ['guidance_turn_card', 'eta_pill']) {
     const cv = r.layers[name].cv;
-    const p = pxAt(cv, Math.round(cv.w / 2), 10);
-    assert.ok(p[3] >= 80 && p[3] <= 130, `${name} glass_light plate must be lighter translucent (got alpha=${p[3]})`);
-    assert.ok(Math.abs(p[2] - p[0]) <= 14, `${name} glass plate must be neutral charcoal without blue tint (rgb=${p.slice(0, 3).join(',')})`);
+    const p = pxAt(cv, 24, 10);
+    assert.ok(p[3] >= 140, `${name} glass plate must be visible at interior corner (got alpha=${p[3]})`);
+    assert.ok(Math.abs(p[2] - p[0]) <= 12, `${name} glass plate must be neutral charcoal without blue tint (rgb=${p.slice(0, 3).join(',')})`);
   }
 
-  // 2. Test deep 'glass', frosted 'glass_frost', 'outline_only', and frameless 'none' plate styles
+  // 2. Toggle speed ON ('glass') and nav widgets OFF ('none')
   r.render(model, {
     enabled: true,
+    clusterSlotMode: 'panel_only',
     mapHostMode: 'fullview_dials',
     clusterSpeedOverlay: 'on',
     speedPlate: 'glass',
-    turnCardPlate: 'glass_frost',
-    etaPillPlate: 'outline_only'
-  }, 2100);
-  const spGlass = pxAt(r.layers.speed.cv, 24, 10);
-  assert.ok(spGlass[3] >= 160 && Math.abs(spGlass[2] - spGlass[0]) <= 14, 'speed glass plate must render cleanly with neutral deep fill');
-  const tcFrost = pxAt(r.layers.guidance_turn_card.cv, Math.round(r.layers.guidance_turn_card.cv.w / 2), 10);
-  assert.ok(tcFrost[3] >= 105 && tcFrost[3] <= 165 && tcFrost[0] >= 20, `turnCardPlate=glass_frost must render smoky lighter plate (got rgba=${tcFrost.join(',')})`);
-  const epOutline = pxAt(r.layers.eta_pill.cv, 40, 10);
-  assert.ok(epOutline[3] <= 28, `etaPillPlate=outline_only interior must stay nearly transparent (got alpha=${epOutline[3]})`);
-  assert.ok(countNonZero(r.layers.eta_pill.cv) > 200, 'etaPillPlate=outline_only must still render outline/glyphs');
-
-  r.render(model, {
-    enabled: true,
-    mapHostMode: 'fullview_dials',
-    clusterSpeedOverlay: 'on',
-    speedPlate: 'none',
     turnCardPlate: 'none',
     etaPillPlate: 'none'
-  }, 2200);
+  }, 2100);
+  const spGlass = pxAt(r.layers.speed.cv, 24, 10);
+  assert.ok(spGlass[3] >= 140 && Math.abs(spGlass[2] - spGlass[0]) <= 12, 'speed glass plate must render cleanly with neutral fill');
   for (const name of ['guidance_turn_card', 'eta_pill']) {
     const cv = r.layers[name].cv;
-    assert.strictEqual(pxAt(cv, Math.round(cv.w / 2), 10)[3], 0, `${name} frameless background sample must be transparent`);
+    assert.strictEqual(pxAt(cv, 24, 10)[3], 0, `${name} frameless background sample must be transparent`);
     assert.ok(countNonZero(cv) > 200, `${name} frameless mode must still render foreground glyphs`);
   }
 
@@ -636,22 +573,10 @@ function testSimplifiedChineseLocaleAndPackage() {
   assert.ok(vals.includes('General') && vals.includes('Cluster Nav & Speed Layout'), 'RHMI StringBundle must contain Simplified Chinese titles');
   assert.ok(Object.prototype.hasOwnProperty.call(bundleStrings, 'SID_CN_DYNAMIC_0000'), 'SID_CN_DYNAMIC pool must be pre-allocated');
 
-<<<<<<< Updated upstream
-  const twBundleEntry = entries.get('package/rhmiData/variantGroups/Common/texts/zh_TW.json');
-  assert.ok(twBundleEntry, 'release package must also include rhmiData/variantGroups/Common/texts/zh_TW.json');
-  const twBundleStrings = JSON.parse(twBundleEntry.toString('utf8'));
-  const twVals = Object.values(twBundleStrings);
-  assert.ok(twVals.includes('通用設定') && twVals.includes('地圖模式與導航卡片設定'), 'zh_TW RHMI StringBundle must contain Traditional Chinese titles');
-
-  // Verify 100% of app.json UI strings have zh-CN AND zh-TW translations
-  const zhDict = JSON.parse(fs.readFileSync(path.join(ROOT, 'vendor', 'cauliflowermossgrape-idrive7-apps', 'kit', 'runtime', 'locales', 'zh-CN.json'), 'utf8'));
-  const twDict = JSON.parse(fs.readFileSync(path.join(ROOT, 'vendor', 'cauliflowermossgrape-idrive7-apps', 'kit', 'runtime', 'locales', 'zh-TW.json'), 'utf8'));
-=======
   // Verify 100% of app.json UI strings have en-EN translations
   const zhDict = JSON.parse(fs.readFileSync(path.join(ROOT, 'vendor', 'cauliflowermossgrape-idrive7-apps', 'kit', 'runtime', 'locales', 'en-EN.json'), 'utf8'));
->>>>>>> Stashed changes
   const missingAppKeys = [];
-  const checkKey = (s) => { if (s && /[A-Za-z]/.test(s) && (!zhDict[s] || !twDict[s])) missingAppKeys.push(s); };
+  const checkKey = (s) => { if (s && /[A-Za-z]/.test(s) && !zhDict[s]) missingAppKeys.push(s); };
   checkKey(appSpec.title);
   for (const sc of appSpec.screens || []) {
     checkKey(sc.title);
@@ -662,49 +587,25 @@ function testSimplifiedChineseLocaleAndPackage() {
     checkKey(st.label);
     for (const opt of st.options || []) checkKey(opt[1]);
   }
-<<<<<<< Updated upstream
-  assert.strictEqual(missingAppKeys.length, 0, 'Missing zh-CN/zh-TW translations for app.json keys: ' + missingAppKeys.join(', '));
-
-  // Verify every Chinese translation character in zh-CN.json and zh-TW.json is covered by baked cjk_gothic.pack
-=======
   assert.strictEqual(missingAppKeys.length, 0, 'Missing en-EN translations for app.json keys: ' + missingAppKeys.join(', '));
 
   // Verify every Chinese translation character in en-EN.json is covered by baked cjk_gothic.pack
->>>>>>> Stashed changes
   const { Canvas } = require(path.join(ROOT, 'vendor', 'cauliflowermossgrape-idrive7-apps', 'kit', 'runtime', 'canvas'));
   const fontsMod = require(path.join(ROOT, 'vendor', 'cauliflowermossgrape-idrive7-apps', 'kit', 'runtime', 'fonts'));
   const { installStockBmwFonts } = require(path.join(ROOT, 'apps', 'id7_cockpit_plus', 'bmw_font'));
   installStockBmwFonts(fontsMod, { cacheDir: os.tmpdir(), fontDir: path.join(ROOT, 'apps', 'id7_cockpit_plus') });
   const cv = new Canvas(400, 100);
   const missing = [];
-  for (const dictObj of [zhDict, twDict]) {
-    for (const val of Object.values(dictObj)) {
-      for (const ch of val) {
-        if (ch.charCodeAt(0) > 0x7f && cv.textWidth(ch, 22, { font: 'bold' }) <= 0) {
-          missing.push(ch);
-        }
+  for (const val of Object.values(zhDict)) {
+    for (const ch of val) {
+      if (ch.charCodeAt(0) > 0x7f && cv.textWidth(ch, 22, { font: 'bold' }) <= 0) {
+        missing.push(ch);
       }
     }
   }
   assert.strictEqual(missing.length, 0, 'Missing CJK glyphs in cjk_gothic.pack: ' + missing.join(','));
 
-<<<<<<< Updated upstream
-  // Verify runtime setLanguage('zh-TW') switches translated terms dynamically
-  const builtI18nPath = path.join(ROOT, 'dist', 'id7_cockpit_plus', 'source', 'javascript', 'kit', 'i18n.js');
-  delete require.cache[require.resolve(builtLocalePath)];
-  delete require.cache[require.resolve(builtI18nPath)];
-  const builtI18n = require(builtI18nPath);
-  builtI18n.setLanguage('zh-TW');
-  assert.strictEqual(builtI18n.getLanguage(), 'zh-TW');
-  assert.strictEqual(builtI18n.t('TIRE PRESSURE & TEMP'), '胎壓與胎溫');
-  assert.strictEqual(builtI18n.t('Cluster'), '儀表板');
-  builtI18n.setLanguage('auto');
-  assert.strictEqual(builtI18n.getLanguage(), 'zh-CN');
-
-  // Verify HUD road banner preserves Chinese road names instead of stripping via foldAscii
-=======
   // Verify HUD road banner preserves English road names instead of stripping via foldAscii
->>>>>>> Stashed changes
   const builtJsDir = path.join(ROOT, 'dist', 'id7_cockpit_plus', 'source', 'javascript');
   const { drawHudRoadBanner, cleanDisplayText, ROAD_W, ROAD_H } = require(path.join(builtJsDir, 'hud_nav_renderer.js'));
   assert.strictEqual(cleanDisplayText('Enter the bike lane'), 'Enter the bike lane');

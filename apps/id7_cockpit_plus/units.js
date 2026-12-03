@@ -148,12 +148,7 @@ function resolveUnits(settingsObj, detectedCarUnits) {
     else if (sys === 'uk') base = Object.assign({}, UK_PRESET);
     else {
         const car = detectedCarUnits && typeof detectedCarUnits === 'object' ? detectedCarUnits : {};
-<<<<<<< Updated upstream
-        const lang = getLanguage();
-        const fallbackPreset = (lang === 'zh-CN' || lang === 'zh-TW') ? METRIC_PRESET : US_PRESET;
-=======
         const fallbackPreset = getLanguage() === 'en-EN' ? METRIC_PRESET : US_PRESET;
->>>>>>> Stashed changes
         base = Object.assign({}, fallbackPreset, car);
         base.system = 'auto';
         if (base.distUnit === 'mi') {
@@ -246,20 +241,11 @@ function formatPress(bar, signed, units) {
     return { value: prefix + psi, unit: 'psi', text: prefix + psi + ' psi' };
 }
 
-function formatSpeed(kmh, units, offsetOpt) {
+function formatSpeed(kmh, units) {
     const u = (units && units.speedUnit === 'kmh') ? 'km/h' : 'mph';
     if (typeof kmh !== 'number' || !isFinite(kmh)) return { value: '--', unit: u };
-    if (kmh < 0.8) return { value: '0', unit: u };
-    let v;
-    if (offsetOpt === 'oem') {
-        const adjKmh = kmh * 1.025 + 1.5;
-        v = u === 'mph' ? adjKmh * MI_PER_KM : adjKmh;
-    } else {
-        const rawDelta = (offsetOpt !== undefined && offsetOpt !== null && offsetOpt !== '') ? Number(offsetOpt) : 0;
-        const delta = (isFinite(rawDelta)) ? Math.max(-5, Math.min(10, rawDelta)) : 0;
-        v = (u === 'mph' ? kmh * MI_PER_KM : kmh) + delta;
-    }
-    return { value: String(Math.max(0, Math.round(v))), unit: u };
+    const v = u === 'mph' ? kmh * MI_PER_KM : kmh;
+    return { value: String(Math.round(v)), unit: u };
 }
 
 function formatPowerKw(kw) {

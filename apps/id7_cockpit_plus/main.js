@@ -11,7 +11,7 @@
 
 const mgu = require('./kit/mgu');
 const fontsMod = require('./kit/fonts');
-const { t: tr, getLanguage, setLanguage } = require('./kit/i18n');
+const { t: tr, getLanguage } = require('./kit/i18n');
 const { installStockBmwFonts, getFontStatus } = require('./bmw_font');
 const { SignalHub } = require('./signals');
 const { EfficiencyTracker } = require('./efficiency');
@@ -145,7 +145,6 @@ function buildPreviewAlertByKey(key, units, seq, liveTpms) {
 
 function createBackgroundRuntime(bg) {
     const { settings, log, dataDir } = bg;
-    setLanguage(settings.get('uiLanguage') || 'auto');
     installStockBmwFonts(fontsMod, { cacheDir: dataDir, log });
 
     // Migrate legacy v0.6/v0.7.0 rightWidgetMode dropdown into widgetMedia + widgetTrip checkboxes once
@@ -233,14 +232,6 @@ function createBackgroundRuntime(bg) {
         },
         cleanup() {
             clearInterval(timer);
-            if (speedFastTimer) {
-                clearTimeout(speedFastTimer);
-                speedFastTimer = null;
-            }
-            if (mediaFastTimer) {
-                clearTimeout(mediaFastTimer);
-                mediaFastTimer = null;
-            }
             syncLaneAnimTimer(false);
             hub.stop();
             renderer.close();
@@ -260,73 +251,16 @@ function createBackgroundRuntime(bg) {
         }
     }
 
-    let lastSpeedFastAt = 0;
-    let speedFastTimer = null;
-    let pendingSpeedKmh = null;
-    const flushSpeedFast = () => {
-        speedFastTimer = null;
-        if (pendingSpeedKmh === null) return;
-        const spd = pendingSpeedKmh;
-        pendingSpeedKmh = null;
-        lastSpeedFastAt = Date.now();
-        try {
-            if (settings.get('enabled') !== false && typeof renderer.renderSpeedFast === 'function') {
-                renderer.renderSpeedFast(spd, hub.resolvedUnits(), settings.values, lastSpeedFastAt);
-            }
-        } catch (e) { log.warn('speed fast: ' + (e.message || e)); }
-    };
-    hub.onSpeedChange = (val, nowMs) => {
-        pendingSpeedKmh = val;
-        const now = typeof nowMs === 'number' ? nowMs : Date.now();
-        const elapsed = now - lastSpeedFastAt;
-        if (elapsed >= 33 && !speedFastTimer) {
-            flushSpeedFast();
-        } else if (!speedFastTimer) {
-            speedFastTimer = setTimeout(flushSpeedFast, Math.max(5, 33 - elapsed));
-            if (speedFastTimer && typeof speedFastTimer.unref === 'function') speedFastTimer.unref();
-        }
-    };
-
-    let mediaFastTimer = null;
-    const flushMediaFast = () => {
-        mediaFastTimer = null;
-        const now = Date.now();
-        try {
-            if (settings.get('enabled') === false) return;
-            if (hub.mediaTracker && typeof renderer.renderMediaFast === 'function') {
-                const snap = hub.mediaTracker.snapshot(now, Boolean(settings.get('demoMode')));
-                const handled = renderer.renderMediaFast(snap, settings.values, now);
-                if (!handled && renderer._lastMediaCtx && renderer._lastMediaCtx.panelAllowed &&
-                    renderer._lastMediaCtx.page === 'media') {
-                    return;
-                }
-            }
-        } catch (e) { log.warn('media fast: ' + (e.message || e)); }
-    };
-
-    hub.onCallStateChange = () => {
-        try { state.tick(Date.now(), false); } catch (e) { log.warn('call tick: ' + (e.message || e)); }
-    };
     hub.start();
     if (hub.mediaTracker) {
         hub.mediaTracker.onBcClick = () => {
             try { state.tick(Date.now(), false); } catch (e) { log.warn('bc tick: ' + (e.message || e)); }
         };
-        hub.mediaTracker.onMediaChange = () => {
-            if (!mediaFastTimer) {
-                mediaFastTimer = setTimeout(flushMediaFast, 25);
-                if (mediaFastTimer && typeof mediaFastTimer.unref === 'function') mediaFastTimer.unref();
-            }
-        };
     }
-    renderer.onHostStateChange = () => {
-        try { state.tick(Date.now(), false); } catch (e) { log.warn('host tick: ' + (e.message || e)); }
-    };
     renderer.connect();
     hub.syncDemand(settings.values, { diagVisible: false });
 
     settings.onChange(() => {
-        setLanguage(settings.get('uiLanguage') || 'auto');
         hub.syncDemand(settings.values, { diagVisible: state.diagVisible });
         const nowEnabled = settings.get('enabled') !== false;
         if (!prevEnabled && nowEnabled) {
@@ -353,7 +287,6 @@ mgu.run({
     },
     async start(ctx) {
         const { ui, settings, log } = ctx;
-        setLanguage(settings.get('uiLanguage') || 'auto');
         const runtime = ctx.background || createBackgroundRuntime(ctx);
         const { hub, renderer, computeModel, tick } = runtime;
 
@@ -366,6 +299,7 @@ mgu.run({
         let lastMainUpdate = 0;
         let lastDiagUpdate = 0;
         let lastChargingActive = null;
+        let lastPanelModeVis = null;
         const lastRowCache = Object.create(null);
 
         function setTwoRow(name, row1, row2) {
@@ -377,6 +311,22 @@ mgu.run({
             ui.cells(name, 0, { Text1stRow: r1, Text2ndRow: r2 });
         }
 
+        function syncClusterModeVisibility(force) {
+            const isPanel = (settings.get('clusterSlotMode') || 'panel_only') !== 'map_only';
+            if (!force && lastPanelModeVis === isPanel) return;
+            lastPanelModeVis = isPanel;
+            const panelOnlyComps = [
+                'BTN_COCKPIT_NAV',
+                'SET_WIDGETMEDIA',
+                'SET_WIDGETTRIP',
+                'SET_WIDGETTPMS',
+                'WIDGET_CHARGING',
+            ];
+            for (let i = 0; i < panelOnlyComps.length; i++) {
+                ui.visible(panelOnlyComps[i], isPanel);
+            }
+        }
+
         function syncChargingWidgetCheckbox(model, force) {
             const active = Boolean(model && model.telemetry && model.telemetry.charging && model.telemetry.charging.active);
             if (!force && lastChargingActive === active) return;
@@ -386,13 +336,11 @@ mgu.run({
         }
 
         const POS_TARGETS = {
-            turn_card:      { label: 'Top-center iOS turn card', xKey: 'turnCardNudgeX',      yKey: 'turnCardNudgeY',     minX: -520, maxX: 520, minY: -18,  maxY: 500 },
-            turn_card_text: { label: 'Turn card text offset',    xKey: 'turnCardTextOffsetX', yKey: 'turnCardNudgeY',     minX: -80,  maxX: 80,  minY: -18,  maxY: 500 },
-            eta_pill:       { label: 'Bottom ETA capsule',       xKey: 'etaPillNudgeX',       yKey: 'etaPillNudgeY',      minX: -520, maxX: 520, minY: -560, maxY: 60  },
-            speed_overlay:  { label: 'Digital speed overlay',    xKey: 'speedOverlayNudgeX',  yKey: 'speedOverlayNudgeY', minX: -300, maxX: 960, minY: -300, maxY: 220 },
-            gear_d:         { label: 'Gear display',             xKey: 'gearNudgeX',          yKey: 'gearNudgeY',         minX: -300, maxX: 960, minY: -360, maxY: 220 },
-            cluster_all:    { label: 'Cluster outer readouts',   xKey: 'clusterNudgeX',       yKey: 'clusterNudgeY',      minX: -12,  maxX: 12,  minY: -12,  maxY: 12  },
-            hud_all:        { label: 'HUD telemetry & nav',      xKey: 'hudNudgeX',           yKey: 'hudNudgeY',          minX: -40,  maxX: 40,  minY: -40,  maxY: 40  },
+            turn_card:     { label: 'Top-center iOS turn card', xKey: 'turnCardNudgeX',     yKey: 'turnCardNudgeY',     minX: -520, maxX: 520, minY: -18,  maxY: 500 },
+            eta_pill:      { label: 'Bottom ETA capsule',     xKey: 'etaPillNudgeX',      yKey: 'etaPillNudgeY',      minX: -520, maxX: 520, minY: -560, maxY: 60  },
+            speed_overlay: { label: 'Digital speed overlay',  xKey: 'speedOverlayNudgeX', yKey: 'speedOverlayNudgeY', minX: -300, maxX: 960, minY: -300, maxY: 220 },
+            cluster_all:   { label: 'Cluster outer readouts', xKey: 'clusterNudgeX',      yKey: 'clusterNudgeY',      minX: -12,  maxX: 12,  minY: -12,  maxY: 12  },
+            hud_all:       { label: 'HUD telemetry & nav',    xKey: 'hudNudgeX',          yKey: 'hudNudgeY',          minX: -40,  maxX: 40,  minY: -40,  maxY: 40  },
         };
 
         function currentPosTarget() {
@@ -510,14 +458,11 @@ mgu.run({
             if (settings.get('clusterEtaPill') !== false) clusExtras.push('ETA');
             if (sum.showClusterSpeed) clusExtras.push(tr('Spd'));
             if (settings.get('cabinTempDisplay') !== false) clusExtras.push(tr('Cabin'));
-            if (settings.get('hvSocGauge') !== false && (model.profile.vehicleType === 'phev' || model.profile.vehicleType === 'bev')) clusExtras.push('HV%');
-            const mapModeVal = String(settings.get('mapHostMode') || 'fullview_dials');
-            const mapModeLbl = mapModeVal === 'center_panel' ? tr('Center Map')
-                : (mapModeVal === 'native' ? tr('Native Map') : tr('FullView'));
-            const clusLine = mapModeLbl +
+            if (settings.get('hvSocGauge') !== false && model.profile.vehicleType === 'phev') clusExtras.push('HV%');
+            const clusLine = (settings.get('clusterSlotMode') === 'map_only' ? tr('Outer Vitals') : tr('Full Panel')) +
                 '  |  ' + tr('Widgets') + ': ' + (rwParts.length ? rwParts.join('+') : tr('Off')) +
                 (clusExtras.length ? ('  |  +' + clusExtras.join('/')) : '') +
-                '  |  ' + tr('Gear') + ': ' + (settings.get('gearDisplay') || 'below_speed');
+                '  |  ' + tr('Gear') + ': ' + (settings.get('gearDisplay') || 'next_to_d');
             setTwoRow('TAB_CLUSTER', tr('Cluster'), clusLine);
 
             const hwMode = settings.get('hudHeadway') || 'full';
@@ -762,6 +707,7 @@ mgu.run({
             }
 
             syncChargingWidgetCheckbox(model, clusterVisible || forceUi);
+            syncClusterModeVisibility(clusterVisible || forceUi);
             if (alertsVisible || forceUi) syncAlertPreviewStatus(model);
             if (layoutPosVisible || forceUi) syncLayoutPosStatus();
 
@@ -808,6 +754,7 @@ mgu.run({
 
         ui.onClick('TAB_CLUSTER', () => {
             clusterVisible = true;
+            syncClusterModeVisibility(true);
             syncChargingWidgetCheckbox(computeModel(Date.now()), true);
             ui.open('CLUSTER');
         });
@@ -898,6 +845,7 @@ mgu.run({
             } else if (name === 'CLUSTER') {
                 clusterVisible = shown;
                 if (shown) {
+                    syncClusterModeVisibility(true);
                     syncChargingWidgetCheckbox(computeModel(Date.now()), true);
                 }
             } else if (name === 'ALERTS') {
